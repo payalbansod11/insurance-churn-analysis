@@ -1,0 +1,1529 @@
+policy_id,customer_id,product,channel,city,renewal_due_date,renewal_premium,premium_change_pct,claim_experience,open_tickets,auto_debit,churn_probability,risk_band,recommended_action
+P509166,C107033,Motor,Online,Mumbai,2027-01-31,10410,22.3,Rejected,0,No,0.872,High,Claims team call to explain the claim decision; Offer a lower plan or loyalty discount
+P503099,C102368,Health,Online,Kolkata,2027-01-08,13210,14.6,No Claim,2,No,0.785,High,Close the open service ticket before renewal; Help set up auto-debit
+P504792,C103667,Health,Bancassurance,Bengaluru,2027-02-12,18080,20.5,Rejected,0,No,0.783,High,Claims team call to explain the claim decision; Offer a lower plan or loyalty discount
+P501119,C100851,Motor,Broker,Hyderabad,2027-02-04,13290,10.9,Rejected,0,No,0.782,High,Claims team call to explain the claim decision; Help set up auto-debit
+P507272,C105585,Motor,Online,Jaipur,2026-12-24,13270,17.5,No Claim,1,No,0.774,High,Close the open service ticket before renewal; Offer a lower plan or loyalty discount
+P508650,C106631,Motor,Online,Nagpur,2026-12-17,8840,5.7,Rejected,0,No,0.735,High,Claims team call to explain the claim decision; Help set up auto-debit
+P509143,C107012,Motor,Agent,Bengaluru,2027-02-03,5610,20.4,No Claim,1,No,0.708,High,Close the open service ticket before renewal; Offer a lower plan or loyalty discount
+P510413,C107976,Motor,Online,Chennai,2026-12-11,21890,5.1,No Claim,2,No,0.681,High,Close the open service ticket before renewal; Help set up auto-debit
+P501189,C100904,Motor,Broker,Delhi,2027-01-03,9850,14.5,Partially Approved,0,No,0.68,High,Claims team call to explain the claim decision; Help set up auto-debit
+P500320,C100241,Health,Broker,Gwalior,2027-02-05,25900,5.6,Rejected,0,No,0.673,High,Claims team call to explain the claim decision; Help set up auto-debit
+P505761,C104422,Motor,Broker,Chandigarh,2026-12-17,13210,16.0,Partially Approved,0,No,0.658,High,Claims team call to explain the claim decision; Offer a lower plan or loyalty discount
+P501393,C101066,Health,Online,Mumbai,2027-01-20,18590,9.2,No Claim,1,No,0.625,High,Close the open service ticket before renewal; Help set up auto-debit
+P502768,C102130,Motor,Online,Nagpur,2027-02-10,12710,17.0,No Claim,0,No,0.616,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P504513,C103456,Health,Broker,Kolkata,2027-02-12,17830,24.2,No Claim,0,No,0.599,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P508025,C106158,Motor,Online,Sagar,2027-02-18,14540,10.8,No Claim,0,No,0.596,High,Help set up auto-debit
+P507978,C106125,Motor,Online,Kochi,2027-01-08,25190,3.3,No Claim,0,No,0.586,High,Help set up auto-debit
+P512806,C109754,Motor,Broker,Muzaffarpur,2027-02-05,15630,10.2,No Claim,0,No,0.586,High,Help set up auto-debit
+P502905,C102232,Motor,Bancassurance,Surat,2027-02-02,22800,0.9,Partially Approved,1,Yes,0.579,High,Claims team call to explain the claim decision; Close the open service ticket before renewal
+P509888,C107582,Motor,Agent,Ahmedabad,2027-01-01,12160,8.4,No Claim,1,No,0.579,High,Close the open service ticket before renewal; Help set up auto-debit
+P503930,C103006,Motor,Online,Sagar,2027-01-30,16090,5.6,Approved,1,No,0.574,High,Close the open service ticket before renewal; Help set up auto-debit
+P506681,C105141,Motor,Broker,Pune,2027-01-21,20320,10.0,No Claim,0,No,0.572,High,Help set up auto-debit
+P505448,C104181,Motor,Online,Ahmedabad,2026-12-17,19020,9.1,Rejected,0,No,0.572,High,Claims team call to explain the claim decision; Help set up auto-debit
+P512032,C109189,Health,Online,Surat,2027-02-11,32560,8.8,Rejected,0,No,0.563,High,Claims team call to explain the claim decision; Help set up auto-debit
+P507785,C105977,Motor,Online,Delhi,2026-12-05,20170,6.1,No Claim,1,No,0.562,High,Close the open service ticket before renewal; Help set up auto-debit
+P500106,C100080,Health,Agent,Sagar,2027-02-21,13620,-3.1,Rejected,0,No,0.562,High,Claims team call to explain the claim decision; Help set up auto-debit
+P504139,C103158,Health,Online,Gwalior,2027-02-27,23140,11.8,Rejected,0,Yes,0.562,High,Claims team call to explain the claim decision
+P510593,C108118,Motor,Online,Pune,2026-12-28,14030,11.3,Partially Approved,0,No,0.543,High,Claims team call to explain the claim decision; Help set up auto-debit
+P502941,C102256,Health,Online,Nagpur,2026-12-22,24030,5.8,Rejected,0,No,0.542,High,Claims team call to explain the claim decision; Help set up auto-debit
+P512108,C109248,Health,Bancassurance,Surat,2027-01-08,15560,12.9,Rejected,0,No,0.54,High,Claims team call to explain the claim decision; Help set up auto-debit
+P506875,C105288,Motor,Agent,Ahmedabad,2027-02-26,16550,9.8,Rejected,0,No,0.539,High,Claims team call to explain the claim decision; Help set up auto-debit
+P505567,C104278,Motor,Online,Patna,2027-02-18,8790,8.9,Partially Approved,0,No,0.537,High,Claims team call to explain the claim decision; Help set up auto-debit
+P501191,C100906,Motor,Bancassurance,Kolkata,2027-02-28,19760,16.8,No Claim,0,No,0.534,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P512960,C109877,Motor,Online,Satara,2026-12-09,12640,2.8,No Claim,0,No,0.531,High,Help set up auto-debit
+P500152,C100113,Motor,Online,Bhilwara,2027-02-23,9750,16.9,No Claim,0,No,0.531,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P511347,C108667,Motor,Online,Jaipur,2027-02-11,14410,14.2,No Claim,0,No,0.53,High,Help set up auto-debit
+P503002,C102293,Health,Online,Jaipur,2027-02-15,21610,12.0,No Claim,0,No,0.527,High,Help set up auto-debit
+P511051,C108458,Motor,Bancassurance,Delhi,2027-01-25,23630,10.6,No Claim,0,No,0.521,High,Help set up auto-debit
+P511435,C108740,Motor,Broker,Bengaluru,2027-01-01,12340,10.5,No Claim,1,No,0.52,High,Close the open service ticket before renewal; Help set up auto-debit
+P505809,C104462,Term Life,Agent,Muzaffarpur,2026-12-12,30970,0.5,No Claim,2,No,0.52,High,Close the open service ticket before renewal; Help set up auto-debit
+P511127,C108513,Motor,Agent,Kolkata,2027-01-23,12160,9.8,No Claim,1,No,0.518,High,Close the open service ticket before renewal; Help set up auto-debit
+P505123,C103939,Motor,Broker,Delhi,2026-12-08,7590,14.5,Approved,0,No,0.515,High,Help set up auto-debit
+P508640,C106624,Motor,Online,Satara,2026-12-02,9970,7.6,No Claim,0,No,0.515,High,Help set up auto-debit
+P507571,C105815,Health,Agent,Pune,2027-01-20,25910,15.4,Partially Approved,0,No,0.512,High,Claims team call to explain the claim decision; Offer a lower plan or loyalty discount
+P510093,C107737,Motor,Agent,Indore,2027-01-10,13220,23.1,No Claim,0,No,0.508,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P500260,C100197,Health,Agent,Chandigarh,2026-12-19,20740,19.1,No Claim,0,No,0.502,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P506524,C105015,Motor,Broker,Satara,2027-01-30,18000,10.0,No Claim,0,No,0.497,High,Help set up auto-debit
+P513097,C109987,Motor,Online,Surat,2027-02-06,12110,9.7,No Claim,0,No,0.497,High,Help set up auto-debit
+P502429,C101869,Motor,Bancassurance,Lucknow,2027-01-25,21260,3.8,Partially Approved,1,Yes,0.496,High,Claims team call to explain the claim decision; Close the open service ticket before renewal
+P511329,C108654,Motor,Broker,Indore,2027-01-11,13530,2.9,No Claim,0,No,0.496,High,Help set up auto-debit
+P513036,C109938,Health,Bancassurance,Nagpur,2026-12-18,33440,16.0,Partially Approved,1,Yes,0.495,High,Claims team call to explain the claim decision; Close the open service ticket before renewal
+P508249,C106337,Health,Agent,Delhi,2027-01-24,28940,22.4,No Claim,0,No,0.494,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P511837,C109047,Motor,Online,Hyderabad,2027-01-15,18540,14.7,No Claim,0,No,0.493,High,Help set up auto-debit
+P511118,C108507,Health,Agent,Mumbai,2027-01-07,31200,10.9,No Claim,1,No,0.493,High,Close the open service ticket before renewal; Help set up auto-debit
+P510186,C107804,Health,Online,Patna,2027-01-09,11990,20.9,No Claim,1,Yes,0.492,High,Close the open service ticket before renewal; Offer a lower plan or loyalty discount
+P510004,C107673,Health,Online,Hyderabad,2026-12-02,29150,12.1,No Claim,0,No,0.488,High,Help set up auto-debit
+P512979,C109892,Motor,Agent,Bengaluru,2027-02-25,11660,8.9,Partially Approved,0,No,0.488,High,Claims team call to explain the claim decision; Help set up auto-debit
+P506659,C105122,Health,Broker,Chennai,2027-01-18,19770,15.7,No Claim,0,No,0.487,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P512908,C109836,Motor,Bancassurance,Mumbai,2026-12-04,10380,11.0,No Claim,0,No,0.486,High,Help set up auto-debit
+P500650,C100494,Health,Bancassurance,Muzaffarpur,2027-02-16,17500,20.0,No Claim,0,No,0.483,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P510192,C107808,Motor,Online,Indore,2026-12-06,7990,4.2,No Claim,0,No,0.483,High,Help set up auto-debit
+P500407,C100305,Motor,Agent,Mumbai,2027-01-23,11580,12.6,No Claim,1,No,0.483,High,Close the open service ticket before renewal; Help set up auto-debit
+P507238,C105561,Health,Online,Gwalior,2027-01-10,40310,18.0,No Claim,0,No,0.481,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P509189,C107049,Motor,Online,Bengaluru,2027-01-20,8910,12.8,No Claim,1,No,0.481,High,Close the open service ticket before renewal; Help set up auto-debit
+P508749,C106708,Health,Online,Bengaluru,2026-12-10,25240,17.6,No Claim,0,No,0.48,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P503750,C102861,Motor,Online,Chandigarh,2026-12-27,5410,9.5,No Claim,0,No,0.48,High,Help set up auto-debit
+P510426,C107988,Motor,Agent,Nagpur,2027-01-07,11590,1.5,Partially Approved,0,No,0.478,High,Claims team call to explain the claim decision; Help set up auto-debit
+P508566,C106567,Motor,Online,Chennai,2027-02-17,8910,3.5,No Claim,0,No,0.477,High,Help set up auto-debit
+P501534,C101180,Health,Broker,Patna,2026-12-21,16080,22.2,No Claim,0,No,0.474,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P512232,C109345,Health,Online,Ahmedabad,2026-12-05,27220,14.6,No Claim,0,No,0.474,High,Help set up auto-debit
+P505348,C104109,Motor,Agent,Bhilwara,2027-01-23,15960,15.1,No Claim,0,No,0.473,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P508923,C106843,Health,Online,Ahmedabad,2027-01-13,15800,18.2,No Claim,0,No,0.473,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P510669,C108176,Motor,Broker,Bhopal,2027-02-13,21330,0.0,Approved,0,No,0.472,High,Help set up auto-debit
+P512076,C109228,Motor,Bancassurance,Surat,2027-01-09,14570,5.7,No Claim,0,No,0.471,High,Help set up auto-debit
+P508237,C106326,Health,Bancassurance,Bhilwara,2027-02-09,39080,30.8,Approved,0,No,0.471,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P508531,C106546,Motor,Agent,Hyderabad,2027-02-08,15270,2.4,Partially Approved,0,No,0.469,High,Claims team call to explain the claim decision; Help set up auto-debit
+P511812,C109026,Motor,Online,Mumbai,2026-12-10,19120,5.5,No Claim,0,No,0.465,High,Help set up auto-debit
+P512777,C109734,Health,Online,Bengaluru,2026-12-16,30810,1.0,Rejected,0,No,0.465,High,Claims team call to explain the claim decision; Help set up auto-debit
+P511854,C109058,Motor,Online,Patna,2027-01-14,11230,18.2,No Claim,0,No,0.465,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P510872,C108322,Health,Broker,Nagpur,2027-01-31,10520,21.6,No Claim,0,No,0.464,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P505486,C104213,Health,Bancassurance,Patna,2027-02-15,17870,8.9,Partially Approved,0,No,0.463,High,Claims team call to explain the claim decision; Help set up auto-debit
+P507228,C105552,Health,Bancassurance,Patna,2027-02-27,22260,22.0,No Claim,0,No,0.462,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P509542,C107321,Motor,Online,Kolkata,2027-02-26,21170,13.3,No Claim,0,No,0.462,High,Help set up auto-debit
+P511210,C108568,Motor,Online,Delhi,2027-01-26,16300,17.9,No Claim,0,No,0.461,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P500419,C100314,Motor,Agent,Nagpur,2027-01-10,14240,11.0,Approved,1,No,0.459,High,Close the open service ticket before renewal; Help set up auto-debit
+P505582,C104288,Motor,Online,Kochi,2026-12-07,12700,7.6,No Claim,1,Yes,0.458,High,Close the open service ticket before renewal
+P505704,C104380,Motor,Bancassurance,Bhilwara,2027-01-22,9540,8.9,No Claim,0,No,0.454,High,Help set up auto-debit
+P506823,C105250,Health,Broker,Mumbai,2027-02-24,24130,17.6,No Claim,0,No,0.453,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P502784,C102143,Motor,Online,Kochi,2027-01-14,17220,0.3,No Claim,1,No,0.452,High,Close the open service ticket before renewal; Help set up auto-debit
+P510918,C108355,Motor,Online,Chandigarh,2027-02-27,24160,12.7,No Claim,0,No,0.452,High,Help set up auto-debit
+P507811,C105998,Motor,Online,Ahmedabad,2027-01-24,19070,20.6,Approved,0,No,0.452,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P511624,C108888,Motor,Agent,Chandigarh,2027-02-21,25750,12.2,No Claim,0,No,0.452,High,Help set up auto-debit
+P506833,C105258,Health,Agent,Muzaffarpur,2026-12-10,14880,14.1,No Claim,0,No,0.451,High,Help set up auto-debit
+P508982,C106889,Health,Online,Hyderabad,2027-02-26,34910,22.4,No Claim,0,No,0.451,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P512402,C109460,Motor,Bancassurance,Mumbai,2027-02-15,31010,14.8,No Claim,0,No,0.449,High,Help set up auto-debit
+P505891,C104523,Motor,Agent,Bengaluru,2026-12-11,25080,5.7,No Claim,0,No,0.449,High,Help set up auto-debit
+P507918,C106078,Health,Bancassurance,Chennai,2026-12-19,27920,16.5,Rejected,0,No,0.447,High,Claims team call to explain the claim decision; Offer a lower plan or loyalty discount
+P500839,C100632,Motor,Bancassurance,Bengaluru,2027-02-05,20900,5.4,No Claim,0,No,0.446,High,Help set up auto-debit
+P508175,C106276,Motor,Online,Gwalior,2027-01-01,22220,-0.1,No Claim,0,No,0.446,High,Help set up auto-debit
+P509401,C107212,Motor,Online,Pune,2027-02-27,16320,8.6,Approved,0,No,0.446,High,Help set up auto-debit
+P502438,C101877,Health,Broker,Bhopal,2027-01-28,51890,13.9,Partially Approved,0,No,0.445,High,Claims team call to explain the claim decision; Help set up auto-debit
+P504981,C103821,Health,Online,Bengaluru,2027-01-25,63990,20.7,No Claim,1,No,0.445,High,Close the open service ticket before renewal; Offer a lower plan or loyalty discount
+P504190,C103196,Health,Agent,Surat,2027-02-16,13850,19.9,No Claim,0,No,0.445,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P505240,C104030,Motor,Agent,Bhilwara,2027-01-16,13630,8.8,No Claim,0,No,0.444,High,Help set up auto-debit
+P512741,C109706,Health,Agent,Mumbai,2027-01-13,51820,24.1,No Claim,0,No,0.444,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P507008,C105383,Motor,Agent,Bhilwara,2026-12-19,8840,8.6,No Claim,0,No,0.442,High,Help set up auto-debit
+P510195,C107809,Health,Broker,Pune,2027-02-05,14010,-3.9,Rejected,0,No,0.442,High,Claims team call to explain the claim decision; Help set up auto-debit
+P504539,C103477,Motor,Agent,Hyderabad,2027-01-23,5270,14.3,No Claim,1,No,0.441,High,Close the open service ticket before renewal; Help set up auto-debit
+P500602,C100454,Motor,Online,Lucknow,2027-01-21,15020,4.2,No Claim,0,No,0.44,High,Help set up auto-debit
+P506778,C105214,Motor,Broker,Chennai,2027-02-04,18070,7.8,No Claim,0,No,0.436,High,Help set up auto-debit
+P501218,C100930,Health,Broker,Delhi,2027-01-16,14800,13.6,Partially Approved,0,No,0.436,High,Claims team call to explain the claim decision; Help set up auto-debit
+P504676,C103575,Motor,Online,Satara,2026-12-19,9770,2.5,Approved,0,No,0.436,High,Help set up auto-debit
+P503702,C102828,Health,Agent,Chandigarh,2027-02-25,8990,-0.9,Partially Approved,0,No,0.433,High,Claims team call to explain the claim decision; Help set up auto-debit
+P504607,C103523,Motor,Broker,Mumbai,2026-12-07,7140,11.2,No Claim,0,No,0.433,High,Help set up auto-debit
+P507819,C106006,Motor,Online,Pune,2027-01-30,28280,-3.3,No Claim,0,No,0.431,High,Help set up auto-debit
+P512348,C109424,Motor,Online,Hyderabad,2027-01-06,12590,12.0,No Claim,0,No,0.43,High,Help set up auto-debit
+P505908,C104536,Motor,Bancassurance,Sagar,2027-01-05,28780,11.2,Partially Approved,0,Yes,0.429,High,Claims team call to explain the claim decision
+P501460,C101118,Motor,Agent,Lucknow,2027-02-26,16190,8.5,No Claim,0,No,0.429,High,Help set up auto-debit
+P500210,C100155,Motor,Online,Ahmedabad,2026-12-31,25090,11.4,No Claim,0,No,0.429,High,Help set up auto-debit
+P500222,C100166,Motor,Online,Bengaluru,2027-01-25,9310,2.5,No Claim,0,No,0.427,High,Help set up auto-debit
+P502256,C101741,Health,Bancassurance,Bhopal,2026-12-14,64750,14.1,No Claim,0,No,0.426,High,Help set up auto-debit
+P512932,C109857,Health,Online,Nagpur,2027-02-16,17720,12.4,No Claim,0,No,0.426,High,Help set up auto-debit
+P500044,C100029,Motor,Online,Chandigarh,2027-02-05,4370,3.6,No Claim,0,No,0.426,High,Help set up auto-debit
+P509679,C107426,Motor,Agent,Kochi,2027-01-07,17030,9.2,No Claim,0,No,0.425,High,Help set up auto-debit
+P504103,C103128,Motor,Agent,Surat,2026-12-20,9970,6.4,No Claim,0,No,0.425,High,Help set up auto-debit
+P503575,C102732,Motor,Bancassurance,Pune,2027-01-01,11530,-0.5,Partially Approved,0,No,0.424,High,Claims team call to explain the claim decision; Help set up auto-debit
+P509579,C107350,Motor,Online,Muzaffarpur,2026-12-13,8310,3.4,No Claim,0,No,0.422,High,Help set up auto-debit
+P504311,C103298,Motor,Online,Kolkata,2027-02-18,11880,-1.8,No Claim,0,No,0.422,High,Help set up auto-debit
+P510053,C107709,Motor,Agent,Bengaluru,2027-02-22,17670,12.2,No Claim,0,No,0.422,High,Help set up auto-debit
+P511890,C109086,Health,Agent,Chandigarh,2027-01-11,9150,19.9,No Claim,0,No,0.421,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P506991,C105370,Motor,Online,Hyderabad,2027-01-28,19970,4.0,No Claim,0,No,0.421,High,Help set up auto-debit
+P508567,C106568,Health,Bancassurance,Mumbai,2027-01-10,14930,9.5,No Claim,0,No,0.418,High,Help set up auto-debit
+P507347,C105641,Motor,Online,Chennai,2027-01-17,5270,-5.7,No Claim,1,No,0.417,High,Close the open service ticket before renewal; Help set up auto-debit
+P507794,C105986,Motor,Agent,Nagpur,2027-02-17,12400,6.9,No Claim,0,No,0.417,High,Help set up auto-debit
+P500079,C100060,Motor,Online,Mumbai,2026-12-09,8650,9.6,No Claim,0,No,0.417,High,Help set up auto-debit
+P502095,C101615,Motor,Online,Chennai,2027-02-16,9380,-4.2,No Claim,1,No,0.415,High,Close the open service ticket before renewal; Help set up auto-debit
+P501226,C100936,Health,Agent,Kolkata,2027-02-01,15390,24.4,No Claim,0,No,0.415,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P511512,C108799,Health,Online,Pune,2026-12-22,42230,17.9,No Claim,0,No,0.414,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P511041,C108448,Health,Online,Mumbai,2027-02-10,9320,0.9,No Claim,0,No,0.413,High,Help set up auto-debit
+P504704,C103595,Motor,Agent,Mumbai,2027-02-10,13640,13.5,No Claim,1,No,0.412,High,Close the open service ticket before renewal; Help set up auto-debit
+P505875,C104511,Health,Online,Gwalior,2027-02-06,33860,16.8,No Claim,1,No,0.412,High,Close the open service ticket before renewal; Offer a lower plan or loyalty discount
+P503576,C102733,Motor,Bancassurance,Pune,2027-01-19,15580,7.4,Rejected,0,Yes,0.411,High,Claims team call to explain the claim decision
+P508930,C106848,Motor,Online,Hyderabad,2026-12-26,12150,13.1,No Claim,0,No,0.41,High,Help set up auto-debit
+P513069,C109966,Motor,Online,Surat,2026-12-04,19890,19.0,No Claim,0,No,0.41,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P512494,C109521,Health,Online,Jaipur,2026-12-24,20240,16.7,No Claim,1,No,0.409,High,Close the open service ticket before renewal; Offer a lower plan or loyalty discount
+P502740,C102111,Motor,Broker,Chandigarh,2027-01-18,9060,2.8,No Claim,0,No,0.409,High,Help set up auto-debit
+P507271,C105584,Motor,Agent,Delhi,2027-02-18,8550,7.5,No Claim,1,No,0.408,High,Close the open service ticket before renewal; Help set up auto-debit
+P507886,C106055,Motor,Agent,Bengaluru,2026-12-09,30050,12.2,No Claim,0,No,0.407,High,Help set up auto-debit
+P501418,C101087,Motor,Agent,Kolkata,2027-02-04,11960,18.7,No Claim,0,No,0.407,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P511598,C108868,Motor,Agent,Lucknow,2027-02-18,9390,8.7,No Claim,0,No,0.407,High,Help set up auto-debit
+P512153,C109283,Motor,Online,Mumbai,2027-02-17,11450,-0.9,No Claim,1,No,0.406,High,Close the open service ticket before renewal; Help set up auto-debit
+P504682,C103579,Motor,Agent,Hyderabad,2027-01-06,15130,9.0,No Claim,0,No,0.406,High,Help set up auto-debit
+P502942,C102257,Motor,Agent,Mumbai,2026-12-19,13200,17.4,No Claim,0,No,0.405,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P507244,C105565,Health,Agent,Hyderabad,2027-01-03,31470,4.4,Rejected,0,No,0.404,High,Claims team call to explain the claim decision; Help set up auto-debit
+P506498,C104996,Motor,Agent,Patna,2027-02-21,8900,4.5,No Claim,0,No,0.404,High,Help set up auto-debit
+P507897,C106062,Health,Online,Patna,2027-01-20,33350,7.9,No Claim,0,No,0.404,High,Help set up auto-debit
+P510547,C108083,Health,Agent,Ahmedabad,2027-02-03,14370,18.4,No Claim,0,No,0.403,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P510275,C107870,Health,Agent,Bengaluru,2027-01-25,19830,14.3,Rejected,0,No,0.403,High,Claims team call to explain the claim decision; Help set up auto-debit
+P510963,C108390,Health,Online,Ahmedabad,2027-01-14,12480,6.8,No Claim,0,No,0.402,High,Help set up auto-debit
+P506450,C104959,Motor,Bancassurance,Kochi,2027-01-11,12010,-0.5,No Claim,0,No,0.402,High,Help set up auto-debit
+P507672,C105895,Health,Broker,Kolkata,2026-12-01,39630,5.4,No Claim,0,No,0.401,High,Help set up auto-debit
+P500557,C100418,Motor,Online,Sagar,2027-01-16,16950,14.1,No Claim,0,No,0.401,High,Help set up auto-debit
+P507432,C105707,Motor,Online,Lucknow,2026-12-16,21740,9.6,No Claim,0,No,0.401,High,Help set up auto-debit
+P510090,C107736,Motor,Bancassurance,Delhi,2027-02-05,22950,17.6,No Claim,0,No,0.401,High,Offer a lower plan or loyalty discount; Help set up auto-debit
+P512132,C109268,Motor,Broker,Lucknow,2027-01-21,15730,-2.1,No Claim,0,No,0.401,High,Help set up auto-debit
+P510429,C107991,Health,Broker,Pune,2026-12-27,28950,18.9,No Claim,0,No,0.4,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P509766,C107494,Health,Online,Kochi,2027-01-17,19350,10.2,No Claim,0,No,0.399,Medium,Help set up auto-debit
+P512008,C109174,Health,Online,Pune,2027-02-12,22920,7.8,No Claim,0,No,0.398,Medium,Help set up auto-debit
+P510057,C107711,Health,Agent,Patna,2027-02-17,41010,28.6,No Claim,0,No,0.398,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P501081,C100820,Health,Online,Mumbai,2026-12-06,12330,15.7,Approved,0,No,0.398,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P505514,C104235,Health,Online,Nagpur,2026-12-14,19790,5.9,No Claim,0,No,0.397,Medium,Help set up auto-debit
+P509510,C107297,Health,Online,Mumbai,2027-02-09,23700,22.7,No Claim,0,No,0.396,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P508747,C106706,Health,Bancassurance,Delhi,2027-01-26,23490,15.3,No Claim,0,No,0.394,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P502681,C102065,Motor,Agent,Hyderabad,2027-01-04,14470,6.9,No Claim,0,No,0.394,Medium,Help set up auto-debit
+P504521,C103463,Health,Online,Gwalior,2026-12-01,14100,18.8,No Claim,0,No,0.393,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P509526,C107310,Motor,Agent,Mumbai,2027-01-03,12060,4.9,No Claim,0,No,0.393,Medium,Help set up auto-debit
+P501294,C100986,Motor,Agent,Mumbai,2026-12-14,21920,5.8,No Claim,0,No,0.392,Medium,Help set up auto-debit
+P512771,C109728,Motor,Agent,Chennai,2026-12-18,7730,7.7,No Claim,0,No,0.392,Medium,Help set up auto-debit
+P511016,C108430,Motor,Online,Bhopal,2026-12-22,11070,7.0,No Claim,0,No,0.391,Medium,Help set up auto-debit
+P507273,C105586,Motor,Agent,Bhopal,2027-02-16,11120,11.0,No Claim,0,No,0.39,Medium,Help set up auto-debit
+P510003,C107672,Health,Agent,Patna,2027-02-08,35550,19.9,No Claim,0,No,0.389,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P507055,C105415,Health,Bancassurance,Kolkata,2026-12-21,29770,19.6,No Claim,0,No,0.388,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P509549,C107327,Health,Bancassurance,Chennai,2027-02-05,22890,19.5,No Claim,0,No,0.388,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P502086,C101608,Motor,Online,Ahmedabad,2027-02-24,16030,-4.1,No Claim,0,No,0.386,Medium,Help set up auto-debit
+P501311,C100999,Motor,Online,Kolkata,2027-01-05,13870,11.7,No Claim,0,No,0.384,Medium,Help set up auto-debit
+P511786,C109011,Motor,Agent,Delhi,2026-12-26,7330,4.7,Rejected,0,Yes,0.383,Medium,Claims team call to explain the claim decision
+P508126,C106239,Health,Online,Hyderabad,2026-12-26,41230,15.5,Approved,1,No,0.383,Medium,Close the open service ticket before renewal; Offer a lower plan or loyalty discount
+P502810,C102164,Health,Broker,Jaipur,2026-12-10,24620,14.7,No Claim,0,No,0.383,Medium,Help set up auto-debit
+P512473,C109510,Motor,Online,Kolkata,2027-02-26,20390,-5.2,No Claim,0,No,0.382,Medium,Help set up auto-debit
+P504608,C103524,Health,Bancassurance,Bengaluru,2027-02-21,17590,9.3,No Claim,0,No,0.382,Medium,Help set up auto-debit
+P511468,C108765,Motor,Broker,Kochi,2027-01-04,9370,4.1,Partially Approved,0,No,0.381,Medium,Claims team call to explain the claim decision; Help set up auto-debit
+P507048,C105409,Health,Agent,Ahmedabad,2027-02-27,36180,19.2,Approved,0,No,0.381,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P510440,C107999,Motor,Bancassurance,Kochi,2027-01-03,8180,13.1,No Claim,0,No,0.38,Medium,Help set up auto-debit
+P509695,C107440,Motor,Agent,Delhi,2027-01-25,13940,-5.9,No Claim,1,No,0.38,Medium,Close the open service ticket before renewal; Help set up auto-debit
+P500695,C100532,Motor,Online,Kochi,2027-01-09,3570,6.2,No Claim,0,No,0.379,Medium,Help set up auto-debit
+P510109,C107751,Motor,Agent,Bhilwara,2027-01-14,11600,1.7,No Claim,0,No,0.378,Medium,Help set up auto-debit
+P506395,C104917,Motor,Agent,Delhi,2026-12-18,18100,13.4,No Claim,0,No,0.378,Medium,Help set up auto-debit
+P506118,C104704,Health,Agent,Bhopal,2027-02-24,39960,22.1,No Claim,0,No,0.377,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P510813,C108278,Motor,Online,Ahmedabad,2027-02-28,9240,1.2,No Claim,0,No,0.377,Medium,Help set up auto-debit
+P511748,C108981,Health,Agent,Kochi,2027-02-15,22170,2.7,No Claim,1,No,0.375,Medium,Close the open service ticket before renewal; Help set up auto-debit
+P510288,C107881,Health,Agent,Delhi,2027-01-20,45040,18.6,No Claim,0,No,0.375,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P502862,C102199,Health,Agent,Nagpur,2027-01-23,18200,26.5,No Claim,0,No,0.375,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P507887,C106056,Motor,Broker,Kolkata,2027-02-04,18550,-3.5,Approved,1,No,0.374,Medium,Close the open service ticket before renewal; Help set up auto-debit
+P508636,C106621,Motor,Bancassurance,Bengaluru,2027-01-30,32240,4.7,No Claim,0,No,0.374,Medium,Help set up auto-debit
+P510623,C108139,Health,Agent,Lucknow,2027-01-12,44450,17.8,No Claim,0,No,0.373,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P509323,C107151,Motor,Bancassurance,Delhi,2026-12-19,15810,2.4,No Claim,0,No,0.372,Medium,Help set up auto-debit
+P508412,C106456,Health,Bancassurance,Hyderabad,2027-02-03,20650,14.6,No Claim,0,No,0.372,Medium,Help set up auto-debit
+P509103,C106981,Motor,Agent,Chennai,2026-12-27,10450,12.1,No Claim,0,No,0.371,Medium,Help set up auto-debit
+P512543,C109557,Health,Agent,Bengaluru,2027-01-18,25770,27.1,No Claim,0,No,0.371,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P503945,C103016,Health,Agent,Chennai,2026-12-21,20650,18.7,No Claim,1,Yes,0.371,Medium,Close the open service ticket before renewal; Offer a lower plan or loyalty discount
+P503555,C102716,Motor,Bancassurance,Kochi,2027-02-05,13340,-1.3,No Claim,0,No,0.371,Medium,Help set up auto-debit
+P510587,C108114,Health,Online,Hyderabad,2027-01-14,32630,5.3,Rejected,0,Yes,0.37,Medium,Claims team call to explain the claim decision
+P513004,C109912,Health,Agent,Gwalior,2027-01-30,19640,20.0,No Claim,0,No,0.368,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P509448,C107249,Health,Broker,Delhi,2027-01-04,27790,9.3,No Claim,0,No,0.367,Medium,Help set up auto-debit
+P506299,C104841,Motor,Agent,Lucknow,2027-01-24,16920,5.3,No Claim,0,No,0.366,Medium,Help set up auto-debit
+P509692,C107438,Motor,Agent,Pune,2027-02-11,19540,2.7,No Claim,0,No,0.366,Medium,Help set up auto-debit
+P505142,C103952,Health,Broker,Sagar,2027-02-26,9750,4.4,No Claim,0,No,0.365,Medium,Help set up auto-debit
+P510863,C108315,Health,Agent,Satara,2027-01-03,16240,12.9,No Claim,1,No,0.365,Medium,Close the open service ticket before renewal; Help set up auto-debit
+P500209,C100154,Motor,Agent,Hyderabad,2027-02-26,9910,4.1,No Claim,0,No,0.365,Medium,Help set up auto-debit
+P510141,C107771,Health,Agent,Chandigarh,2026-12-12,36510,11.4,No Claim,0,No,0.365,Medium,Help set up auto-debit
+P509836,C107542,Motor,Agent,Sagar,2026-12-06,15310,-0.9,No Claim,0,No,0.365,Medium,Help set up auto-debit
+P500890,C100673,Health,Broker,Chandigarh,2026-12-14,6920,7.5,No Claim,0,No,0.364,Medium,Help set up auto-debit
+P503581,C102736,Motor,Online,Mumbai,2027-01-01,12740,9.9,No Claim,0,No,0.363,Medium,Help set up auto-debit
+P507773,C105969,Motor,Agent,Delhi,2027-02-04,7380,12.0,Approved,0,No,0.362,Medium,Help set up auto-debit
+P510719,C108214,Health,Online,Ahmedabad,2027-01-07,20310,4.7,No Claim,0,No,0.362,Medium,Help set up auto-debit
+P505757,C104418,Health,Bancassurance,Delhi,2027-01-07,31350,20.6,No Claim,1,Yes,0.361,Medium,Close the open service ticket before renewal; Offer a lower plan or loyalty discount
+P511936,C109120,Health,Broker,Bengaluru,2026-12-21,30580,23.5,Partially Approved,0,No,0.36,Medium,Claims team call to explain the claim decision; Offer a lower plan or loyalty discount
+P507619,C105853,Motor,Bancassurance,Bengaluru,2027-02-08,21780,4.6,No Claim,0,No,0.36,Medium,Help set up auto-debit
+P508761,C106719,Motor,Agent,Mumbai,2026-12-29,11450,3.0,No Claim,0,No,0.36,Medium,Help set up auto-debit
+P505465,C104197,Health,Agent,Delhi,2027-01-25,23660,12.8,No Claim,0,No,0.359,Medium,Help set up auto-debit
+P511761,C108991,Motor,Online,Satara,2027-02-06,20640,9.8,No Claim,0,Yes,0.359,Medium,Standard renewal reminder
+P512471,C109508,Health,Online,Lucknow,2027-02-18,21630,8.9,No Claim,0,No,0.358,Medium,Help set up auto-debit
+P500797,C100601,Motor,Broker,Bhopal,2027-01-28,14990,15.6,No Claim,0,Yes,0.357,Medium,Offer a lower plan or loyalty discount
+P511669,C108922,Health,Online,Mumbai,2027-02-07,26280,10.0,Partially Approved,0,No,0.357,Medium,Claims team call to explain the claim decision; Help set up auto-debit
+P504490,C103439,Motor,Online,Bhilwara,2026-12-15,13540,7.4,No Claim,0,No,0.356,Medium,Help set up auto-debit
+P500325,C100245,Motor,Agent,Nagpur,2026-12-25,6680,6.2,Approved,0,No,0.355,Medium,Help set up auto-debit
+P505633,C104323,Health,Online,Delhi,2027-02-24,25950,19.2,No Claim,0,No,0.355,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P510857,C108311,Health,Agent,Nagpur,2026-12-12,28590,20.5,No Claim,1,Yes,0.355,Medium,Close the open service ticket before renewal; Offer a lower plan or loyalty discount
+P511688,C108936,Health,Agent,Jaipur,2026-12-31,19710,14.6,No Claim,0,No,0.353,Medium,Help set up auto-debit
+P508451,C106483,Health,Online,Mumbai,2027-02-15,45290,24.6,No Claim,0,No,0.353,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P507591,C105831,Health,Bancassurance,Bengaluru,2027-02-23,28640,12.4,No Claim,0,No,0.353,Medium,Help set up auto-debit
+P510570,C108101,Health,Agent,Ahmedabad,2026-12-05,23480,7.4,No Claim,0,No,0.353,Medium,Help set up auto-debit
+P504385,C103354,Motor,Agent,Bengaluru,2027-02-08,20150,13.1,No Claim,0,No,0.352,Medium,Help set up auto-debit
+P508874,C106809,Motor,Agent,Pune,2027-02-13,10950,1.6,No Claim,0,No,0.352,Medium,Help set up auto-debit
+P502573,C101979,Motor,Online,Surat,2026-12-09,11630,-2.4,No Claim,1,Yes,0.351,Medium,Close the open service ticket before renewal
+P508667,C106646,Health,Online,Delhi,2027-01-21,7150,4.5,No Claim,0,No,0.351,Medium,Help set up auto-debit
+P512822,C109763,Health,Bancassurance,Lucknow,2027-01-27,44530,13.5,No Claim,1,No,0.351,Medium,Close the open service ticket before renewal; Help set up auto-debit
+P501207,C100921,Health,Agent,Delhi,2027-01-04,18220,20.3,No Claim,1,Yes,0.35,Medium,Close the open service ticket before renewal; Offer a lower plan or loyalty discount
+P511808,C109024,Health,Online,Rewa,2026-12-18,20040,8.4,No Claim,0,No,0.349,Medium,Help set up auto-debit
+P503822,C102922,Motor,Agent,Mumbai,2027-01-26,15880,12.6,Approved,0,No,0.348,Medium,Help set up auto-debit
+P512462,C109502,Health,Broker,Sagar,2027-01-12,21480,11.5,No Claim,1,No,0.348,Medium,Close the open service ticket before renewal; Help set up auto-debit
+P501744,C101337,Motor,Bancassurance,Kolkata,2027-02-05,10690,-5.3,No Claim,0,No,0.348,Medium,Help set up auto-debit
+P506997,C105375,Health,Online,Pune,2027-02-05,16670,8.2,No Claim,0,No,0.347,Medium,Help set up auto-debit
+P512176,C109300,Health,Broker,Patna,2027-02-17,39340,15.0,No Claim,0,No,0.344,Medium,Help set up auto-debit
+P508872,C106807,Health,Online,Chennai,2027-02-05,19580,7.6,No Claim,0,No,0.343,Medium,Help set up auto-debit
+P511053,C108460,Motor,Online,Bhilwara,2027-01-29,19100,-2.1,No Claim,0,No,0.343,Medium,Help set up auto-debit
+P507768,C105966,Health,Agent,Kochi,2027-02-04,20050,20.4,No Claim,0,No,0.34,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P512414,C109468,Health,Online,Hyderabad,2026-12-07,11300,-11.0,No Claim,1,No,0.34,Medium,Close the open service ticket before renewal; Help set up auto-debit
+P500878,C100664,Motor,Broker,Lucknow,2027-01-26,10880,16.2,No Claim,0,No,0.34,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P504665,C103565,Motor,Online,Chennai,2027-01-18,31900,10.8,No Claim,0,No,0.339,Medium,Help set up auto-debit
+P503124,C102390,Motor,Bancassurance,Bengaluru,2027-02-24,31280,4.5,No Claim,0,No,0.339,Medium,Help set up auto-debit
+P502434,C101873,Health,Online,Mumbai,2027-01-31,29620,17.4,Partially Approved,0,Yes,0.338,Medium,Claims team call to explain the claim decision; Offer a lower plan or loyalty discount
+P509755,C107486,Motor,Online,Surat,2027-01-04,10710,-1.9,No Claim,0,No,0.338,Medium,Help set up auto-debit
+P508513,C106533,Motor,Online,Jaipur,2026-12-15,13300,5.9,No Claim,0,No,0.337,Medium,Help set up auto-debit
+P502049,C101578,Health,Broker,Surat,2027-01-25,18600,14.7,No Claim,0,No,0.337,Medium,Help set up auto-debit
+P511567,C108845,Motor,Broker,Surat,2027-01-22,30350,-6.1,No Claim,0,No,0.335,Medium,Help set up auto-debit
+P501003,C100765,Health,Agent,Bengaluru,2026-12-29,12950,23.8,No Claim,0,No,0.335,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P509477,C107272,Motor,Agent,Bhopal,2027-01-08,7390,2.9,No Claim,0,No,0.334,Medium,Help set up auto-debit
+P510247,C107849,Health,Broker,Ahmedabad,2027-02-18,43910,13.3,No Claim,0,No,0.334,Medium,Help set up auto-debit
+P500583,C100439,Health,Agent,Mumbai,2026-12-25,19750,15.0,No Claim,0,No,0.333,Medium,Help set up auto-debit
+P506538,C105028,Health,Bancassurance,Nagpur,2027-01-18,17010,10.4,Approved,0,No,0.333,Medium,Help set up auto-debit
+P501869,C101435,Motor,Broker,Pune,2026-12-17,16940,-0.9,No Claim,1,No,0.332,Medium,Close the open service ticket before renewal; Help set up auto-debit
+P501342,C101024,Motor,Agent,Delhi,2027-02-14,17030,-3.1,No Claim,0,No,0.332,Medium,Help set up auto-debit
+P509583,C107353,Health,Agent,Pune,2026-12-12,18770,17.7,Partially Approved,0,No,0.332,Medium,Claims team call to explain the claim decision; Offer a lower plan or loyalty discount
+P505301,C104074,Health,Online,Patna,2027-02-04,10590,16.9,No Claim,0,No,0.332,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P511878,C109075,Health,Online,Delhi,2027-01-14,21660,8.3,Approved,0,No,0.332,Medium,Help set up auto-debit
+P503839,C102937,Health,Online,Jaipur,2027-01-06,21190,5.4,No Claim,0,No,0.332,Medium,Help set up auto-debit
+P506043,C104642,Motor,Agent,Mumbai,2026-12-23,16890,10.7,No Claim,0,No,0.331,Medium,Help set up auto-debit
+P501655,C101267,Motor,Agent,Kolkata,2026-12-13,12330,15.8,No Claim,0,No,0.331,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P500751,C100571,Motor,Agent,Muzaffarpur,2026-12-09,10160,17.5,No Claim,0,No,0.331,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P501751,C101343,Health,Agent,Gwalior,2027-01-10,16510,14.7,No Claim,0,No,0.331,Medium,Help set up auto-debit
+P511741,C108978,Motor,Agent,Chennai,2027-02-22,8170,10.3,Approved,0,No,0.33,Medium,Help set up auto-debit
+P502481,C101908,Health,Agent,Sagar,2027-02-27,28640,14.1,No Claim,0,No,0.329,Medium,Help set up auto-debit
+P504572,C103500,Health,Agent,Kolkata,2027-01-26,11930,12.7,No Claim,0,No,0.329,Medium,Help set up auto-debit
+P507413,C105692,Motor,Agent,Indore,2027-02-22,10260,5.1,No Claim,0,No,0.329,Medium,Help set up auto-debit
+P511140,C108521,Health,Agent,Indore,2027-02-06,12670,17.2,No Claim,0,No,0.329,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P501161,C100882,Health,Broker,Pune,2027-02-21,8890,2.2,No Claim,0,No,0.328,Medium,Help set up auto-debit
+P507416,C105695,Health,Online,Indore,2027-02-16,52410,16.4,No Claim,0,No,0.328,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P510897,C108341,Motor,Agent,Nagpur,2027-02-01,15790,19.9,No Claim,0,No,0.328,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P506966,C105353,Motor,Agent,Chandigarh,2026-12-20,12360,-0.2,No Claim,0,No,0.326,Medium,Help set up auto-debit
+P505058,C103887,Motor,Agent,Mumbai,2026-12-27,15490,5.9,Approved,1,Yes,0.325,Medium,Close the open service ticket before renewal
+P501640,C101256,Health,Online,Delhi,2026-12-10,25750,5.2,No Claim,0,No,0.324,Medium,Help set up auto-debit
+P507488,C105747,Health,Agent,Lucknow,2026-12-20,18590,16.2,Approved,0,No,0.324,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P510480,C108032,Health,Agent,Mumbai,2027-01-22,27300,16.7,No Claim,0,No,0.324,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P502167,C101673,Motor,Agent,Pune,2027-02-15,16830,11.8,No Claim,0,No,0.323,Medium,Help set up auto-debit
+P506020,C104623,Health,Agent,Hyderabad,2026-12-05,21780,15.1,No Claim,0,No,0.322,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P512130,C109266,Motor,Online,Surat,2027-02-03,14740,7.5,No Claim,0,No,0.322,Medium,Help set up auto-debit
+P511036,C108443,Health,Online,Mumbai,2027-02-05,27310,24.6,No Claim,0,Yes,0.322,Medium,Offer a lower plan or loyalty discount
+P509674,C107422,Health,Agent,Kolkata,2027-01-17,22150,9.8,No Claim,0,No,0.322,Medium,Help set up auto-debit
+P502471,C101899,Motor,Agent,Delhi,2027-02-09,19720,4.8,No Claim,0,No,0.321,Medium,Help set up auto-debit
+P509715,C107458,Health,Broker,Delhi,2026-12-04,22620,18.9,No Claim,0,No,0.321,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P509751,C107483,Health,Agent,Gwalior,2026-12-08,19190,1.5,No Claim,0,No,0.321,Medium,Help set up auto-debit
+P502451,C101885,Health,Bancassurance,Jaipur,2027-02-25,32490,30.2,Approved,0,No,0.32,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P506787,C105221,Motor,Online,Nagpur,2026-12-21,21140,2.6,No Claim,0,No,0.32,Medium,Help set up auto-debit
+P511254,C108597,Health,Online,Kochi,2027-01-17,30150,5.7,No Claim,0,No,0.32,Medium,Help set up auto-debit
+P512282,C109378,Motor,Agent,Hyderabad,2026-12-02,8500,8.4,No Claim,0,No,0.32,Medium,Help set up auto-debit
+P504171,C103182,Motor,Online,Mumbai,2026-12-15,10930,1.1,No Claim,0,No,0.32,Medium,Help set up auto-debit
+P502380,C101832,Motor,Online,Patna,2026-12-14,7880,6.5,No Claim,0,No,0.32,Medium,Help set up auto-debit
+P508916,C106839,Motor,Agent,Surat,2027-01-15,19150,9.3,No Claim,0,No,0.32,Medium,Help set up auto-debit
+P506728,C105175,Motor,Agent,Sagar,2026-12-16,26470,10.1,No Claim,0,No,0.319,Medium,Help set up auto-debit
+P504237,C103234,Health,Online,Gwalior,2027-02-15,14030,14.1,Partially Approved,0,No,0.319,Medium,Claims team call to explain the claim decision; Help set up auto-debit
+P505101,C103922,Motor,Online,Bhopal,2026-12-17,15160,5.9,No Claim,0,No,0.318,Medium,Help set up auto-debit
+P503202,C102449,Health,Agent,Delhi,2027-02-19,45980,12.5,No Claim,0,No,0.318,Medium,Help set up auto-debit
+P507394,C105677,Motor,Online,Ahmedabad,2027-01-19,12280,-3.6,Rejected,0,No,0.318,Medium,Claims team call to explain the claim decision; Help set up auto-debit
+P500799,C100603,Motor,Bancassurance,Ahmedabad,2027-01-26,8630,5.5,No Claim,0,No,0.318,Medium,Help set up auto-debit
+P504018,C103072,Health,Online,Ahmedabad,2027-01-15,16240,7.1,No Claim,0,No,0.318,Medium,Help set up auto-debit
+P503868,C102961,Motor,Online,Mumbai,2027-01-18,25890,7.1,Approved,1,Yes,0.317,Medium,Close the open service ticket before renewal
+P501428,C101093,Health,Broker,Surat,2026-12-23,29840,11.3,No Claim,0,No,0.317,Medium,Help set up auto-debit
+P508937,C106853,Health,Agent,Mumbai,2027-01-10,22520,14.9,Approved,0,No,0.317,Medium,Help set up auto-debit
+P513092,C109983,Health,Agent,Mumbai,2027-01-18,23540,12.1,No Claim,0,No,0.317,Medium,Help set up auto-debit
+P512699,C109676,Health,Online,Bengaluru,2027-02-25,30650,13.4,Approved,0,No,0.317,Medium,Help set up auto-debit
+P503213,C102457,Health,Online,Nagpur,2027-02-04,14520,21.8,Approved,0,No,0.316,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P506002,C104610,Health,Online,Gwalior,2026-12-13,36010,14.2,No Claim,0,No,0.316,Medium,Help set up auto-debit
+P504115,C103138,Motor,Agent,Pune,2027-02-25,17850,3.5,Partially Approved,1,Yes,0.316,Medium,Claims team call to explain the claim decision; Close the open service ticket before renewal
+P507095,C105448,Motor,Agent,Jaipur,2027-02-13,8650,12.9,Approved,0,No,0.314,Medium,Help set up auto-debit
+P504472,C103423,Motor,Agent,Kolkata,2027-02-21,10690,-5.9,No Claim,0,No,0.314,Medium,Help set up auto-debit
+P507350,C105644,Health,Broker,Lucknow,2027-01-17,15450,7.9,No Claim,0,No,0.314,Medium,Help set up auto-debit
+P510594,C108118,Health,Online,Pune,2026-12-31,9010,12.6,No Claim,0,No,0.313,Medium,Help set up auto-debit
+P501165,C100886,Motor,Agent,Mumbai,2027-01-27,17850,11.4,No Claim,0,No,0.312,Medium,Help set up auto-debit
+P510937,C108371,Health,Agent,Lucknow,2027-02-28,11510,25.2,No Claim,0,No,0.312,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P506231,C104792,Motor,Bancassurance,Kochi,2027-02-24,15920,0.4,No Claim,0,No,0.311,Medium,Help set up auto-debit
+P509443,C107244,Motor,Agent,Delhi,2027-02-20,11810,-4.4,No Claim,0,No,0.31,Medium,Help set up auto-debit
+P508882,C106817,Health,Agent,Surat,2026-12-01,24820,15.4,No Claim,0,No,0.31,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P503436,C102631,Motor,Agent,Pune,2027-02-18,29050,14.7,No Claim,0,No,0.31,Medium,Help set up auto-debit
+P511132,C108516,Motor,Agent,Hyderabad,2026-12-19,13240,-7.9,No Claim,0,No,0.309,Medium,Help set up auto-debit
+P510548,C108084,Health,Broker,Chennai,2027-02-17,32400,0.1,No Claim,0,No,0.309,Medium,Help set up auto-debit
+P509380,C107194,Motor,Bancassurance,Surat,2027-01-05,18920,7.3,No Claim,0,No,0.309,Medium,Help set up auto-debit
+P507089,C105442,Health,Bancassurance,Satara,2026-12-12,29460,12.7,No Claim,0,No,0.308,Medium,Help set up auto-debit
+P505552,C104267,Motor,Agent,Ahmedabad,2026-12-04,22030,12.2,No Claim,0,No,0.308,Medium,Help set up auto-debit
+P512309,C109396,Health,Agent,Bengaluru,2026-12-17,27640,17.1,No Claim,0,No,0.308,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P500160,C100119,Motor,Agent,Mumbai,2027-01-10,9180,-3.1,No Claim,0,No,0.308,Medium,Help set up auto-debit
+P510607,C108127,Health,Agent,Kolkata,2027-01-07,25670,14.2,No Claim,0,No,0.307,Medium,Help set up auto-debit
+P503129,C102392,Motor,Broker,Kolkata,2027-01-16,8880,-1.3,No Claim,0,No,0.307,Medium,Help set up auto-debit
+P506902,C105308,Health,Online,Bengaluru,2027-02-23,34920,5.0,No Claim,0,No,0.307,Medium,Help set up auto-debit
+P508468,C106493,Health,Online,Kolkata,2027-02-20,28340,14.7,No Claim,0,No,0.306,Medium,Help set up auto-debit
+P505212,C104009,Motor,Agent,Delhi,2027-02-23,8410,-0.4,Rejected,0,Yes,0.306,Medium,Claims team call to explain the claim decision
+P504118,C103141,Motor,Agent,Ahmedabad,2027-01-28,21970,6.5,No Claim,0,No,0.306,Medium,Help set up auto-debit
+P508762,C106720,Motor,Online,Hyderabad,2026-12-23,17320,0.6,Approved,0,No,0.305,Medium,Help set up auto-debit
+P506207,C104773,Health,Agent,Chandigarh,2027-01-29,28490,9.8,No Claim,0,No,0.305,Medium,Help set up auto-debit
+P511307,C108637,Motor,Online,Hyderabad,2027-02-22,16750,-2.2,No Claim,0,No,0.305,Medium,Help set up auto-debit
+P507988,C106130,Motor,Agent,Jaipur,2027-02-24,14510,8.4,No Claim,0,No,0.304,Medium,Help set up auto-debit
+P502910,C102236,Motor,Agent,Mumbai,2027-02-13,19250,14.5,No Claim,0,No,0.304,Medium,Help set up auto-debit
+P505534,C104250,Motor,Bancassurance,Hyderabad,2027-01-21,18790,-5.2,No Claim,0,No,0.304,Medium,Help set up auto-debit
+P500684,C100524,Motor,Agent,Bengaluru,2026-12-06,14870,14.1,Approved,0,No,0.304,Medium,Help set up auto-debit
+P503265,C102498,Health,Broker,Delhi,2027-02-04,24690,17.6,No Claim,0,No,0.304,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P512929,C109854,Health,Online,Mumbai,2026-12-28,14790,2.3,No Claim,0,No,0.303,Medium,Help set up auto-debit
+P507380,C105666,Health,Broker,Ahmedabad,2027-01-24,22570,2.7,No Claim,0,No,0.302,Medium,Help set up auto-debit
+P503891,C102979,Health,Online,Chennai,2026-12-16,50430,4.2,No Claim,0,No,0.301,Medium,Help set up auto-debit
+P502534,C101950,Term Life,Online,Patna,2026-12-04,26230,0.2,No Claim,0,No,0.301,Medium,Help set up auto-debit
+P512077,C109229,Health,Online,Delhi,2027-01-07,32360,15.4,No Claim,0,No,0.3,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P502053,C101580,Motor,Bancassurance,Ahmedabad,2027-02-11,27800,-6.3,No Claim,0,No,0.3,Medium,Help set up auto-debit
+P512135,C109270,Health,Bancassurance,Delhi,2027-02-01,16320,19.4,No Claim,0,No,0.3,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P504231,C103228,Motor,Agent,Chennai,2027-01-02,7220,-1.5,No Claim,0,No,0.299,Medium,Help set up auto-debit
+P504934,C103783,Motor,Agent,Bengaluru,2027-02-19,23100,3.0,No Claim,0,No,0.298,Medium,Help set up auto-debit
+P505157,C103963,Health,Bancassurance,Chandigarh,2026-12-19,13290,3.8,No Claim,0,No,0.298,Medium,Help set up auto-debit
+P507532,C105784,Health,Bancassurance,Pune,2027-01-15,15070,5.5,No Claim,0,No,0.298,Medium,Help set up auto-debit
+P510512,C108055,Term Life,Online,Bhilwara,2026-12-27,12800,-0.7,No Claim,1,No,0.296,Medium,Close the open service ticket before renewal; Help set up auto-debit
+P507309,C105611,Health,Agent,Chennai,2026-12-27,25910,25.0,Partially Approved,0,No,0.296,Medium,Claims team call to explain the claim decision; Offer a lower plan or loyalty discount
+P509105,C106982,Term Life,Broker,Bhopal,2026-12-21,10900,1.4,No Claim,1,No,0.296,Medium,Close the open service ticket before renewal; Help set up auto-debit
+P511758,C108988,Term Life,Online,Mumbai,2027-02-05,11910,0.9,No Claim,1,No,0.295,Medium,Close the open service ticket before renewal; Help set up auto-debit
+P504699,C103590,Motor,Agent,Patna,2027-01-29,9710,-6.1,No Claim,0,No,0.295,Medium,Help set up auto-debit
+P508003,C106141,Health,Agent,Chennai,2027-01-04,18510,10.3,No Claim,0,No,0.294,Medium,Help set up auto-debit
+P506519,C105011,Motor,Online,Kochi,2027-02-11,11580,-1.6,Approved,0,No,0.294,Medium,Help set up auto-debit
+P507305,C105608,Motor,Online,Kochi,2027-01-14,12920,4.8,No Claim,1,Yes,0.294,Medium,Close the open service ticket before renewal
+P506240,C104798,Motor,Agent,Nagpur,2026-12-24,13700,13.8,No Claim,0,No,0.294,Medium,Help set up auto-debit
+P502442,C101880,Motor,Bancassurance,Nagpur,2026-12-15,10510,5.7,No Claim,1,Yes,0.293,Medium,Close the open service ticket before renewal
+P509485,C107278,Motor,Agent,Patna,2027-02-24,11640,5.4,No Claim,0,No,0.293,Medium,Help set up auto-debit
+P507039,C105404,Health,Bancassurance,Mumbai,2026-12-29,24170,17.8,Approved,0,No,0.293,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P507363,C105653,Health,Online,Ahmedabad,2027-01-22,21980,1.7,No Claim,0,No,0.293,Medium,Help set up auto-debit
+P504995,C103833,Health,Agent,Bengaluru,2027-01-14,21100,12.7,Approved,0,No,0.293,Medium,Help set up auto-debit
+P504537,C103475,Motor,Agent,Bhopal,2027-01-13,22770,-7.4,No Claim,0,No,0.292,Medium,Help set up auto-debit
+P502303,C101775,Motor,Online,Patna,2027-02-20,8170,1.9,No Claim,0,No,0.292,Medium,Help set up auto-debit
+P502044,C101575,Health,Online,Hyderabad,2027-01-30,14320,11.1,Approved,0,No,0.292,Medium,Help set up auto-debit
+P511402,C108713,Motor,Online,Hyderabad,2026-12-01,10240,-5.2,No Claim,0,No,0.291,Medium,Help set up auto-debit
+P503049,C102330,Health,Online,Lucknow,2026-12-29,9910,10.9,No Claim,0,No,0.291,Medium,Help set up auto-debit
+P510146,C107774,Health,Online,Nagpur,2027-01-15,13020,-2.8,No Claim,0,No,0.291,Medium,Help set up auto-debit
+P502757,C102123,Motor,Agent,Hyderabad,2026-12-05,12020,5.2,Approved,0,No,0.291,Medium,Help set up auto-debit
+P512701,C109678,Health,Broker,Bengaluru,2027-02-02,27130,14.0,No Claim,0,No,0.29,Medium,Help set up auto-debit
+P501323,C101008,Health,Online,Bengaluru,2027-02-12,18400,9.2,No Claim,0,No,0.29,Medium,Help set up auto-debit
+P511034,C108441,Motor,Online,Patna,2027-01-22,4890,-4.7,No Claim,0,No,0.29,Medium,Help set up auto-debit
+P511987,C109159,Motor,Online,Lucknow,2026-12-27,7430,11.7,No Claim,0,No,0.29,Medium,Help set up auto-debit
+P505171,C103976,Health,Broker,Jaipur,2027-02-18,35910,12.7,No Claim,0,No,0.289,Medium,Help set up auto-debit
+P501467,C101123,Motor,Agent,Nagpur,2027-02-06,10450,-7.7,No Claim,0,No,0.289,Medium,Help set up auto-debit
+P508831,C106777,Health,Agent,Delhi,2026-12-19,17540,8.9,No Claim,0,No,0.288,Medium,Help set up auto-debit
+P505376,C104129,Motor,Bancassurance,Mumbai,2027-01-02,22490,7.0,No Claim,0,Yes,0.288,Medium,Standard renewal reminder
+P506929,C105326,Motor,Agent,Hyderabad,2026-12-28,12570,4.7,No Claim,0,No,0.288,Medium,Help set up auto-debit
+P512194,C109312,Health,Agent,Indore,2027-01-01,14940,17.4,No Claim,0,No,0.287,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P502017,C101553,Health,Agent,Pune,2027-01-07,15190,12.4,No Claim,0,No,0.287,Medium,Help set up auto-debit
+P505860,C104499,Motor,Agent,Jaipur,2026-12-26,22190,-10.8,No Claim,0,No,0.287,Medium,Help set up auto-debit
+P507933,C106089,Motor,Online,Mumbai,2027-02-06,14650,-2.9,No Claim,0,No,0.286,Medium,Help set up auto-debit
+P505232,C104026,Motor,Agent,Gwalior,2027-02-10,18050,9.4,No Claim,0,No,0.286,Medium,Help set up auto-debit
+P506256,C104809,Motor,Online,Hyderabad,2027-01-18,11600,-10.9,No Claim,0,No,0.286,Medium,Help set up auto-debit
+P509972,C107646,Term Life,Online,Rewa,2027-02-24,12390,-0.9,No Claim,0,No,0.286,Medium,Help set up auto-debit
+P510219,C107828,Health,Agent,Mumbai,2026-12-04,57690,22.8,Approved,0,No,0.286,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P507122,C105470,Health,Broker,Delhi,2027-01-17,31270,16.8,No Claim,0,No,0.286,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P506638,C105106,Motor,Online,Surat,2026-12-08,29130,7.8,No Claim,0,Yes,0.285,Medium,Standard renewal reminder
+P502581,C101986,Health,Online,Chennai,2027-01-26,17910,16.8,No Claim,0,No,0.285,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P508154,C106260,Motor,Agent,Sagar,2026-12-03,13190,-5.0,Approved,0,No,0.285,Medium,Help set up auto-debit
+P502216,C101709,Health,Agent,Ahmedabad,2027-02-14,26330,10.7,Approved,0,No,0.285,Medium,Help set up auto-debit
+P504947,C103794,Motor,Broker,Kolkata,2027-01-23,9800,12.8,No Claim,0,No,0.285,Medium,Help set up auto-debit
+P505970,C104584,Health,Bancassurance,Hyderabad,2027-01-10,20640,3.0,No Claim,0,No,0.284,Medium,Help set up auto-debit
+P508147,C106255,Motor,Agent,Delhi,2027-01-12,20960,11.1,No Claim,0,No,0.284,Medium,Help set up auto-debit
+P511266,C108607,Health,Agent,Pune,2027-01-16,9810,1.2,No Claim,0,No,0.283,Medium,Help set up auto-debit
+P503582,C102737,Motor,Agent,Kolkata,2027-01-06,2870,14.8,No Claim,0,No,0.283,Medium,Help set up auto-debit
+P504273,C103265,Motor,Bancassurance,Nagpur,2027-02-03,27120,11.4,No Claim,0,Yes,0.283,Medium,Standard renewal reminder
+P504482,C103432,Health,Agent,Indore,2027-02-09,16790,6.3,Approved,0,No,0.282,Medium,Help set up auto-debit
+P502702,C102081,Motor,Online,Bengaluru,2027-01-15,10120,14.9,No Claim,0,Yes,0.282,Medium,Standard renewal reminder
+P511935,C109119,Motor,Broker,Patna,2027-01-14,6270,-10.6,No Claim,0,No,0.281,Medium,Help set up auto-debit
+P511373,C108690,Health,Online,Hyderabad,2027-02-02,25340,24.5,No Claim,0,No,0.281,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P509163,C107030,Health,Agent,Lucknow,2026-12-26,11730,13.1,No Claim,0,No,0.28,Medium,Help set up auto-debit
+P505178,C103982,Health,Broker,Hyderabad,2027-02-10,37300,7.6,Approved,0,No,0.28,Medium,Help set up auto-debit
+P505355,C104115,Term Life,Bancassurance,Hyderabad,2027-02-01,19780,1.6,No Claim,0,No,0.28,Medium,Help set up auto-debit
+P503492,C102675,Motor,Online,Hyderabad,2027-01-13,14810,1.4,No Claim,0,No,0.279,Medium,Help set up auto-debit
+P507799,C105990,Term Life,Broker,Nagpur,2027-02-08,17120,1.2,No Claim,0,No,0.279,Medium,Help set up auto-debit
+P508842,C106786,Motor,Online,Kolkata,2027-02-22,20620,9.3,No Claim,0,Yes,0.279,Medium,Standard renewal reminder
+P510308,C107894,Motor,Agent,Chennai,2027-02-28,7520,2.0,No Claim,0,No,0.277,Medium,Help set up auto-debit
+P506937,C105333,Health,Broker,Chennai,2026-12-07,38500,7.4,No Claim,0,No,0.277,Medium,Help set up auto-debit
+P509466,C107264,Motor,Online,Nagpur,2026-12-21,10830,2.7,No Claim,1,Yes,0.276,Medium,Close the open service ticket before renewal
+P506824,C105251,Motor,Bancassurance,Delhi,2027-01-04,7440,-2.7,No Claim,0,No,0.276,Medium,Help set up auto-debit
+P505648,C104332,Health,Bancassurance,Lucknow,2027-01-29,41510,12.9,No Claim,1,No,0.276,Medium,Close the open service ticket before renewal; Help set up auto-debit
+P509742,C107475,Health,Bancassurance,Surat,2026-12-29,21970,11.1,No Claim,0,No,0.276,Medium,Help set up auto-debit
+P504903,C103757,Motor,Broker,Indore,2027-02-27,5270,0.8,No Claim,0,No,0.276,Medium,Help set up auto-debit
+P510278,C107872,Health,Agent,Kolkata,2026-12-05,22700,16.1,No Claim,0,No,0.275,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P500930,C100701,Health,Agent,Indore,2027-01-26,20030,25.3,No Claim,0,No,0.275,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P511891,C109087,Motor,Agent,Sagar,2027-01-24,20570,-1.2,No Claim,0,No,0.275,Medium,Help set up auto-debit
+P512236,C109347,Health,Agent,Lucknow,2027-01-06,31250,7.7,No Claim,0,No,0.274,Medium,Help set up auto-debit
+P504596,C103517,Motor,Agent,Bengaluru,2027-02-06,11020,-2.0,No Claim,0,No,0.274,Medium,Help set up auto-debit
+P508420,C106460,Motor,Bancassurance,Bhopal,2026-12-27,6470,6.8,No Claim,0,No,0.274,Medium,Help set up auto-debit
+P506210,C104776,Motor,Bancassurance,Bengaluru,2027-02-25,24250,10.4,No Claim,0,Yes,0.274,Medium,Standard renewal reminder
+P504728,C103615,Health,Agent,Chennai,2027-01-26,41390,7.2,No Claim,0,No,0.273,Medium,Help set up auto-debit
+P500009,C100003,Motor,Broker,Muzaffarpur,2027-02-03,13310,0.6,No Claim,0,No,0.273,Medium,Help set up auto-debit
+P500847,C100640,Health,Bancassurance,Jaipur,2027-02-09,25690,23.3,No Claim,0,Yes,0.272,Medium,Offer a lower plan or loyalty discount
+P506569,C105056,Motor,Online,Lucknow,2026-12-12,15070,1.3,No Claim,0,No,0.272,Medium,Help set up auto-debit
+P509008,C106909,Health,Online,Kolkata,2026-12-14,33850,6.6,No Claim,0,No,0.271,Medium,Help set up auto-debit
+P500852,C100644,Motor,Agent,Bhopal,2027-02-13,12580,11.2,No Claim,0,No,0.271,Medium,Help set up auto-debit
+P510103,C107745,Health,Agent,Rewa,2026-12-29,25360,7.6,Approved,0,No,0.271,Medium,Help set up auto-debit
+P510296,C107886,Health,Online,Kochi,2027-01-03,12050,0.4,Approved,0,No,0.27,Medium,Help set up auto-debit
+P513019,C109926,Health,Agent,Hyderabad,2026-12-13,31570,10.3,Rejected,0,Yes,0.27,Medium,Claims team call to explain the claim decision
+P509188,C107049,Health,Online,Bengaluru,2027-02-14,27200,13.3,No Claim,0,No,0.27,Medium,Help set up auto-debit
+P502724,C102099,Motor,Agent,Ahmedabad,2027-01-16,18950,-2.8,No Claim,0,No,0.269,Medium,Help set up auto-debit
+P512486,C109516,Motor,Agent,Satara,2026-12-23,9420,8.3,No Claim,0,No,0.269,Medium,Help set up auto-debit
+P501425,C101091,Health,Online,Surat,2026-12-24,11140,12.5,No Claim,0,No,0.269,Medium,Help set up auto-debit
+P511486,C108780,Motor,Agent,Jaipur,2026-12-26,14790,-5.1,No Claim,0,No,0.268,Medium,Help set up auto-debit
+P503388,C102593,Health,Agent,Mumbai,2026-12-10,25790,8.6,No Claim,0,No,0.268,Medium,Help set up auto-debit
+P500181,C100136,Motor,Online,Indore,2027-01-16,12120,6.6,No Claim,0,No,0.268,Medium,Help set up auto-debit
+P506414,C104932,Motor,Agent,Gwalior,2027-02-28,12500,2.9,No Claim,1,No,0.268,Medium,Close the open service ticket before renewal; Help set up auto-debit
+P502378,C101831,Health,Online,Pune,2027-01-01,22560,10.4,Rejected,0,Yes,0.266,Medium,Claims team call to explain the claim decision
+P503476,C102661,Motor,Broker,Hyderabad,2026-12-28,15410,-4.4,Approved,0,No,0.266,Medium,Help set up auto-debit
+P512286,C109381,Health,Agent,Indore,2027-02-23,22360,10.6,Approved,0,No,0.266,Medium,Help set up auto-debit
+P501622,C101244,Motor,Agent,Muzaffarpur,2027-02-26,7420,8.2,No Claim,0,No,0.265,Medium,Help set up auto-debit
+P512109,C109249,Motor,Agent,Chandigarh,2027-02-20,20280,15.0,No Claim,0,No,0.265,Medium,Help set up auto-debit
+P506172,C104747,Motor,Agent,Ahmedabad,2026-12-21,11280,7.0,No Claim,0,No,0.264,Medium,Help set up auto-debit
+P510980,C108404,Motor,Online,Delhi,2027-01-04,12180,1.8,Approved,0,No,0.264,Medium,Help set up auto-debit
+P509081,C106964,Health,Online,Satara,2027-01-16,34740,9.3,No Claim,0,No,0.264,Medium,Help set up auto-debit
+P503529,C102700,Motor,Bancassurance,Pune,2027-02-14,11520,3.8,No Claim,0,No,0.264,Medium,Help set up auto-debit
+P508606,C106598,Motor,Broker,Mumbai,2027-02-01,11010,-0.7,No Claim,0,No,0.263,Medium,Help set up auto-debit
+P511604,C108872,Term Life,Broker,Delhi,2026-12-28,8800,1.1,No Claim,0,No,0.263,Medium,Help set up auto-debit
+P513106,C109993,Motor,Agent,Lucknow,2027-01-12,10020,5.0,No Claim,0,No,0.262,Medium,Help set up auto-debit
+P500119,C100090,Health,Online,Patna,2026-12-07,23460,7.8,No Claim,0,No,0.262,Medium,Help set up auto-debit
+P503420,C102621,Health,Online,Hyderabad,2026-12-19,12020,11.8,No Claim,0,No,0.262,Medium,Help set up auto-debit
+P509800,C107516,Health,Broker,Gwalior,2027-01-02,47420,13.8,Partially Approved,0,Yes,0.261,Medium,Claims team call to explain the claim decision
+P511907,C109098,Health,Online,Pune,2027-02-05,17550,8.1,No Claim,0,No,0.261,Medium,Help set up auto-debit
+P507368,C105657,Term Life,Broker,Chennai,2027-02-28,9820,-0.3,No Claim,0,No,0.261,Medium,Help set up auto-debit
+P503561,C102721,Motor,Broker,Lucknow,2026-12-05,10800,10.8,No Claim,0,Yes,0.261,Medium,Standard renewal reminder
+P510675,C108182,Motor,Agent,Nagpur,2027-02-13,13350,-4.8,No Claim,0,No,0.261,Medium,Help set up auto-debit
+P506821,C105248,Motor,Online,Delhi,2026-12-31,13090,-8.9,No Claim,1,Yes,0.26,Medium,Close the open service ticket before renewal
+P509463,C107261,Motor,Agent,Hyderabad,2026-12-06,9490,5.8,No Claim,0,No,0.259,Medium,Help set up auto-debit
+P505719,C104392,Health,Agent,Jaipur,2027-01-22,13030,17.9,No Claim,0,No,0.259,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P511338,C108660,Health,Online,Nagpur,2027-02-03,15080,9.8,Approved,0,No,0.259,Medium,Help set up auto-debit
+P503939,C103013,Motor,Agent,Chandigarh,2027-02-12,11380,11.2,No Claim,0,No,0.258,Medium,Help set up auto-debit
+P506889,C105298,Health,Broker,Mumbai,2026-12-24,22080,14.0,No Claim,1,Yes,0.258,Medium,Close the open service ticket before renewal
+P511703,C108948,Health,Broker,Mumbai,2027-01-28,13630,10.2,No Claim,0,No,0.258,Medium,Help set up auto-debit
+P511065,C108469,Motor,Online,Indore,2027-01-30,14520,-2.3,Approved,0,No,0.257,Medium,Help set up auto-debit
+P501188,C100903,Motor,Agent,Rewa,2027-01-17,14770,12.8,No Claim,0,No,0.257,Medium,Help set up auto-debit
+P501630,C101249,Term Life,Bancassurance,Bengaluru,2027-01-19,11010,1.2,No Claim,0,No,0.257,Medium,Help set up auto-debit
+P500359,C100273,Health,Agent,Pune,2026-12-17,29420,10.4,No Claim,0,No,0.257,Medium,Help set up auto-debit
+P509376,C107191,Health,Agent,Kolkata,2027-01-26,10430,0.7,Partially Approved,1,Yes,0.257,Medium,Claims team call to explain the claim decision; Close the open service ticket before renewal
+P500182,C100137,Motor,Agent,Delhi,2027-01-28,18990,-6.2,No Claim,0,No,0.256,Medium,Help set up auto-debit
+P507096,C105449,Health,Bancassurance,Kolkata,2027-02-15,29840,29.8,No Claim,0,Yes,0.254,Medium,Offer a lower plan or loyalty discount
+P502389,C101838,Health,Bancassurance,Nagpur,2026-12-12,19420,11.4,No Claim,0,No,0.254,Medium,Help set up auto-debit
+P501507,C101156,Health,Agent,Chennai,2027-01-14,26050,17.4,No Claim,0,No,0.253,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P504373,C103343,Motor,Broker,Delhi,2027-02-04,18430,8.7,No Claim,0,Yes,0.253,Medium,Standard renewal reminder
+P506867,C105283,Health,Agent,Muzaffarpur,2027-01-21,21520,6.2,No Claim,0,No,0.253,Medium,Help set up auto-debit
+P510681,C108188,Motor,Agent,Delhi,2027-02-16,14320,6.0,No Claim,0,No,0.252,Medium,Help set up auto-debit
+P504449,C103405,Motor,Bancassurance,Chandigarh,2026-12-15,17870,8.3,No Claim,0,Yes,0.252,Medium,Standard renewal reminder
+P511186,C108550,Motor,Broker,Chennai,2027-01-12,8900,-3.6,No Claim,0,No,0.252,Medium,Help set up auto-debit
+P507205,C105537,Health,Agent,Surat,2026-12-24,19960,10.9,No Claim,0,No,0.252,Medium,Help set up auto-debit
+P510830,C108291,Health,Agent,Gwalior,2026-12-02,49460,21.7,No Claim,0,No,0.252,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P501804,C101385,Health,Agent,Hyderabad,2027-02-24,20710,9.2,No Claim,0,No,0.252,Medium,Help set up auto-debit
+P512858,C109793,Health,Agent,Indore,2026-12-04,27860,4.4,No Claim,0,No,0.251,Medium,Help set up auto-debit
+P511380,C108695,Motor,Agent,Mumbai,2027-01-17,16870,-3.2,No Claim,0,No,0.251,Medium,Help set up auto-debit
+P507883,C106053,Health,Broker,Chennai,2027-02-08,19790,9.9,No Claim,0,No,0.25,Medium,Help set up auto-debit
+P508745,C106704,Motor,Online,Jaipur,2027-01-22,9880,-4.9,No Claim,1,Yes,0.249,Medium,Close the open service ticket before renewal
+P506776,C105213,Health,Bancassurance,Kolkata,2027-01-26,25610,21.2,No Claim,0,No,0.249,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P511188,C108551,Health,Agent,Bengaluru,2026-12-22,27530,13.4,No Claim,0,No,0.249,Medium,Help set up auto-debit
+P503991,C103051,Health,Agent,Delhi,2027-01-23,19960,1.2,No Claim,0,No,0.249,Medium,Help set up auto-debit
+P501170,C100889,Motor,Bancassurance,Pune,2027-01-17,15940,10.5,Approved,0,Yes,0.249,Medium,Standard renewal reminder
+P500202,C100150,Motor,Agent,Pune,2027-02-22,27600,1.2,No Claim,0,No,0.248,Medium,Help set up auto-debit
+P509562,C107337,Term Life,Online,Chennai,2026-12-29,9120,-0.2,No Claim,0,No,0.248,Medium,Help set up auto-debit
+P504233,C103230,Motor,Agent,Hyderabad,2026-12-04,5490,-2.5,No Claim,0,No,0.248,Medium,Help set up auto-debit
+P501943,C101496,Health,Online,Ahmedabad,2027-01-22,22470,26.8,No Claim,0,Yes,0.248,Medium,Offer a lower plan or loyalty discount
+P501316,C101003,Health,Online,Pune,2026-12-27,13740,15.4,No Claim,0,Yes,0.248,Medium,Offer a lower plan or loyalty discount
+P507934,C106090,Health,Agent,Surat,2027-02-01,25710,5.8,No Claim,0,No,0.247,Medium,Help set up auto-debit
+P508435,C106471,Motor,Online,Muzaffarpur,2027-01-02,7610,-13.5,Approved,0,No,0.247,Medium,Help set up auto-debit
+P506276,C104824,Health,Online,Mumbai,2027-01-07,36370,18.7,No Claim,1,Yes,0.247,Medium,Close the open service ticket before renewal; Offer a lower plan or loyalty discount
+P510047,C107704,Motor,Bancassurance,Bengaluru,2026-12-14,7890,0.4,No Claim,0,No,0.247,Medium,Help set up auto-debit
+P505175,C103980,Health,Online,Ahmedabad,2026-12-09,25390,3.5,No Claim,0,No,0.247,Medium,Help set up auto-debit
+P500782,C100590,Health,Agent,Pune,2027-02-27,27550,3.1,No Claim,0,No,0.246,Medium,Help set up auto-debit
+P507332,C105629,Motor,Online,Kolkata,2027-02-08,11160,10.5,No Claim,0,No,0.246,Medium,Help set up auto-debit
+P500204,C100151,Motor,Agent,Sagar,2027-01-22,8330,-2.7,No Claim,0,No,0.246,Medium,Help set up auto-debit
+P505833,C104477,Motor,Online,Rewa,2027-02-03,12310,0.0,No Claim,0,No,0.245,Medium,Help set up auto-debit
+P508708,C106677,Term Life,Online,Bhilwara,2027-02-22,14400,-3.1,No Claim,0,No,0.244,Medium,Help set up auto-debit
+P505631,C104322,Motor,Agent,Delhi,2027-02-05,9180,1.4,Rejected,0,Yes,0.244,Medium,Claims team call to explain the claim decision
+P506342,C104875,Motor,Agent,Pune,2027-01-29,10200,-6.0,Approved,0,No,0.244,Medium,Help set up auto-debit
+P512246,C109355,Health,Agent,Chennai,2027-02-05,13620,14.9,No Claim,0,No,0.243,Medium,Help set up auto-debit
+P505938,C104558,Motor,Online,Bhilwara,2027-01-09,29680,1.3,No Claim,0,No,0.243,Medium,Help set up auto-debit
+P510269,C107866,Term Life,Agent,Ahmedabad,2026-12-05,11670,1.3,No Claim,1,No,0.243,Medium,Close the open service ticket before renewal; Help set up auto-debit
+P507784,C105977,Health,Online,Delhi,2026-12-20,21840,22.8,No Claim,0,No,0.243,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P504643,C103548,Health,Agent,Bengaluru,2026-12-02,16880,12.2,No Claim,1,Yes,0.242,Medium,Close the open service ticket before renewal
+P509726,C107465,Motor,Agent,Kochi,2027-01-30,14900,-13.6,No Claim,0,No,0.242,Medium,Help set up auto-debit
+P507529,C105781,Term Life,Agent,Indore,2026-12-28,17290,1.4,No Claim,0,No,0.242,Medium,Help set up auto-debit
+P502115,C101633,Motor,Online,Gwalior,2027-02-18,10050,7.1,Approved,0,Yes,0.242,Medium,Standard renewal reminder
+P511500,C108790,Motor,Online,Mumbai,2027-01-05,14420,4.2,No Claim,0,Yes,0.242,Medium,Standard renewal reminder
+P505176,C103981,Term Life,Online,Mumbai,2026-12-10,14060,1.2,No Claim,0,No,0.241,Medium,Help set up auto-debit
+P509322,C107150,Health,Bancassurance,Kochi,2026-12-08,31920,14.0,No Claim,0,Yes,0.241,Medium,Standard renewal reminder
+P509306,C107140,Health,Agent,Muzaffarpur,2027-02-07,23670,21.9,No Claim,0,No,0.241,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P500985,C100748,Health,Online,Chandigarh,2026-12-11,20490,20.0,Approved,0,Yes,0.24,Medium,Offer a lower plan or loyalty discount
+P510988,C108411,Health,Online,Chennai,2027-01-03,40430,4.5,Approved,0,No,0.239,Medium,Help set up auto-debit
+P506900,C105306,Motor,Agent,Bengaluru,2027-02-16,13180,25.9,No Claim,0,Yes,0.239,Medium,Offer a lower plan or loyalty discount
+P509796,C107514,Motor,Agent,Delhi,2026-12-29,14720,7.4,No Claim,0,No,0.239,Medium,Help set up auto-debit
+P510798,C108270,Motor,Agent,Mumbai,2027-02-28,11740,4.6,No Claim,0,No,0.239,Medium,Help set up auto-debit
+P504361,C103335,Health,Broker,Delhi,2027-02-24,22120,4.3,No Claim,0,No,0.238,Medium,Help set up auto-debit
+P512453,C109496,Motor,Online,Indore,2027-02-03,13200,17.8,No Claim,0,No,0.238,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P506766,C105205,Health,Agent,Lucknow,2027-01-19,25450,11.8,No Claim,0,No,0.238,Medium,Help set up auto-debit
+P503713,C102838,Health,Agent,Hyderabad,2026-12-14,18540,5.6,No Claim,0,No,0.238,Medium,Help set up auto-debit
+P500003,C100000,Health,Online,Bengaluru,2027-01-23,12160,19.1,Approved,0,No,0.236,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P502176,C101680,Motor,Online,Delhi,2027-01-05,16380,13.4,No Claim,0,Yes,0.236,Medium,Standard renewal reminder
+P505141,C103951,Term Life,Online,Delhi,2027-01-13,46610,4.6,No Claim,0,No,0.236,Medium,Help set up auto-debit
+P511243,C108590,Health,Bancassurance,Rewa,2027-02-07,20280,13.0,No Claim,0,Yes,0.236,Medium,Standard renewal reminder
+P504624,C103536,Health,Online,Delhi,2027-01-20,30310,19.0,No Claim,0,Yes,0.235,Medium,Offer a lower plan or loyalty discount
+P512527,C109545,Health,Agent,Mumbai,2027-01-26,30000,11.0,No Claim,0,No,0.235,Medium,Help set up auto-debit
+P502075,C101599,Motor,Bancassurance,Bengaluru,2027-01-10,19960,5.1,No Claim,0,No,0.235,Medium,Help set up auto-debit
+P506236,C104795,Motor,Online,Delhi,2027-01-22,16060,1.2,No Claim,0,Yes,0.235,Medium,Standard renewal reminder
+P504239,C103235,Motor,Agent,Jaipur,2026-12-15,22640,-3.9,Partially Approved,0,No,0.235,Medium,Claims team call to explain the claim decision; Help set up auto-debit
+P500034,C100022,Health,Agent,Gwalior,2027-02-28,36650,19.6,No Claim,0,No,0.234,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P513015,C109922,Health,Agent,Delhi,2026-12-26,8290,4.9,Approved,0,No,0.234,Medium,Help set up auto-debit
+P502907,C102234,Health,Online,Delhi,2027-02-26,16100,20.3,Approved,0,Yes,0.234,Medium,Offer a lower plan or loyalty discount
+P501970,C101516,Health,Online,Sagar,2027-01-06,12730,7.9,No Claim,0,No,0.234,Medium,Help set up auto-debit
+P508060,C106187,Motor,Broker,Sagar,2026-12-09,8890,-11.2,No Claim,0,No,0.233,Medium,Help set up auto-debit
+P501493,C101145,Motor,Online,Patna,2027-01-16,15000,2.4,No Claim,0,Yes,0.233,Medium,Standard renewal reminder
+P506059,C104654,Motor,Agent,Bengaluru,2027-02-10,7840,2.1,No Claim,0,No,0.232,Medium,Help set up auto-debit
+P504065,C103102,Health,Online,Kochi,2026-12-08,24830,22.0,No Claim,0,No,0.232,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P507992,C106134,Health,Agent,Mumbai,2027-02-04,21850,17.3,No Claim,0,No,0.231,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P506138,C104722,Health,Agent,Delhi,2027-01-16,28490,1.7,No Claim,0,No,0.231,Medium,Help set up auto-debit
+P509120,C106994,Health,Bancassurance,Delhi,2027-02-16,31930,18.0,Rejected,0,Yes,0.231,Medium,Claims team call to explain the claim decision; Offer a lower plan or loyalty discount
+P506187,C104757,Health,Online,Bhopal,2027-01-07,28980,20.1,No Claim,0,Yes,0.231,Medium,Offer a lower plan or loyalty discount
+P510318,C107902,Motor,Broker,Chennai,2027-01-31,15810,0.1,No Claim,0,No,0.231,Medium,Help set up auto-debit
+P507676,C105899,Health,Bancassurance,Gwalior,2026-12-27,49770,14.8,No Claim,0,Yes,0.231,Medium,Standard renewal reminder
+P503801,C102903,Health,Bancassurance,Delhi,2027-02-12,32800,15.2,No Claim,0,No,0.231,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P511227,C108579,Motor,Agent,Delhi,2026-12-16,9920,-4.2,No Claim,0,No,0.23,Medium,Help set up auto-debit
+P503566,C102725,Term Life,Bancassurance,Patna,2027-01-16,20140,1.0,No Claim,2,Yes,0.23,Medium,Close the open service ticket before renewal
+P502420,C101860,Motor,Agent,Surat,2026-12-12,6440,-3.2,Approved,0,No,0.23,Medium,Help set up auto-debit
+P508609,C106600,Health,Agent,Chennai,2026-12-12,17280,25.5,No Claim,0,No,0.23,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P507146,C105489,Health,Bancassurance,Indore,2027-01-31,21820,35.9,No Claim,0,No,0.23,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P502605,C102004,Health,Agent,Ahmedabad,2027-01-03,10510,24.1,Approved,0,No,0.23,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P504096,C103122,Motor,Agent,Indore,2026-12-22,12550,1.2,No Claim,0,No,0.229,Medium,Help set up auto-debit
+P501012,C100771,Health,Online,Bengaluru,2027-02-28,24410,12.9,No Claim,0,No,0.229,Medium,Help set up auto-debit
+P504610,C103525,Motor,Agent,Surat,2026-12-27,7840,3.0,No Claim,0,No,0.229,Medium,Help set up auto-debit
+P503499,C102679,Motor,Online,Patna,2027-02-17,10310,-1.6,No Claim,0,No,0.229,Medium,Help set up auto-debit
+P505747,C104411,Health,Agent,Satara,2027-01-02,35840,7.8,No Claim,0,No,0.228,Medium,Help set up auto-debit
+P505623,C104315,Term Life,Broker,Patna,2026-12-05,10970,-1.9,No Claim,0,No,0.228,Medium,Help set up auto-debit
+P504709,C103598,Health,Agent,Bengaluru,2027-02-17,12550,14.2,No Claim,0,No,0.228,Medium,Help set up auto-debit
+P512580,C109584,Motor,Online,Bengaluru,2027-01-11,13490,7.9,No Claim,0,Yes,0.228,Medium,Standard renewal reminder
+P505902,C104533,Health,Agent,Bhilwara,2026-12-23,22480,2.4,Approved,0,No,0.227,Medium,Help set up auto-debit
+P509620,C107384,Health,Online,Mumbai,2026-12-02,20800,2.2,No Claim,0,No,0.227,Medium,Help set up auto-debit
+P505781,C104439,Health,Agent,Satara,2027-01-28,18860,19.7,No Claim,0,No,0.227,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P500792,C100597,Health,Online,Delhi,2026-12-15,13150,11.3,Approved,0,No,0.227,Medium,Help set up auto-debit
+P510127,C107764,Motor,Bancassurance,Bengaluru,2027-02-11,22580,2.2,No Claim,0,No,0.226,Medium,Help set up auto-debit
+P511393,C108705,Health,Agent,Nagpur,2027-02-15,26140,19.3,No Claim,0,No,0.226,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P511678,C108928,Health,Agent,Bhopal,2026-12-21,22690,11.8,No Claim,0,No,0.226,Medium,Help set up auto-debit
+P503978,C103041,Health,Online,Bengaluru,2027-02-11,13600,3.0,No Claim,0,No,0.225,Medium,Help set up auto-debit
+P504963,C103807,Motor,Agent,Hyderabad,2027-02-19,10580,1.1,No Claim,0,No,0.225,Medium,Help set up auto-debit
+P506974,C105357,Motor,Agent,Ahmedabad,2026-12-21,12090,-0.2,No Claim,0,No,0.224,Medium,Help set up auto-debit
+P506428,C104942,Term Life,Agent,Ahmedabad,2027-02-24,28570,1.7,No Claim,0,No,0.224,Medium,Help set up auto-debit
+P504071,C103105,Motor,Agent,Kochi,2027-02-01,4600,-4.0,No Claim,0,No,0.224,Medium,Help set up auto-debit
+P507064,C105421,Motor,Broker,Surat,2027-01-12,16840,11.4,No Claim,0,No,0.224,Medium,Help set up auto-debit
+P503319,C102538,Health,Agent,Bengaluru,2026-12-25,31070,10.3,No Claim,0,No,0.224,Medium,Help set up auto-debit
+P504558,C103490,Motor,Bancassurance,Satara,2027-01-29,17520,0.3,No Claim,0,Yes,0.224,Medium,Standard renewal reminder
+P503574,C102731,Motor,Broker,Ahmedabad,2026-12-08,18660,-3.0,Approved,0,No,0.224,Medium,Help set up auto-debit
+P509925,C107612,Motor,Online,Indore,2027-02-05,23480,13.6,No Claim,0,Yes,0.224,Medium,Standard renewal reminder
+P501335,C101018,Health,Agent,Chandigarh,2026-12-11,11310,14.1,No Claim,0,No,0.223,Medium,Help set up auto-debit
+P501979,C101524,Motor,Online,Pune,2027-02-05,12280,9.4,No Claim,0,Yes,0.223,Medium,Standard renewal reminder
+P511964,C109139,Health,Bancassurance,Indore,2027-02-06,8470,14.5,No Claim,0,Yes,0.223,Medium,Standard renewal reminder
+P504878,C103739,Health,Bancassurance,Jaipur,2027-01-31,14420,25.9,No Claim,0,Yes,0.222,Medium,Offer a lower plan or loyalty discount
+P512720,C109690,Health,Online,Surat,2026-12-11,26530,13.9,No Claim,0,Yes,0.222,Medium,Standard renewal reminder
+P500550,C100412,Motor,Agent,Kochi,2026-12-19,11500,1.0,No Claim,0,No,0.222,Medium,Help set up auto-debit
+P506822,C105249,Health,Online,Mumbai,2027-02-18,25720,10.9,No Claim,0,Yes,0.221,Medium,Standard renewal reminder
+P512051,C109207,Health,Bancassurance,Chennai,2027-02-02,33830,19.9,No Claim,0,Yes,0.221,Medium,Offer a lower plan or loyalty discount
+P509437,C107241,Health,Broker,Bhopal,2027-01-07,13290,15.3,No Claim,0,Yes,0.221,Medium,Offer a lower plan or loyalty discount
+P511066,C108469,Health,Online,Indore,2027-01-18,26630,4.5,Approved,0,No,0.221,Medium,Help set up auto-debit
+P511272,C108611,Motor,Agent,Sagar,2027-01-29,11520,3.3,No Claim,0,No,0.221,Medium,Help set up auto-debit
+P504557,C103489,Motor,Agent,Ahmedabad,2026-12-10,6830,-10.0,No Claim,0,No,0.22,Medium,Help set up auto-debit
+P512092,C109239,Term Life,Bancassurance,Kochi,2027-02-07,11430,-1.6,No Claim,0,No,0.22,Medium,Help set up auto-debit
+P501861,C101429,Health,Broker,Lucknow,2026-12-29,23050,11.7,No Claim,0,No,0.22,Medium,Help set up auto-debit
+P512211,C109326,Health,Broker,Kolkata,2026-12-18,24970,26.1,No Claim,0,Yes,0.22,Medium,Offer a lower plan or loyalty discount
+P512643,C109632,Motor,Online,Kolkata,2027-01-24,13290,4.0,Partially Approved,0,No,0.219,Medium,Claims team call to explain the claim decision; Help set up auto-debit
+P507692,C105912,Motor,Agent,Delhi,2027-01-12,29520,9.5,No Claim,0,Yes,0.219,Medium,Standard renewal reminder
+P510132,C107766,Motor,Broker,Nagpur,2026-12-08,20410,9.8,No Claim,0,Yes,0.219,Medium,Standard renewal reminder
+P500162,C100121,Motor,Agent,Mumbai,2026-12-27,5960,8.4,Approved,0,No,0.218,Medium,Help set up auto-debit
+P500949,C100717,Motor,Agent,Patna,2027-02-28,19890,9.4,No Claim,0,No,0.218,Medium,Help set up auto-debit
+P503256,C102491,Health,Online,Ahmedabad,2027-01-16,13680,19.0,No Claim,0,Yes,0.218,Medium,Offer a lower plan or loyalty discount
+P512684,C109664,Motor,Agent,Indore,2026-12-31,20260,3.8,No Claim,0,No,0.218,Medium,Help set up auto-debit
+P512985,C109897,Health,Online,Chennai,2026-12-25,24660,12.9,Approved,0,No,0.218,Medium,Help set up auto-debit
+P501758,C101348,Term Life,Broker,Muzaffarpur,2026-12-18,39290,-0.8,No Claim,0,No,0.218,Medium,Help set up auto-debit
+P512086,C109234,Health,Agent,Surat,2027-02-04,23970,1.4,No Claim,1,No,0.218,Medium,Close the open service ticket before renewal; Help set up auto-debit
+P508342,C106403,Motor,Online,Bhilwara,2027-02-14,13040,10.9,No Claim,0,Yes,0.217,Medium,Standard renewal reminder
+P500355,C100269,Motor,Online,Bhilwara,2026-12-04,16070,5.2,No Claim,0,No,0.217,Medium,Help set up auto-debit
+P508040,C106172,Motor,Broker,Pune,2026-12-27,12500,1.5,No Claim,0,Yes,0.217,Medium,Standard renewal reminder
+P506582,C105064,Health,Agent,Delhi,2026-12-29,20260,8.3,No Claim,0,No,0.217,Medium,Help set up auto-debit
+P506129,C104714,Health,Bancassurance,Sagar,2027-02-13,19910,14.2,No Claim,0,Yes,0.217,Medium,Standard renewal reminder
+P502276,C101756,Motor,Agent,Mumbai,2027-01-25,10270,8.8,Partially Approved,0,No,0.217,Medium,Claims team call to explain the claim decision; Help set up auto-debit
+P511358,C108678,Health,Broker,Chennai,2027-01-05,15400,0.9,No Claim,0,No,0.217,Medium,Help set up auto-debit
+P509018,C106916,Health,Agent,Hyderabad,2026-12-22,15210,16.7,No Claim,0,No,0.217,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P506164,C104740,Term Life,Agent,Kolkata,2027-02-15,27520,1.1,No Claim,0,No,0.216,Medium,Help set up auto-debit
+P511715,C108957,Health,Online,Mumbai,2027-01-02,33660,5.9,No Claim,0,No,0.215,Medium,Help set up auto-debit
+P508919,C106841,Health,Agent,Bengaluru,2026-12-27,30900,9.2,No Claim,0,No,0.215,Medium,Help set up auto-debit
+P501569,C101205,Health,Agent,Pune,2027-02-09,18520,11.4,No Claim,0,No,0.215,Medium,Help set up auto-debit
+P512368,C109439,Motor,Bancassurance,Gwalior,2027-02-06,17290,10.8,No Claim,0,Yes,0.215,Medium,Standard renewal reminder
+P500678,C100518,Health,Bancassurance,Mumbai,2026-12-17,20050,21.7,No Claim,0,Yes,0.214,Medium,Offer a lower plan or loyalty discount
+P507640,C105871,Health,Agent,Chandigarh,2027-01-10,38470,27.6,No Claim,0,Yes,0.214,Medium,Offer a lower plan or loyalty discount
+P506706,C105159,Health,Agent,Pune,2027-01-18,10600,13.4,No Claim,0,No,0.214,Medium,Help set up auto-debit
+P503680,C102811,Health,Agent,Patna,2027-02-15,9970,9.1,No Claim,0,No,0.213,Medium,Help set up auto-debit
+P508213,C106308,Health,Online,Pune,2027-01-21,24580,10.5,No Claim,0,No,0.213,Medium,Help set up auto-debit
+P503583,C102738,Health,Agent,Indore,2027-01-25,42210,6.6,No Claim,0,No,0.213,Medium,Help set up auto-debit
+P507154,C105496,Health,Agent,Hyderabad,2027-01-27,15620,18.3,No Claim,0,Yes,0.213,Medium,Offer a lower plan or loyalty discount
+P502882,C102213,Health,Online,Chandigarh,2027-02-15,24630,1.3,No Claim,1,Yes,0.211,Medium,Close the open service ticket before renewal
+P505835,C104478,Motor,Bancassurance,Kolkata,2027-01-04,15700,7.9,Approved,0,Yes,0.211,Medium,Standard renewal reminder
+P508368,C106420,Health,Bancassurance,Kochi,2027-01-30,36720,8.2,No Claim,0,No,0.211,Medium,Help set up auto-debit
+P506314,C104853,Term Life,Broker,Bhilwara,2027-01-15,5210,-1.0,No Claim,0,No,0.21,Medium,Help set up auto-debit
+P512358,C109430,Term Life,Agent,Bhopal,2026-12-26,22860,0.4,No Claim,0,No,0.21,Medium,Help set up auto-debit
+P508189,C106288,Health,Bancassurance,Gwalior,2027-01-08,34770,16.1,No Claim,0,No,0.21,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P509550,C107328,Health,Broker,Lucknow,2026-12-08,17590,5.6,No Claim,0,No,0.21,Medium,Help set up auto-debit
+P506254,C104808,Health,Online,Indore,2027-02-21,23920,19.6,No Claim,0,Yes,0.21,Medium,Offer a lower plan or loyalty discount
+P506493,C104992,Health,Online,Hyderabad,2026-12-17,17520,12.4,No Claim,0,Yes,0.21,Medium,Standard renewal reminder
+P506245,C104801,Health,Agent,Nagpur,2026-12-16,37180,8.1,No Claim,0,No,0.21,Medium,Help set up auto-debit
+P509134,C107003,Health,Bancassurance,Mumbai,2026-12-21,25350,0.7,No Claim,1,Yes,0.209,Medium,Close the open service ticket before renewal
+P507789,C105981,Health,Agent,Bengaluru,2026-12-22,41540,22.7,No Claim,0,No,0.209,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P508038,C106170,Term Life,Online,Chandigarh,2027-02-13,26650,2.3,No Claim,0,No,0.209,Medium,Help set up auto-debit
+P501000,C100762,Health,Agent,Patna,2026-12-10,25840,3.4,Approved,0,No,0.209,Medium,Help set up auto-debit
+P509794,C107513,Health,Agent,Bengaluru,2027-02-17,41380,19.7,Approved,0,No,0.209,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P504081,C103112,Health,Online,Delhi,2027-01-29,29610,21.1,Approved,0,No,0.209,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P511886,C109082,Health,Broker,Bhopal,2027-01-08,25170,12.1,No Claim,0,Yes,0.209,Medium,Standard renewal reminder
+P512091,C109238,Motor,Online,Delhi,2027-02-12,2420,-3.2,No Claim,0,No,0.208,Medium,Help set up auto-debit
+P504732,C103617,Health,Agent,Pune,2027-01-19,14320,9.5,No Claim,0,No,0.208,Medium,Help set up auto-debit
+P512935,C109859,Motor,Agent,Pune,2027-02-08,18200,-4.1,No Claim,0,No,0.208,Medium,Help set up auto-debit
+P502031,C101566,Motor,Agent,Ahmedabad,2026-12-29,10540,10.5,No Claim,0,Yes,0.208,Medium,Standard renewal reminder
+P512035,C109192,Motor,Bancassurance,Gwalior,2027-01-05,9010,-4.0,No Claim,0,No,0.208,Medium,Help set up auto-debit
+P503343,C102555,Health,Agent,Lucknow,2027-01-10,16880,13.1,No Claim,0,No,0.208,Medium,Help set up auto-debit
+P500301,C100226,Motor,Bancassurance,Surat,2026-12-04,16580,8.3,No Claim,1,Yes,0.207,Medium,Close the open service ticket before renewal
+P504642,C103547,Motor,Agent,Mumbai,2026-12-15,11270,-12.9,No Claim,0,No,0.207,Medium,Help set up auto-debit
+P512824,C109765,Health,Agent,Delhi,2026-12-07,20810,8.2,No Claim,0,No,0.207,Medium,Help set up auto-debit
+P511469,C108766,Health,Broker,Bhopal,2026-12-01,18000,9.6,No Claim,0,No,0.206,Medium,Help set up auto-debit
+P510286,C107879,Motor,Bancassurance,Ahmedabad,2027-01-25,16010,23.2,No Claim,0,Yes,0.206,Medium,Offer a lower plan or loyalty discount
+P500133,C100101,Health,Agent,Lucknow,2027-02-06,23200,10.0,Partially Approved,0,No,0.206,Medium,Claims team call to explain the claim decision; Help set up auto-debit
+P500148,C100110,Motor,Agent,Chandigarh,2027-01-22,24420,18.1,No Claim,0,No,0.206,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P506761,C105202,Health,Online,Delhi,2027-01-09,29180,8.7,No Claim,0,Yes,0.205,Medium,Standard renewal reminder
+P500294,C100221,Motor,Agent,Nagpur,2027-01-28,11050,7.2,No Claim,0,No,0.204,Medium,Help set up auto-debit
+P509843,C107547,Term Life,Online,Gwalior,2026-12-16,23470,-0.7,No Claim,0,No,0.204,Medium,Help set up auto-debit
+P509521,C107307,Health,Online,Bengaluru,2027-02-25,23230,18.6,No Claim,0,Yes,0.204,Medium,Offer a lower plan or loyalty discount
+P510731,C108224,Term Life,Online,Patna,2026-12-28,16500,-0.2,No Claim,0,No,0.204,Medium,Help set up auto-debit
+P510300,C107889,Health,Bancassurance,Lucknow,2026-12-18,15540,8.6,Approved,1,Yes,0.203,Medium,Close the open service ticket before renewal
+P500931,C100702,Health,Broker,Delhi,2027-02-04,26350,12.7,No Claim,0,Yes,0.203,Medium,Standard renewal reminder
+P510122,C107759,Health,Agent,Rewa,2027-01-17,10160,6.4,No Claim,0,No,0.203,Medium,Help set up auto-debit
+P509543,C107322,Term Life,Online,Bengaluru,2027-01-19,15620,-0.8,No Claim,0,No,0.203,Medium,Help set up auto-debit
+P505730,C104401,Health,Broker,Mumbai,2026-12-11,26690,20.9,Approved,0,No,0.203,Medium,Offer a lower plan or loyalty discount; Help set up auto-debit
+P508157,C106262,Motor,Agent,Chandigarh,2027-01-11,13890,-4.1,No Claim,1,Yes,0.203,Medium,Close the open service ticket before renewal
+P511176,C108545,Motor,Broker,Gwalior,2027-01-11,9650,-1.5,Approved,0,No,0.203,Medium,Help set up auto-debit
+P505664,C104347,Motor,Agent,Delhi,2027-02-26,23460,2.4,No Claim,0,No,0.202,Medium,Help set up auto-debit
+P505949,C104568,Term Life,Online,Bhopal,2026-12-09,14010,-0.7,No Claim,0,No,0.202,Medium,Help set up auto-debit
+P501137,C100866,Motor,Online,Delhi,2027-01-08,14150,-3.3,No Claim,0,No,0.201,Medium,Help set up auto-debit
+P507314,C105615,Term Life,Broker,Rewa,2027-02-05,20570,-1.8,No Claim,0,No,0.199,Low,Help set up auto-debit
+P510715,C108212,Motor,Agent,Mumbai,2027-01-03,22510,-4.4,No Claim,0,No,0.199,Low,Help set up auto-debit
+P503472,C102658,Health,Bancassurance,Ahmedabad,2026-12-01,21730,17.3,No Claim,0,Yes,0.198,Low,Offer a lower plan or loyalty discount
+P505423,C104165,Term Life,Agent,Bhopal,2027-02-09,35650,0.9,No Claim,0,No,0.198,Low,Help set up auto-debit
+P508672,C106649,Health,Online,Surat,2027-02-18,15110,17.5,No Claim,0,Yes,0.198,Low,Offer a lower plan or loyalty discount
+P503230,C102471,Health,Agent,Rewa,2026-12-12,11750,15.8,No Claim,0,Yes,0.198,Low,Offer a lower plan or loyalty discount
+P509265,C107107,Health,Agent,Bhopal,2027-02-11,27200,5.2,No Claim,0,No,0.198,Low,Help set up auto-debit
+P501285,C100980,Motor,Broker,Lucknow,2027-02-28,20590,10.6,No Claim,0,Yes,0.198,Low,Standard renewal reminder
+P501800,C101381,Term Life,Online,Chennai,2027-02-03,8120,-0.2,No Claim,0,No,0.197,Low,Help set up auto-debit
+P507128,C105474,Motor,Bancassurance,Chennai,2026-12-12,12580,-3.4,No Claim,0,No,0.197,Low,Help set up auto-debit
+P504857,C103721,Motor,Agent,Chennai,2026-12-10,10700,8.9,No Claim,1,Yes,0.197,Low,Close the open service ticket before renewal
+P505819,C104467,Health,Agent,Hyderabad,2027-01-09,24520,17.7,No Claim,0,No,0.196,Low,Offer a lower plan or loyalty discount; Help set up auto-debit
+P511954,C109130,Motor,Agent,Bhopal,2027-02-19,18180,14.8,No Claim,0,Yes,0.196,Low,Standard renewal reminder
+P504457,C103411,Health,Online,Kolkata,2026-12-21,18010,10.0,Approved,0,No,0.196,Low,Help set up auto-debit
+P507912,C106074,Health,Bancassurance,Hyderabad,2026-12-15,26620,17.1,No Claim,0,Yes,0.196,Low,Offer a lower plan or loyalty discount
+P505225,C104020,Health,Online,Ahmedabad,2027-02-16,38850,9.2,No Claim,0,Yes,0.195,Low,Standard renewal reminder
+P504921,C103772,Motor,Agent,Delhi,2027-01-10,27270,14.5,No Claim,0,Yes,0.195,Low,Standard renewal reminder
+P508517,C106536,Term Life,Online,Pune,2027-02-13,7070,0.1,No Claim,0,No,0.195,Low,Help set up auto-debit
+P507379,C105665,Motor,Agent,Pune,2027-01-11,18520,12.2,No Claim,0,No,0.195,Low,Help set up auto-debit
+P509251,C107096,Health,Agent,Kolkata,2027-02-23,9660,7.3,No Claim,0,No,0.195,Low,Help set up auto-debit
+P506226,C104789,Motor,Bancassurance,Chennai,2026-12-02,11930,4.0,No Claim,0,Yes,0.195,Low,Standard renewal reminder
+P500884,C100668,Motor,Online,Delhi,2027-01-20,12690,10.6,No Claim,0,No,0.195,Low,Help set up auto-debit
+P506310,C104851,Motor,Online,Surat,2027-02-22,10620,3.7,No Claim,0,No,0.194,Low,Help set up auto-debit
+P500534,C100405,Health,Broker,Ahmedabad,2027-02-17,32190,13.2,No Claim,0,No,0.194,Low,Help set up auto-debit
+P505951,C104569,Health,Online,Hyderabad,2027-02-15,20010,21.9,No Claim,0,Yes,0.194,Low,Offer a lower plan or loyalty discount
+P507156,C105497,Health,Agent,Surat,2027-02-03,16230,10.1,Approved,0,No,0.194,Low,Help set up auto-debit
+P510215,C107825,Health,Online,Delhi,2027-02-28,13730,19.1,No Claim,0,Yes,0.194,Low,Offer a lower plan or loyalty discount
+P500829,C100623,Term Life,Agent,Bengaluru,2026-12-17,27230,0.4,No Claim,0,No,0.193,Low,Help set up auto-debit
+P505072,C103901,Health,Bancassurance,Kolkata,2027-02-16,32390,18.3,No Claim,0,No,0.193,Low,Offer a lower plan or loyalty discount; Help set up auto-debit
+P510563,C108097,Health,Agent,Delhi,2027-02-10,12500,3.9,Approved,0,No,0.193,Low,Help set up auto-debit
+P503274,C102505,Health,Broker,Chennai,2027-01-11,38950,6.9,No Claim,0,No,0.192,Low,Help set up auto-debit
+P500843,C100636,Health,Online,Hyderabad,2026-12-14,20420,10.7,No Claim,0,Yes,0.192,Low,Standard renewal reminder
+P500767,C100581,Term Life,Online,Muzaffarpur,2026-12-28,13240,1.1,No Claim,0,No,0.192,Low,Help set up auto-debit
+P500904,C100684,Health,Online,Bengaluru,2027-01-24,18730,19.0,No Claim,0,No,0.191,Low,Offer a lower plan or loyalty discount; Help set up auto-debit
+P504391,C103359,Health,Broker,Ahmedabad,2027-01-26,25600,12.1,Approved,1,No,0.191,Low,Close the open service ticket before renewal; Help set up auto-debit
+P507242,C105563,Motor,Online,Muzaffarpur,2026-12-30,14040,15.4,No Claim,0,Yes,0.191,Low,Offer a lower plan or loyalty discount
+P507849,C106026,Motor,Online,Pune,2026-12-24,3910,15.3,No Claim,0,Yes,0.191,Low,Offer a lower plan or loyalty discount
+P500001,C100000,Motor,Agent,Bengaluru,2027-01-25,8490,8.6,No Claim,0,No,0.19,Low,Help set up auto-debit
+P500214,C100159,Motor,Agent,Lucknow,2027-01-15,10620,2.8,No Claim,0,No,0.19,Low,Help set up auto-debit
+P509731,C107469,Health,Agent,Hyderabad,2026-12-20,25110,19.7,No Claim,0,No,0.19,Low,Offer a lower plan or loyalty discount; Help set up auto-debit
+P507267,C105583,Health,Agent,Gwalior,2026-12-19,15190,21.0,No Claim,0,No,0.19,Low,Offer a lower plan or loyalty discount; Help set up auto-debit
+P502782,C102142,Health,Bancassurance,Kolkata,2027-02-28,34140,12.0,No Claim,0,No,0.19,Low,Help set up auto-debit
+P505792,C104448,Health,Agent,Kolkata,2027-02-05,32140,14.6,No Claim,0,Yes,0.19,Low,Standard renewal reminder
+P512251,C109359,Health,Agent,Chandigarh,2026-12-27,22360,5.8,No Claim,0,No,0.19,Low,Help set up auto-debit
+P510234,C107839,Health,Agent,Delhi,2027-01-10,23430,13.1,No Claim,0,No,0.189,Low,Help set up auto-debit
+P504378,C103348,Motor,Online,Hyderabad,2027-02-09,18740,-2.1,No Claim,0,Yes,0.189,Low,Standard renewal reminder
+P501822,C101400,Health,Agent,Chennai,2027-01-04,45150,9.9,Approved,0,No,0.189,Low,Help set up auto-debit
+P507688,C105909,Health,Agent,Pune,2027-02-13,16410,12.2,No Claim,0,No,0.189,Low,Help set up auto-debit
+P509358,C107179,Health,Online,Hyderabad,2027-01-18,20150,18.9,No Claim,0,Yes,0.188,Low,Offer a lower plan or loyalty discount
+P500520,C100394,Term Life,Broker,Gwalior,2026-12-04,25850,2.1,No Claim,0,No,0.188,Low,Help set up auto-debit
+P500559,C100420,Term Life,Agent,Ahmedabad,2026-12-25,17690,-0.7,No Claim,0,No,0.188,Low,Help set up auto-debit
+P506973,C105356,Motor,Agent,Chandigarh,2027-02-16,13690,-6.4,No Claim,0,No,0.188,Low,Help set up auto-debit
+P510246,C107848,Health,Online,Surat,2026-12-07,31460,4.2,Approved,0,No,0.187,Low,Help set up auto-debit
+P504739,C103624,Health,Bancassurance,Bhopal,2027-01-08,29210,11.0,No Claim,0,Yes,0.186,Low,Standard renewal reminder
+P500646,C100490,Motor,Agent,Ahmedabad,2027-01-26,9130,3.8,No Claim,0,Yes,0.186,Low,Standard renewal reminder
+P506096,C104688,Term Life,Agent,Jaipur,2026-12-18,11710,0.5,No Claim,0,No,0.186,Low,Help set up auto-debit
+P506220,C104784,Motor,Online,Bengaluru,2027-02-21,17560,-5.9,No Claim,0,No,0.185,Low,Help set up auto-debit
+P506105,C104695,Motor,Online,Delhi,2026-12-31,13740,-2.8,No Claim,0,Yes,0.185,Low,Standard renewal reminder
+P503484,C102668,Motor,Bancassurance,Delhi,2027-02-09,5910,2.1,No Claim,0,No,0.185,Low,Help set up auto-debit
+P509277,C107116,Motor,Agent,Lucknow,2027-02-26,18760,8.5,No Claim,0,Yes,0.185,Low,Standard renewal reminder
+P504386,C103354,Health,Bancassurance,Bengaluru,2027-01-15,22500,5.4,Partially Approved,0,No,0.185,Low,Claims team call to explain the claim decision; Help set up auto-debit
+P512528,C109546,Motor,Online,Bhopal,2027-01-15,11330,-6.7,No Claim,0,No,0.185,Low,Help set up auto-debit
+P504838,C103707,Health,Agent,Kochi,2027-01-06,27600,15.0,No Claim,0,No,0.185,Low,Help set up auto-debit
+P505210,C104007,Motor,Bancassurance,Mumbai,2026-12-03,12230,3.1,No Claim,0,Yes,0.184,Low,Standard renewal reminder
+P509230,C107078,Term Life,Broker,Kochi,2027-02-27,18010,1.0,No Claim,0,No,0.184,Low,Help set up auto-debit
+P507537,C105789,Health,Bancassurance,Kolkata,2027-01-03,30040,18.1,No Claim,0,Yes,0.183,Low,Offer a lower plan or loyalty discount
+P506965,C105352,Motor,Agent,Mumbai,2026-12-18,14620,-1.3,No Claim,1,No,0.183,Low,Close the open service ticket before renewal; Help set up auto-debit
+P505642,C104328,Health,Online,Lucknow,2027-02-05,28390,12.2,No Claim,0,Yes,0.183,Low,Standard renewal reminder
+P507140,C105484,Health,Agent,Mumbai,2027-01-17,18490,9.0,No Claim,0,No,0.182,Low,Help set up auto-debit
+P505194,C103994,Motor,Agent,Mumbai,2027-01-15,15650,13.2,No Claim,0,No,0.182,Low,Help set up auto-debit
+P500318,C100240,Health,Online,Kochi,2027-02-10,20650,12.4,No Claim,0,No,0.182,Low,Help set up auto-debit
+P502515,C101936,Motor,Online,Sagar,2026-12-08,17150,-2.3,No Claim,0,Yes,0.182,Low,Standard renewal reminder
+P507937,C106093,Motor,Online,Pune,2027-01-26,9700,6.6,No Claim,0,Yes,0.182,Low,Standard renewal reminder
+P502383,C101835,Health,Online,Bengaluru,2027-01-28,13000,9.1,No Claim,0,Yes,0.182,Low,Standard renewal reminder
+P501693,C101298,Health,Bancassurance,Indore,2026-12-05,20560,11.9,No Claim,0,No,0.181,Low,Help set up auto-debit
+P512632,C109624,Health,Bancassurance,Bhopal,2027-02-12,41900,13.8,No Claim,0,Yes,0.181,Low,Standard renewal reminder
+P501774,C101360,Term Life,Bancassurance,Pune,2027-02-19,9890,1.0,No Claim,0,No,0.18,Low,Help set up auto-debit
+P512409,C109464,Health,Broker,Ahmedabad,2027-02-08,10700,8.0,No Claim,0,No,0.18,Low,Help set up auto-debit
+P511581,C108857,Health,Agent,Delhi,2027-01-18,21870,6.4,Partially Approved,0,Yes,0.18,Low,Claims team call to explain the claim decision
+P511020,C108433,Motor,Agent,Jaipur,2027-02-01,20160,0.5,Approved,0,No,0.18,Low,Help set up auto-debit
+P505804,C104457,Health,Agent,Bengaluru,2027-02-15,34880,11.5,No Claim,1,No,0.179,Low,Close the open service ticket before renewal; Help set up auto-debit
+P505508,C104232,Term Life,Bancassurance,Mumbai,2027-01-28,13710,0.0,No Claim,0,No,0.179,Low,Help set up auto-debit
+P506658,C105121,Term Life,Online,Muzaffarpur,2026-12-05,7260,-0.1,No Claim,0,Yes,0.179,Low,Standard renewal reminder
+P508153,C106259,Term Life,Agent,Surat,2026-12-14,12710,1.0,No Claim,0,No,0.179,Low,Help set up auto-debit
+P503435,C102631,Health,Online,Pune,2027-02-09,32550,17.3,No Claim,0,Yes,0.178,Low,Offer a lower plan or loyalty discount
+P504550,C103484,Health,Broker,Chennai,2027-02-13,23840,12.8,No Claim,0,No,0.178,Low,Help set up auto-debit
+P511327,C108652,Health,Bancassurance,Kolkata,2026-12-09,20650,18.3,No Claim,0,Yes,0.177,Low,Offer a lower plan or loyalty discount
+P505181,C103984,Health,Agent,Mumbai,2027-01-29,12670,10.1,Approved,0,No,0.177,Low,Help set up auto-debit
+P500537,C100406,Motor,Online,Kochi,2027-01-03,11700,6.9,Partially Approved,0,No,0.177,Low,Claims team call to explain the claim decision; Help set up auto-debit
+P511898,C109092,Health,Agent,Kochi,2026-12-06,21990,16.5,Approved,0,No,0.177,Low,Offer a lower plan or loyalty discount; Help set up auto-debit
+P503240,C102479,Term Life,Agent,Hyderabad,2027-02-08,8270,1.1,No Claim,0,No,0.176,Low,Help set up auto-debit
+P503966,C103033,Motor,Agent,Ahmedabad,2027-01-12,12240,10.0,No Claim,0,No,0.176,Low,Help set up auto-debit
+P508750,C106709,Health,Online,Kolkata,2026-12-12,22880,11.2,No Claim,0,Yes,0.175,Low,Standard renewal reminder
+P512100,C109245,Motor,Broker,Gwalior,2026-12-31,26510,0.6,No Claim,0,Yes,0.175,Low,Standard renewal reminder
+P510837,C108297,Term Life,Agent,Ahmedabad,2027-01-22,13640,0.4,No Claim,0,No,0.175,Low,Help set up auto-debit
+P501276,C100974,Health,Bancassurance,Nagpur,2027-01-11,9410,4.7,No Claim,0,No,0.175,Low,Help set up auto-debit
+P506723,C105171,Term Life,Agent,Hyderabad,2027-02-06,15600,0.7,No Claim,0,No,0.173,Low,Help set up auto-debit
+P505319,C104089,Motor,Online,Delhi,2027-01-15,11160,-3.8,No Claim,0,Yes,0.173,Low,Standard renewal reminder
+P512166,C109294,Motor,Agent,Satara,2027-01-22,7830,-8.0,No Claim,0,Yes,0.173,Low,Standard renewal reminder
+P512608,C109606,Motor,Online,Delhi,2027-02-12,19790,-1.2,No Claim,0,Yes,0.172,Low,Standard renewal reminder
+P511576,C108852,Motor,Agent,Nagpur,2026-12-30,9510,-8.5,No Claim,0,No,0.172,Low,Help set up auto-debit
+P511559,C108838,Motor,Broker,Patna,2027-01-30,6090,-3.3,No Claim,0,Yes,0.172,Low,Standard renewal reminder
+P501465,C101121,Health,Online,Mumbai,2027-01-03,24550,15.9,No Claim,0,Yes,0.171,Low,Offer a lower plan or loyalty discount
+P510314,C107899,Term Life,Bancassurance,Hyderabad,2027-02-28,25870,1.7,No Claim,0,No,0.171,Low,Help set up auto-debit
+P501694,C101299,Health,Bancassurance,Chennai,2027-02-09,28560,8.1,No Claim,0,Yes,0.171,Low,Standard renewal reminder
+P505357,C104117,Motor,Agent,Kolkata,2027-01-15,17630,-4.5,Partially Approved,0,No,0.17,Low,Claims team call to explain the claim decision; Help set up auto-debit
+P501760,C101350,Health,Bancassurance,Mumbai,2027-01-24,19170,12.0,No Claim,0,Yes,0.17,Low,Standard renewal reminder
+P510467,C108020,Term Life,Online,Bhilwara,2027-02-28,19140,2.1,No Claim,1,No,0.17,Low,Close the open service ticket before renewal; Help set up auto-debit
+P500544,C100409,Health,Bancassurance,Ahmedabad,2027-01-21,27870,20.9,No Claim,0,Yes,0.17,Low,Offer a lower plan or loyalty discount
+P508652,C106633,Health,Agent,Lucknow,2027-01-08,13360,7.7,No Claim,0,No,0.17,Low,Help set up auto-debit
+P501449,C101110,Term Life,Agent,Kochi,2027-01-10,43710,-1.1,No Claim,0,No,0.169,Low,Help set up auto-debit
+P502587,C101989,Motor,Bancassurance,Mumbai,2027-02-26,33830,15.3,No Claim,0,No,0.169,Low,Offer a lower plan or loyalty discount; Help set up auto-debit
+P511958,C109133,Health,Agent,Delhi,2027-01-05,14790,-6.6,No Claim,0,No,0.169,Low,Help set up auto-debit
+P501799,C101380,Health,Agent,Pune,2026-12-24,23890,14.9,No Claim,0,No,0.169,Low,Help set up auto-debit
+P500794,C100599,Motor,Agent,Pune,2026-12-22,7780,-0.9,No Claim,0,Yes,0.169,Low,Standard renewal reminder
+P508167,C106271,Motor,Online,Patna,2026-12-27,11450,0.5,No Claim,0,Yes,0.169,Low,Standard renewal reminder
+P502715,C102091,Health,Online,Muzaffarpur,2027-01-03,21680,25.8,No Claim,0,Yes,0.169,Low,Offer a lower plan or loyalty discount
+P511509,C108796,Health,Bancassurance,Hyderabad,2027-02-22,44880,18.6,Approved,0,No,0.168,Low,Offer a lower plan or loyalty discount; Help set up auto-debit
+P509691,C107437,Motor,Agent,Chandigarh,2027-01-26,12410,6.1,Approved,0,Yes,0.167,Low,Standard renewal reminder
+P511522,C108807,Term Life,Broker,Nagpur,2026-12-18,15920,0.8,No Claim,0,No,0.167,Low,Help set up auto-debit
+P503890,C102978,Health,Online,Ahmedabad,2027-02-13,20110,11.1,No Claim,0,No,0.167,Low,Help set up auto-debit
+P505020,C103853,Term Life,Online,Gwalior,2027-02-08,17690,-1.4,No Claim,0,No,0.167,Low,Help set up auto-debit
+P500446,C100336,Health,Online,Pune,2026-12-01,14980,20.2,Approved,0,Yes,0.167,Low,Offer a lower plan or loyalty discount
+P506152,C104732,Health,Online,Mumbai,2027-01-24,26310,0.8,No Claim,0,No,0.167,Low,Help set up auto-debit
+P506070,C104665,Motor,Agent,Gwalior,2027-02-11,30870,2.7,Approved,0,No,0.167,Low,Help set up auto-debit
+P505425,C104167,Health,Online,Mumbai,2027-02-17,15270,12.9,No Claim,0,Yes,0.167,Low,Standard renewal reminder
+P507546,C105798,Health,Agent,Bhopal,2026-12-05,18130,14.7,No Claim,1,Yes,0.166,Low,Close the open service ticket before renewal
+P510357,C107930,Motor,Broker,Jaipur,2027-02-25,12840,12.3,No Claim,0,Yes,0.166,Low,Standard renewal reminder
+P500631,C100476,Term Life,Agent,Chandigarh,2026-12-23,30690,1.7,No Claim,0,No,0.165,Low,Help set up auto-debit
+P500620,C100467,Term Life,Agent,Bhilwara,2027-02-03,15670,-0.4,No Claim,0,No,0.165,Low,Help set up auto-debit
+P508888,C106822,Health,Broker,Mumbai,2027-02-24,56300,7.7,Approved,0,No,0.165,Low,Help set up auto-debit
+P509908,C107598,Health,Online,Patna,2026-12-03,26660,5.2,No Claim,0,Yes,0.165,Low,Standard renewal reminder
+P507910,C106073,Term Life,Broker,Bhopal,2026-12-01,30730,0.5,No Claim,0,No,0.164,Low,Help set up auto-debit
+P500573,C100431,Motor,Bancassurance,Chandigarh,2026-12-06,8480,6.1,Approved,0,Yes,0.164,Low,Standard renewal reminder
+P512239,C109349,Motor,Bancassurance,Chandigarh,2026-12-01,12440,-3.9,No Claim,0,No,0.164,Low,Help set up auto-debit
+P511645,C108904,Motor,Broker,Chennai,2026-12-13,11050,-4.9,No Claim,0,No,0.164,Low,Help set up auto-debit
+P512893,C109823,Health,Agent,Indore,2027-01-04,17690,17.5,No Claim,0,Yes,0.164,Low,Offer a lower plan or loyalty discount
+P505585,C104290,Motor,Online,Gwalior,2027-01-20,22900,6.6,No Claim,0,Yes,0.164,Low,Standard renewal reminder
+P510882,C108328,Motor,Bancassurance,Indore,2026-12-22,18680,-4.0,No Claim,0,Yes,0.164,Low,Standard renewal reminder
+P511139,C108520,Health,Online,Surat,2027-02-18,17040,9.3,Approved,0,No,0.163,Low,Help set up auto-debit
+P503685,C102814,Motor,Agent,Surat,2027-02-23,16400,1.5,No Claim,0,Yes,0.163,Low,Standard renewal reminder
+P502850,C102189,Health,Agent,Ahmedabad,2027-01-08,38700,-1.4,No Claim,0,No,0.162,Low,Help set up auto-debit
+P503032,C102316,Health,Online,Gwalior,2027-02-22,10370,-3.0,No Claim,1,Yes,0.162,Low,Close the open service ticket before renewal
+P510178,C107797,Health,Online,Delhi,2027-02-14,33240,23.0,No Claim,0,Yes,0.162,Low,Offer a lower plan or loyalty discount
+P504383,C103352,Health,Broker,Bengaluru,2027-01-02,24400,7.3,Approved,0,No,0.162,Low,Help set up auto-debit
+P504036,C103082,Motor,Agent,Chennai,2026-12-05,22180,-6.8,No Claim,0,No,0.161,Low,Help set up auto-debit
+P509496,C107286,Term Life,Agent,Ahmedabad,2027-02-07,11020,0.3,No Claim,0,No,0.161,Low,Help set up auto-debit
+P504290,C103280,Motor,Online,Delhi,2027-01-19,6500,-3.6,No Claim,0,Yes,0.161,Low,Standard renewal reminder
+P505727,C104399,Motor,Bancassurance,Kochi,2027-01-27,26450,3.4,No Claim,0,Yes,0.161,Low,Standard renewal reminder
+P503292,C102517,Health,Bancassurance,Nagpur,2027-02-18,29630,17.3,No Claim,0,Yes,0.161,Low,Offer a lower plan or loyalty discount
+P510354,C107929,Health,Agent,Sagar,2027-01-22,33070,3.8,No Claim,0,No,0.16,Low,Help set up auto-debit
+P502402,C101848,Motor,Agent,Kochi,2027-02-28,11370,8.2,No Claim,0,No,0.16,Low,Help set up auto-debit
+P507814,C106001,Motor,Broker,Kolkata,2026-12-10,23450,9.6,No Claim,0,Yes,0.16,Low,Standard renewal reminder
+P511622,C108887,Health,Bancassurance,Sagar,2027-01-06,10700,11.3,No Claim,0,No,0.16,Low,Help set up auto-debit
+P504133,C103153,Term Life,Online,Chennai,2026-12-27,13380,2.1,No Claim,0,No,0.16,Low,Help set up auto-debit
+P512604,C109602,Health,Online,Indore,2027-02-04,19680,26.6,Approved,0,Yes,0.16,Low,Offer a lower plan or loyalty discount
+P512335,C109415,Health,Agent,Gwalior,2027-02-28,20430,11.0,Approved,0,No,0.16,Low,Help set up auto-debit
+P506329,C104865,Term Life,Agent,Kochi,2027-01-01,12410,1.0,No Claim,0,No,0.16,Low,Help set up auto-debit
+P511684,C108932,Motor,Agent,Bengaluru,2027-02-20,16810,-1.2,No Claim,0,Yes,0.159,Low,Standard renewal reminder
+P510756,C108243,Health,Online,Delhi,2026-12-13,37650,17.6,No Claim,0,No,0.159,Low,Offer a lower plan or loyalty discount; Help set up auto-debit
+P504363,C103336,Motor,Agent,Muzaffarpur,2027-01-12,7920,2.5,No Claim,0,No,0.159,Low,Help set up auto-debit
+P510224,C107832,Health,Agent,Chennai,2027-01-04,17970,16.1,No Claim,0,No,0.159,Low,Offer a lower plan or loyalty discount; Help set up auto-debit
+P502531,C101947,Motor,Agent,Jaipur,2027-01-29,7000,10.6,Approved,0,No,0.159,Low,Help set up auto-debit
+P509255,C107099,Term Life,Broker,Sagar,2027-02-18,16870,2.6,No Claim,0,No,0.159,Low,Help set up auto-debit
+P512691,C109669,Motor,Agent,Chennai,2027-01-21,15520,-6.8,No Claim,0,No,0.158,Low,Help set up auto-debit
+P503226,C102467,Motor,Agent,Kolkata,2027-02-25,13800,-15.0,Approved,0,No,0.158,Low,Help set up auto-debit
+P506032,C104633,Motor,Agent,Delhi,2027-01-13,14050,-3.9,No Claim,0,No,0.158,Low,Help set up auto-debit
+P506369,C104896,Health,Bancassurance,Bengaluru,2027-01-07,19050,4.0,No Claim,0,No,0.158,Low,Help set up auto-debit
+P510592,C108117,Motor,Agent,Kolkata,2027-01-19,9490,10.9,No Claim,0,Yes,0.158,Low,Standard renewal reminder
+P508821,C106768,Health,Agent,Kolkata,2026-12-28,26430,3.7,No Claim,0,No,0.157,Low,Help set up auto-debit
+P503046,C102328,Health,Agent,Kolkata,2026-12-07,26810,7.8,No Claim,0,No,0.156,Low,Help set up auto-debit
+P503571,C102729,Health,Bancassurance,Delhi,2027-01-24,19950,16.7,No Claim,0,Yes,0.156,Low,Offer a lower plan or loyalty discount
+P504977,C103819,Health,Bancassurance,Delhi,2027-02-21,17480,28.2,Approved,0,Yes,0.156,Low,Offer a lower plan or loyalty discount
+P500212,C100157,Motor,Agent,Kochi,2027-02-24,21520,-1.5,No Claim,0,Yes,0.156,Low,Standard renewal reminder
+P512718,C109688,Health,Agent,Ahmedabad,2026-12-28,33790,20.8,No Claim,0,Yes,0.156,Low,Offer a lower plan or loyalty discount
+P504506,C103451,Health,Broker,Bengaluru,2027-02-26,19560,12.0,No Claim,0,No,0.156,Low,Help set up auto-debit
+P510260,C107860,Term Life,Online,Hyderabad,2027-02-20,10610,-0.5,No Claim,0,No,0.156,Low,Help set up auto-debit
+P512374,C109443,Motor,Agent,Indore,2026-12-10,8230,-1.3,No Claim,1,No,0.156,Low,Close the open service ticket before renewal; Help set up auto-debit
+P503039,C102322,Health,Agent,Lucknow,2027-02-13,23420,6.8,No Claim,0,No,0.155,Low,Help set up auto-debit
+P510794,C108267,Motor,Online,Gwalior,2027-02-01,21050,2.1,Approved,0,Yes,0.155,Low,Standard renewal reminder
+P505561,C104274,Motor,Agent,Kochi,2027-02-14,21570,11.9,No Claim,0,No,0.155,Low,Help set up auto-debit
+P507204,C105536,Term Life,Agent,Nagpur,2027-02-08,7730,-2.9,No Claim,0,No,0.155,Low,Help set up auto-debit
+P506241,C104799,Health,Agent,Pune,2026-12-01,17910,18.8,No Claim,0,No,0.154,Low,Offer a lower plan or loyalty discount; Help set up auto-debit
+P502371,C101824,Motor,Bancassurance,Bhopal,2026-12-16,5470,-3.9,No Claim,0,Yes,0.154,Low,Standard renewal reminder
+P511200,C108561,Motor,Agent,Delhi,2026-12-10,19410,2.5,No Claim,0,Yes,0.154,Low,Standard renewal reminder
+P506150,C104730,Motor,Online,Bhopal,2027-01-09,8970,1.6,No Claim,0,No,0.154,Low,Help set up auto-debit
+P500615,C100463,Health,Bancassurance,Kolkata,2027-01-11,16350,15.1,No Claim,0,Yes,0.153,Low,Offer a lower plan or loyalty discount
+P510766,C108247,Health,Agent,Surat,2027-02-08,15440,6.3,No Claim,0,No,0.153,Low,Help set up auto-debit
+P508082,C106202,Health,Agent,Mumbai,2027-01-14,35170,14.3,No Claim,0,Yes,0.152,Low,Standard renewal reminder
+P501524,C101171,Health,Agent,Mumbai,2027-02-21,15570,10.0,No Claim,0,Yes,0.152,Low,Standard renewal reminder
+P506463,C104968,Health,Online,Bhopal,2026-12-01,17880,14.0,No Claim,0,Yes,0.152,Low,Standard renewal reminder
+P500686,C100525,Health,Agent,Mumbai,2027-01-09,12730,4.9,No Claim,0,No,0.152,Low,Help set up auto-debit
+P511305,C108636,Health,Agent,Kochi,2027-01-10,29610,4.5,No Claim,0,No,0.151,Low,Help set up auto-debit
+P504289,C103279,Motor,Bancassurance,Mumbai,2027-01-10,16510,-0.3,No Claim,0,No,0.151,Low,Help set up auto-debit
+P511616,C108881,Motor,Agent,Patna,2027-02-21,5600,10.9,No Claim,0,Yes,0.15,Low,Standard renewal reminder
+P507596,C105834,Term Life,Broker,Bengaluru,2027-02-26,22220,-0.7,No Claim,0,No,0.15,Low,Help set up auto-debit
+P511960,C109135,Health,Agent,Mumbai,2027-02-04,24310,4.7,No Claim,0,No,0.15,Low,Help set up auto-debit
+P509991,C107662,Term Life,Online,Jaipur,2026-12-01,16450,-1.7,No Claim,0,No,0.149,Low,Help set up auto-debit
+P506321,C104859,Motor,Bancassurance,Bengaluru,2026-12-10,30960,2.4,No Claim,0,No,0.149,Low,Help set up auto-debit
+P501123,C100855,Health,Bancassurance,Kolkata,2026-12-19,19010,18.1,Approved,0,Yes,0.149,Low,Offer a lower plan or loyalty discount
+P500819,C100615,Health,Bancassurance,Chennai,2027-01-18,16110,10.2,No Claim,0,Yes,0.148,Low,Standard renewal reminder
+P509984,C107656,Health,Online,Pune,2027-01-24,17960,0.9,No Claim,0,Yes,0.148,Low,Standard renewal reminder
+P504350,C103327,Motor,Agent,Kochi,2026-12-12,13880,8.2,No Claim,0,No,0.148,Low,Help set up auto-debit
+P506023,C104626,Motor,Bancassurance,Indore,2026-12-11,7680,-4.2,No Claim,0,Yes,0.148,Low,Standard renewal reminder
+P506655,C105119,Motor,Online,Hyderabad,2027-01-03,14260,21.2,No Claim,0,Yes,0.148,Low,Offer a lower plan or loyalty discount
+P503448,C102641,Term Life,Online,Kochi,2027-02-14,23760,-1.2,No Claim,0,No,0.148,Low,Help set up auto-debit
+P510722,C108216,Health,Agent,Hyderabad,2027-01-29,25410,-2.8,Approved,0,No,0.148,Low,Help set up auto-debit
+P508724,C106689,Health,Agent,Chandigarh,2027-02-05,44690,2.9,Partially Approved,0,Yes,0.147,Low,Claims team call to explain the claim decision
+P504259,C103251,Term Life,Bancassurance,Ahmedabad,2026-12-15,16120,0.3,No Claim,0,No,0.147,Low,Help set up auto-debit
+P512512,C109535,Motor,Online,Chennai,2027-01-24,8790,5.3,No Claim,0,Yes,0.146,Low,Standard renewal reminder
+P510727,C108220,Motor,Bancassurance,Delhi,2027-01-31,23430,-6.4,No Claim,0,Yes,0.146,Low,Standard renewal reminder
+P502404,C101849,Motor,Broker,Chennai,2027-02-04,15240,2.8,No Claim,0,Yes,0.146,Low,Standard renewal reminder
+P502466,C101894,Health,Online,Lucknow,2027-02-04,15830,-4.3,No Claim,0,Yes,0.146,Low,Standard renewal reminder
+P512060,C109215,Health,Agent,Surat,2027-02-12,65690,26.3,No Claim,0,Yes,0.146,Low,Offer a lower plan or loyalty discount
+P511834,C109045,Health,Online,Ahmedabad,2026-12-26,14400,4.0,No Claim,0,No,0.146,Low,Help set up auto-debit
+P507290,C105598,Motor,Bancassurance,Chennai,2027-02-11,7600,-2.6,Partially Approved,0,Yes,0.146,Low,Claims team call to explain the claim decision
+P509642,C107397,Motor,Agent,Hyderabad,2027-02-13,16500,-1.6,No Claim,0,No,0.146,Low,Help set up auto-debit
+P507211,C105541,Term Life,Bancassurance,Nagpur,2027-02-09,17040,-1.7,No Claim,0,No,0.145,Low,Help set up auto-debit
+P510185,C107803,Health,Broker,Hyderabad,2027-02-09,25490,10.5,No Claim,0,No,0.145,Low,Help set up auto-debit
+P507031,C105398,Health,Agent,Hyderabad,2027-02-22,8050,4.4,No Claim,0,Yes,0.145,Low,Standard renewal reminder
+P509520,C107306,Motor,Bancassurance,Kochi,2026-12-15,6300,-7.2,No Claim,0,Yes,0.145,Low,Standard renewal reminder
+P504565,C103495,Term Life,Online,Mumbai,2026-12-24,16620,-0.4,No Claim,0,No,0.145,Low,Help set up auto-debit
+P502895,C102225,Motor,Bancassurance,Muzaffarpur,2027-01-11,9370,14.1,Approved,0,Yes,0.145,Low,Standard renewal reminder
+P509775,C107501,Motor,Agent,Surat,2027-02-22,8110,-6.6,No Claim,0,No,0.144,Low,Help set up auto-debit
+P507184,C105520,Health,Online,Nagpur,2027-01-02,30470,16.5,Approved,0,Yes,0.144,Low,Offer a lower plan or loyalty discount
+P507160,C105501,Motor,Agent,Patna,2027-01-21,18090,-12.9,No Claim,0,No,0.144,Low,Help set up auto-debit
+P502152,C101660,Motor,Bancassurance,Bhilwara,2027-02-26,13940,1.3,Approved,0,Yes,0.144,Low,Standard renewal reminder
+P512443,C109490,Health,Online,Kolkata,2026-12-26,32790,13.7,Approved,0,Yes,0.144,Low,Standard renewal reminder
+P506717,C105167,Term Life,Agent,Patna,2027-01-11,13650,-1.0,No Claim,0,No,0.143,Low,Help set up auto-debit
+P508229,C106319,Health,Online,Pune,2026-12-24,20310,4.2,No Claim,0,Yes,0.143,Low,Standard renewal reminder
+P512562,C109571,Health,Online,Chennai,2027-01-13,21940,6.7,No Claim,0,No,0.143,Low,Help set up auto-debit
+P510175,C107796,Term Life,Online,Kolkata,2027-01-08,16350,-1.7,No Claim,0,No,0.143,Low,Help set up auto-debit
+P511446,C108749,Health,Agent,Ahmedabad,2027-02-19,19540,5.7,No Claim,0,No,0.143,Low,Help set up auto-debit
+P505347,C104108,Health,Agent,Rewa,2027-02-09,24140,19.4,No Claim,0,Yes,0.142,Low,Offer a lower plan or loyalty discount
+P509548,C107327,Motor,Online,Chennai,2027-02-02,10380,5.4,Approved,0,Yes,0.142,Low,Standard renewal reminder
+P502381,C101833,Motor,Agent,Chandigarh,2027-02-04,15200,6.1,Approved,0,Yes,0.142,Low,Standard renewal reminder
+P509161,C107028,Term Life,Agent,Ahmedabad,2026-12-29,13790,-0.9,No Claim,0,No,0.142,Low,Help set up auto-debit
+P507159,C105500,Health,Online,Bengaluru,2027-01-28,17910,13.1,No Claim,0,Yes,0.142,Low,Standard renewal reminder
+P512998,C109906,Health,Agent,Pune,2027-01-09,34760,17.4,No Claim,0,No,0.142,Low,Offer a lower plan or loyalty discount; Help set up auto-debit
+P502821,C102171,Term Life,Agent,Gwalior,2027-01-17,11480,3.4,No Claim,0,No,0.141,Low,Help set up auto-debit
+P502770,C102132,Motor,Bancassurance,Kolkata,2027-01-19,12750,14.8,No Claim,0,Yes,0.141,Low,Standard renewal reminder
+P505136,C103948,Health,Broker,Chennai,2027-01-17,31670,12.4,No Claim,0,No,0.14,Low,Help set up auto-debit
+P510692,C108194,Health,Agent,Gwalior,2026-12-27,41690,4.9,No Claim,0,No,0.14,Low,Help set up auto-debit
+P510959,C108387,Health,Online,Chennai,2027-01-28,31160,10.8,No Claim,0,No,0.14,Low,Help set up auto-debit
+P500380,C100289,Term Life,Online,Bengaluru,2026-12-27,19350,-1.1,No Claim,0,No,0.14,Low,Help set up auto-debit
+P508698,C106668,Health,Agent,Mumbai,2027-01-19,17640,5.6,Approved,0,No,0.14,Low,Help set up auto-debit
+P501932,C101488,Health,Agent,Chennai,2027-01-24,16420,6.0,Approved,0,No,0.139,Low,Help set up auto-debit
+P503705,C102830,Health,Agent,Bengaluru,2027-02-07,16180,20.7,No Claim,0,Yes,0.139,Low,Offer a lower plan or loyalty discount
+P506462,C104967,Term Life,Agent,Chandigarh,2027-01-23,15020,-1.8,No Claim,0,No,0.139,Low,Help set up auto-debit
+P501915,C101472,Motor,Agent,Nagpur,2027-02-27,16410,7.9,No Claim,0,Yes,0.139,Low,Standard renewal reminder
+P500745,C100567,Health,Online,Muzaffarpur,2027-02-12,27850,11.3,No Claim,0,Yes,0.139,Low,Standard renewal reminder
+P505008,C103844,Motor,Agent,Pune,2027-02-06,14910,-9.0,No Claim,0,Yes,0.138,Low,Standard renewal reminder
+P506195,C104764,Health,Online,Delhi,2027-01-29,18260,-0.6,No Claim,0,Yes,0.138,Low,Standard renewal reminder
+P511258,C108600,Health,Bancassurance,Patna,2026-12-11,38100,13.8,No Claim,1,Yes,0.138,Low,Close the open service ticket before renewal
+P509957,C107635,Health,Bancassurance,Hyderabad,2027-01-15,13550,6.5,No Claim,0,Yes,0.138,Low,Standard renewal reminder
+P500756,C100574,Term Life,Broker,Mumbai,2027-02-06,12580,-0.1,No Claim,0,No,0.138,Low,Help set up auto-debit
+P506606,C105084,Term Life,Bancassurance,Sagar,2027-01-05,29540,-3.2,No Claim,0,No,0.137,Low,Help set up auto-debit
+P506637,C105105,Health,Online,Hyderabad,2027-02-08,10440,15.4,No Claim,0,Yes,0.137,Low,Offer a lower plan or loyalty discount
+P504527,C103467,Health,Online,Bengaluru,2026-12-21,12600,10.8,No Claim,0,Yes,0.137,Low,Standard renewal reminder
+P502077,C101601,Term Life,Agent,Pune,2027-02-10,23030,0.4,No Claim,0,No,0.137,Low,Help set up auto-debit
+P502652,C102041,Motor,Agent,Patna,2027-01-02,19310,7.2,No Claim,0,No,0.137,Low,Help set up auto-debit
+P511160,C108536,Motor,Agent,Hyderabad,2027-02-16,12880,2.5,No Claim,0,Yes,0.137,Low,Standard renewal reminder
+P509366,C107185,Health,Online,Bengaluru,2027-02-11,12630,13.8,Approved,0,Yes,0.137,Low,Standard renewal reminder
+P505402,C104149,Health,Online,Pune,2026-12-07,18660,9.8,No Claim,0,Yes,0.137,Low,Standard renewal reminder
+P508326,C106393,Motor,Online,Bengaluru,2027-02-21,8430,-0.4,No Claim,0,Yes,0.137,Low,Standard renewal reminder
+P503320,C102539,Term Life,Agent,Mumbai,2027-01-08,20910,-0.5,No Claim,0,No,0.136,Low,Help set up auto-debit
+P504750,C103633,Health,Bancassurance,Mumbai,2027-02-24,20930,6.0,No Claim,0,Yes,0.136,Low,Standard renewal reminder
+P502741,C102112,Health,Bancassurance,Bhopal,2027-02-05,23890,2.5,No Claim,0,No,0.136,Low,Help set up auto-debit
+P501571,C101206,Motor,Agent,Mumbai,2027-02-24,19410,-6.8,No Claim,0,Yes,0.136,Low,Standard renewal reminder
+P504037,C103082,Term Life,Online,Chennai,2027-01-18,18480,-1.2,No Claim,0,No,0.136,Low,Help set up auto-debit
+P501273,C100971,Motor,Bancassurance,Ahmedabad,2027-02-08,23380,-1.2,No Claim,0,Yes,0.135,Low,Standard renewal reminder
+P512083,C109231,Term Life,Agent,Kolkata,2027-02-09,27620,1.2,No Claim,0,No,0.135,Low,Help set up auto-debit
+P507199,C105531,Motor,Agent,Bengaluru,2026-12-10,26220,-3.6,No Claim,0,Yes,0.135,Low,Standard renewal reminder
+P506046,C104645,Motor,Agent,Bengaluru,2026-12-08,17940,-5.0,No Claim,0,No,0.135,Low,Help set up auto-debit
+P506091,C104683,Motor,Online,Mumbai,2027-01-09,15500,0.1,No Claim,0,Yes,0.135,Low,Standard renewal reminder
+P503096,C102365,Health,Agent,Indore,2026-12-11,34200,9.0,No Claim,0,No,0.135,Low,Help set up auto-debit
+P511061,C108467,Health,Online,Gwalior,2026-12-14,10970,11.1,No Claim,0,Yes,0.134,Low,Standard renewal reminder
+P513067,C109964,Health,Bancassurance,Pune,2026-12-29,21580,6.0,No Claim,0,Yes,0.134,Low,Standard renewal reminder
+P510408,C107972,Health,Bancassurance,Patna,2027-02-08,21270,2.4,No Claim,0,Yes,0.133,Low,Standard renewal reminder
+P502902,C102230,Health,Agent,Delhi,2026-12-12,24430,6.7,No Claim,1,Yes,0.133,Low,Close the open service ticket before renewal
+P501564,C101201,Health,Agent,Kochi,2027-01-28,20610,2.7,No Claim,0,No,0.133,Low,Help set up auto-debit
+P501948,C101500,Motor,Online,Chandigarh,2026-12-05,11850,3.4,No Claim,0,Yes,0.133,Low,Standard renewal reminder
+P505336,C104099,Health,Agent,Bengaluru,2027-02-26,33280,21.9,No Claim,0,Yes,0.132,Low,Offer a lower plan or loyalty discount
+P500371,C100282,Motor,Agent,Delhi,2027-02-11,9640,4.1,No Claim,0,No,0.132,Low,Help set up auto-debit
+P511381,C108696,Health,Online,Mumbai,2026-12-15,22050,6.6,No Claim,0,Yes,0.132,Low,Standard renewal reminder
+P510738,C108229,Motor,Agent,Lucknow,2027-02-09,8430,-8.6,No Claim,0,No,0.132,Low,Help set up auto-debit
+P510645,C108156,Term Life,Bancassurance,Patna,2027-02-19,18640,0.3,No Claim,0,No,0.132,Low,Help set up auto-debit
+P510331,C107912,Health,Agent,Ahmedabad,2027-01-03,16160,11.7,Approved,0,No,0.132,Low,Help set up auto-debit
+P502457,C101889,Motor,Agent,Mumbai,2027-01-29,18840,-9.5,No Claim,0,No,0.132,Low,Help set up auto-debit
+P502279,C101758,Motor,Broker,Nagpur,2027-02-03,20800,0.3,No Claim,0,Yes,0.132,Low,Standard renewal reminder
+P507983,C106128,Motor,Agent,Chennai,2027-01-28,7890,-3.8,No Claim,0,No,0.132,Low,Help set up auto-debit
+P508361,C106415,Health,Agent,Bengaluru,2026-12-18,7880,6.8,No Claim,0,Yes,0.131,Low,Standard renewal reminder
+P510419,C107982,Health,Agent,Patna,2027-02-16,12770,-1.2,No Claim,0,No,0.131,Low,Help set up auto-debit
+P512812,C109759,Health,Agent,Hyderabad,2027-01-30,21660,9.3,Approved,0,No,0.131,Low,Help set up auto-debit
+P511128,C108514,Motor,Online,Kochi,2027-01-08,9160,-0.3,No Claim,0,Yes,0.131,Low,Standard renewal reminder
+P510565,C108098,Motor,Agent,Sagar,2027-02-10,26220,3.2,No Claim,0,Yes,0.131,Low,Standard renewal reminder
+P511939,C109121,Motor,Online,Bengaluru,2027-02-18,6710,-3.5,No Claim,0,No,0.131,Low,Help set up auto-debit
+P504197,C103202,Health,Online,Mumbai,2026-12-05,23310,12.1,No Claim,1,No,0.131,Low,Close the open service ticket before renewal; Help set up auto-debit
+P502785,C102144,Term Life,Online,Kolkata,2027-01-24,8590,2.0,No Claim,0,No,0.131,Low,Help set up auto-debit
+P509100,C106978,Motor,Agent,Pune,2026-12-17,11920,-11.1,No Claim,0,No,0.131,Low,Help set up auto-debit
+P506345,C104878,Motor,Agent,Ahmedabad,2026-12-01,10770,9.8,No Claim,0,No,0.131,Low,Help set up auto-debit
+P511632,C108895,Health,Agent,Delhi,2027-01-25,28150,0.1,No Claim,0,No,0.131,Low,Help set up auto-debit
+P500057,C100040,Term Life,Agent,Surat,2027-02-25,32860,-1.8,No Claim,0,No,0.131,Low,Help set up auto-debit
+P504114,C103138,Term Life,Broker,Pune,2027-02-13,13180,-0.8,No Claim,0,No,0.131,Low,Help set up auto-debit
+P507009,C105384,Term Life,Online,Nagpur,2027-01-18,39070,-1.1,No Claim,0,No,0.13,Low,Help set up auto-debit
+P508290,C106371,Health,Online,Surat,2026-12-18,46550,-0.0,No Claim,0,Yes,0.13,Low,Standard renewal reminder
+P500218,C100162,Motor,Agent,Mumbai,2026-12-15,12900,9.3,No Claim,0,Yes,0.13,Low,Standard renewal reminder
+P501018,C100774,Motor,Agent,Ahmedabad,2027-02-11,6970,-9.9,Approved,0,No,0.13,Low,Help set up auto-debit
+P500051,C100035,Health,Broker,Hyderabad,2027-01-21,31360,16.2,No Claim,0,No,0.13,Low,Offer a lower plan or loyalty discount; Help set up auto-debit
+P503454,C102644,Motor,Bancassurance,Muzaffarpur,2027-02-18,10650,4.0,No Claim,0,Yes,0.13,Low,Standard renewal reminder
+P506005,C104612,Motor,Bancassurance,Surat,2026-12-03,15730,6.1,No Claim,0,Yes,0.13,Low,Standard renewal reminder
+P510150,C107777,Health,Agent,Lucknow,2026-12-24,13830,8.1,No Claim,0,No,0.129,Low,Help set up auto-debit
+P502966,C102272,Motor,Online,Pune,2027-02-09,14940,8.9,No Claim,0,Yes,0.129,Low,Standard renewal reminder
+P504413,C103374,Health,Agent,Nagpur,2027-01-20,20170,16.8,No Claim,0,No,0.129,Low,Offer a lower plan or loyalty discount; Help set up auto-debit
+P503098,C102367,Health,Agent,Lucknow,2027-02-03,22500,14.4,Approved,0,Yes,0.129,Low,Standard renewal reminder
+P500976,C100739,Term Life,Agent,Hyderabad,2027-01-03,8390,1.2,No Claim,0,No,0.128,Low,Help set up auto-debit
+P506495,C104994,Health,Online,Chandigarh,2027-01-10,27560,11.6,No Claim,0,Yes,0.128,Low,Standard renewal reminder
+P507931,C106088,Motor,Agent,Kolkata,2027-01-09,12100,-13.8,No Claim,1,No,0.128,Low,Close the open service ticket before renewal; Help set up auto-debit
+P507590,C105830,Motor,Agent,Hyderabad,2027-02-05,10400,-6.6,No Claim,0,No,0.128,Low,Help set up auto-debit
+P506217,C104783,Health,Agent,Delhi,2027-01-30,13310,2.4,No Claim,0,No,0.128,Low,Help set up auto-debit
+P511623,C108887,Motor,Online,Sagar,2027-02-02,8280,-2.1,No Claim,0,Yes,0.128,Low,Standard renewal reminder
+P503146,C102405,Motor,Agent,Kochi,2027-02-23,19600,10.5,No Claim,0,Yes,0.127,Low,Standard renewal reminder
+P506769,C105207,Term Life,Online,Bengaluru,2026-12-02,9790,0.1,No Claim,0,Yes,0.127,Low,Standard renewal reminder
+P510153,C107780,Motor,Agent,Rewa,2027-02-13,7900,9.4,No Claim,0,Yes,0.127,Low,Standard renewal reminder
+P501688,C101295,Motor,Online,Jaipur,2027-02-19,19300,2.4,No Claim,0,Yes,0.127,Low,Standard renewal reminder
+P508139,C106250,Term Life,Agent,Bengaluru,2027-01-05,12410,0.7,No Claim,0,No,0.127,Low,Help set up auto-debit
+P511265,C108606,Health,Online,Bhilwara,2027-02-16,46770,4.6,No Claim,0,Yes,0.127,Low,Standard renewal reminder
+P511600,C108869,Motor,Agent,Jaipur,2027-01-29,23160,8.7,No Claim,0,Yes,0.126,Low,Standard renewal reminder
+P504195,C103201,Health,Bancassurance,Delhi,2027-01-03,17080,7.4,No Claim,0,Yes,0.126,Low,Standard renewal reminder
+P502283,C101762,Health,Bancassurance,Hyderabad,2027-02-02,24150,20.9,No Claim,0,Yes,0.126,Low,Offer a lower plan or loyalty discount
+P510349,C107926,Term Life,Bancassurance,Delhi,2027-02-16,16840,-0.9,No Claim,0,No,0.126,Low,Help set up auto-debit
+P509759,C107489,Term Life,Agent,Delhi,2027-02-10,17130,0.0,No Claim,0,No,0.126,Low,Help set up auto-debit
+P508817,C106765,Term Life,Online,Rewa,2027-02-06,12330,1.1,No Claim,0,Yes,0.126,Low,Standard renewal reminder
+P500139,C100104,Term Life,Online,Jaipur,2027-01-12,8550,-0.6,No Claim,0,No,0.125,Low,Help set up auto-debit
+P502567,C101976,Health,Bancassurance,Bengaluru,2026-12-03,12980,22.2,No Claim,0,No,0.125,Low,Offer a lower plan or loyalty discount; Help set up auto-debit
+P502234,C101723,Motor,Bancassurance,Lucknow,2027-02-06,12950,-7.4,No Claim,0,Yes,0.124,Low,Standard renewal reminder
+P500090,C100067,Motor,Agent,Bhopal,2027-01-17,11020,11.9,No Claim,0,Yes,0.124,Low,Standard renewal reminder
+P505878,C104514,Term Life,Agent,Pune,2027-02-20,13730,1.0,No Claim,0,No,0.124,Low,Help set up auto-debit
+P501305,C100995,Motor,Broker,Chennai,2027-01-16,10280,4.0,No Claim,0,Yes,0.124,Low,Standard renewal reminder
+P503827,C102927,Health,Bancassurance,Hyderabad,2027-02-23,26610,4.6,No Claim,0,Yes,0.124,Low,Standard renewal reminder
+P502846,C102186,Term Life,Agent,Lucknow,2027-02-12,9370,0.0,No Claim,1,Yes,0.124,Low,Close the open service ticket before renewal
+P509612,C107376,Motor,Bancassurance,Hyderabad,2026-12-07,9810,4.5,No Claim,0,Yes,0.124,Low,Standard renewal reminder
+P508291,C106372,Motor,Online,Bengaluru,2026-12-26,13250,4.2,No Claim,0,Yes,0.124,Low,Standard renewal reminder
+P508314,C106385,Term Life,Online,Lucknow,2027-02-27,27130,1.8,No Claim,0,No,0.124,Low,Help set up auto-debit
+P508543,C106554,Health,Bancassurance,Mumbai,2027-02-08,21780,15.0,No Claim,0,Yes,0.123,Low,Standard renewal reminder
+P502767,C102129,Health,Agent,Surat,2027-02-26,63510,23.5,No Claim,0,No,0.123,Low,Offer a lower plan or loyalty discount; Help set up auto-debit
+P508948,C106863,Term Life,Agent,Jaipur,2027-01-24,16470,-2.4,No Claim,0,No,0.123,Low,Help set up auto-debit
+P512859,C109794,Health,Online,Hyderabad,2026-12-19,18490,10.0,No Claim,0,No,0.122,Low,Help set up auto-debit
+P508765,C106723,Motor,Agent,Jaipur,2027-01-29,17350,10.6,No Claim,0,Yes,0.122,Low,Standard renewal reminder
+P511120,C108508,Motor,Agent,Delhi,2027-01-29,18970,6.3,No Claim,1,Yes,0.122,Low,Close the open service ticket before renewal
+P508108,C106225,Health,Online,Surat,2027-02-21,15420,8.3,No Claim,0,Yes,0.122,Low,Standard renewal reminder
+P502443,C101881,Motor,Agent,Bengaluru,2026-12-14,8020,-5.2,No Claim,0,No,0.121,Low,Help set up auto-debit
+P510309,C107895,Health,Agent,Bhopal,2027-01-19,12750,21.0,No Claim,0,Yes,0.121,Low,Offer a lower plan or loyalty discount
+P503346,C102557,Motor,Broker,Patna,2026-12-29,10670,-10.9,No Claim,0,No,0.121,Low,Help set up auto-debit
+P503273,C102504,Motor,Online,Mumbai,2027-01-28,13620,-6.2,No Claim,0,Yes,0.121,Low,Standard renewal reminder
+P509330,C107157,Health,Online,Chennai,2027-01-05,14850,2.3,No Claim,0,Yes,0.121,Low,Standard renewal reminder
+P504142,C103161,Health,Online,Ahmedabad,2026-12-13,24690,14.9,No Claim,0,Yes,0.12,Low,Standard renewal reminder
+P501450,C101111,Health,Bancassurance,Pune,2027-01-22,28330,4.5,No Claim,0,Yes,0.12,Low,Standard renewal reminder
+P502582,C101986,Term Life,Online,Chennai,2026-12-23,11390,-1.2,No Claim,0,No,0.12,Low,Help set up auto-debit
+P507339,C105634,Health,Online,Kolkata,2026-12-20,24820,8.1,Approved,0,Yes,0.12,Low,Standard renewal reminder
+P513087,C109980,Term Life,Online,Surat,2026-12-15,9290,-0.3,No Claim,0,Yes,0.12,Low,Standard renewal reminder
+P501845,C101417,Health,Agent,Pune,2027-02-18,12350,18.3,No Claim,0,Yes,0.119,Low,Offer a lower plan or loyalty discount
+P511738,C108975,Health,Online,Lucknow,2027-01-12,59510,14.8,Approved,0,Yes,0.119,Low,Standard renewal reminder
+P510541,C108077,Term Life,Broker,Bhopal,2027-01-16,17950,0.4,No Claim,0,No,0.119,Low,Help set up auto-debit
+P510205,C107818,Motor,Broker,Delhi,2026-12-03,18900,-1.2,No Claim,0,Yes,0.119,Low,Standard renewal reminder
+P505487,C104214,Health,Online,Surat,2027-01-09,22910,6.6,No Claim,0,No,0.118,Low,Help set up auto-debit
+P511483,C108777,Term Life,Agent,Delhi,2027-02-20,15290,0.7,No Claim,0,No,0.118,Low,Help set up auto-debit
+P506753,C105195,Motor,Online,Chennai,2027-02-27,9340,11.2,No Claim,0,Yes,0.118,Low,Standard renewal reminder
+P511619,C108884,Health,Agent,Chandigarh,2026-12-03,39450,-1.0,No Claim,0,No,0.118,Low,Help set up auto-debit
+P504726,C103613,Health,Bancassurance,Mumbai,2027-02-12,24740,17.9,No Claim,0,Yes,0.117,Low,Offer a lower plan or loyalty discount
+P512014,C109179,Motor,Bancassurance,Delhi,2027-01-31,19580,9.2,No Claim,0,Yes,0.117,Low,Standard renewal reminder
+P502448,C101883,Term Life,Agent,Rewa,2027-02-01,34290,1.0,No Claim,0,No,0.117,Low,Help set up auto-debit
+P502202,C101699,Motor,Agent,Bengaluru,2027-01-03,15890,-7.0,No Claim,0,Yes,0.117,Low,Standard renewal reminder
+P509513,C107300,Health,Agent,Indore,2026-12-31,18300,8.2,No Claim,0,Yes,0.117,Low,Standard renewal reminder
+P502282,C101761,Motor,Bancassurance,Hyderabad,2027-01-13,15930,6.3,No Claim,1,Yes,0.117,Low,Close the open service ticket before renewal
+P503017,C102305,Health,Online,Bhilwara,2027-02-05,19600,4.8,Approved,0,Yes,0.116,Low,Standard renewal reminder
+P511293,C108625,Motor,Bancassurance,Jaipur,2026-12-16,6040,0.2,No Claim,0,No,0.116,Low,Help set up auto-debit
+P509844,C107548,Motor,Bancassurance,Mumbai,2026-12-09,8860,-11.2,Partially Approved,0,No,0.116,Low,Claims team call to explain the claim decision; Help set up auto-debit
+P504779,C103658,Term Life,Agent,Pune,2027-01-28,9920,0.8,No Claim,0,No,0.116,Low,Help set up auto-debit
+P505086,C103913,Health,Broker,Ahmedabad,2026-12-11,15330,11.1,No Claim,0,Yes,0.115,Low,Standard renewal reminder
+P506697,C105151,Term Life,Online,Pune,2026-12-01,12860,-0.1,No Claim,0,No,0.115,Low,Help set up auto-debit
+P504952,C103799,Health,Agent,Pune,2026-12-01,19540,18.7,No Claim,0,No,0.115,Low,Offer a lower plan or loyalty discount; Help set up auto-debit
+P513021,C109927,Health,Online,Rewa,2026-12-06,32640,16.9,No Claim,0,Yes,0.115,Low,Offer a lower plan or loyalty discount
+P501176,C100893,Term Life,Agent,Ahmedabad,2027-01-12,31210,1.1,No Claim,0,No,0.115,Low,Help set up auto-debit
+P505064,C103893,Health,Online,Delhi,2026-12-09,17790,-6.9,No Claim,0,Yes,0.115,Low,Standard renewal reminder
+P501862,C101430,Health,Broker,Delhi,2027-01-01,14350,8.3,No Claim,0,Yes,0.114,Low,Standard renewal reminder
+P511628,C108891,Motor,Agent,Hyderabad,2026-12-12,13870,-2.3,No Claim,0,Yes,0.114,Low,Standard renewal reminder
+P504497,C103444,Motor,Agent,Bengaluru,2026-12-24,9390,3.9,No Claim,0,Yes,0.114,Low,Standard renewal reminder
+P503410,C102611,Motor,Bancassurance,Nagpur,2026-12-30,14460,5.5,No Claim,0,Yes,0.114,Low,Standard renewal reminder
+P502496,C101920,Motor,Agent,Chennai,2026-12-10,8330,-10.8,No Claim,0,Yes,0.114,Low,Standard renewal reminder
+P506162,C104738,Term Life,Online,Patna,2026-12-21,37030,-2.3,No Claim,0,No,0.114,Low,Help set up auto-debit
+P510398,C107964,Motor,Agent,Satara,2026-12-04,8980,4.5,No Claim,0,Yes,0.114,Low,Standard renewal reminder
+P504313,C103299,Term Life,Agent,Gwalior,2026-12-21,31420,2.6,No Claim,0,No,0.114,Low,Help set up auto-debit
+P509551,C107329,Health,Online,Jaipur,2027-02-04,27620,13.7,No Claim,0,Yes,0.114,Low,Standard renewal reminder
+P502498,C101922,Motor,Bancassurance,Mumbai,2026-12-17,26180,-6.3,No Claim,0,Yes,0.113,Low,Standard renewal reminder
+P511062,C108467,Term Life,Online,Gwalior,2027-01-05,7190,-1.6,No Claim,0,No,0.113,Low,Help set up auto-debit
+P507220,C105547,Health,Bancassurance,Mumbai,2027-01-17,47030,1.2,No Claim,0,Yes,0.113,Low,Standard renewal reminder
+P502264,C101746,Health,Broker,Pune,2027-02-26,10000,-7.4,No Claim,0,No,0.113,Low,Help set up auto-debit
+P502591,C101992,Motor,Agent,Delhi,2027-02-02,25140,-8.2,No Claim,0,No,0.112,Low,Help set up auto-debit
+P500732,C100559,Health,Bancassurance,Gwalior,2027-01-15,15260,8.6,No Claim,0,Yes,0.112,Low,Standard renewal reminder
+P504346,C103324,Health,Broker,Mumbai,2026-12-14,19550,10.6,No Claim,0,Yes,0.112,Low,Standard renewal reminder
+P502887,C102218,Health,Online,Mumbai,2027-02-10,15050,2.2,No Claim,0,No,0.112,Low,Help set up auto-debit
+P500555,C100416,Health,Agent,Bengaluru,2027-01-09,22410,15.9,No Claim,0,No,0.111,Low,Offer a lower plan or loyalty discount; Help set up auto-debit
+P500979,C100742,Health,Online,Delhi,2027-01-28,14390,1.3,No Claim,0,Yes,0.111,Low,Standard renewal reminder
+P512814,C109759,Term Life,Online,Hyderabad,2027-02-23,36970,0.0,No Claim,0,No,0.111,Low,Help set up auto-debit
+P501035,C100788,Health,Online,Delhi,2027-02-23,23030,14.1,No Claim,0,Yes,0.111,Low,Standard renewal reminder
+P500903,C100683,Motor,Bancassurance,Mumbai,2026-12-09,13410,-4.8,Approved,0,Yes,0.111,Low,Standard renewal reminder
+P506691,C105148,Health,Broker,Mumbai,2026-12-12,17610,13.5,No Claim,0,Yes,0.111,Low,Standard renewal reminder
+P507888,C106057,Motor,Bancassurance,Bengaluru,2026-12-04,11260,-7.2,No Claim,0,Yes,0.111,Low,Standard renewal reminder
+P503722,C102842,Health,Agent,Chandigarh,2026-12-26,15390,13.3,No Claim,0,Yes,0.111,Low,Standard renewal reminder
+P510052,C107708,Motor,Agent,Delhi,2027-01-12,11690,-1.8,No Claim,0,Yes,0.11,Low,Standard renewal reminder
+P509365,C107184,Health,Broker,Delhi,2027-01-11,19350,0.6,No Claim,0,Yes,0.11,Low,Standard renewal reminder
+P505156,C103962,Motor,Online,Patna,2026-12-05,18220,-3.3,No Claim,0,Yes,0.11,Low,Standard renewal reminder
+P509878,C107574,Health,Bancassurance,Bhopal,2026-12-10,15550,11.9,No Claim,0,Yes,0.11,Low,Standard renewal reminder
+P502142,C101652,Term Life,Agent,Patna,2027-01-09,17800,-0.9,No Claim,0,No,0.11,Low,Help set up auto-debit
+P508994,C106898,Term Life,Online,Gwalior,2026-12-16,28120,-0.2,No Claim,0,Yes,0.11,Low,Standard renewal reminder
+P505405,C104151,Health,Agent,Bengaluru,2026-12-14,24810,0.9,No Claim,0,No,0.11,Low,Help set up auto-debit
+P507274,C105587,Health,Agent,Kolkata,2027-01-02,34770,8.4,No Claim,0,No,0.11,Low,Help set up auto-debit
+P509971,C107645,Health,Bancassurance,Hyderabad,2026-12-05,24200,3.4,No Claim,0,Yes,0.109,Low,Standard renewal reminder
+P510294,C107885,Health,Bancassurance,Indore,2027-01-04,13660,15.3,No Claim,0,Yes,0.109,Low,Offer a lower plan or loyalty discount
+P511406,C108717,Term Life,Bancassurance,Kolkata,2027-02-23,21240,-1.5,No Claim,1,Yes,0.109,Low,Close the open service ticket before renewal
+P507436,C105709,Term Life,Online,Delhi,2027-01-07,21970,-1.3,No Claim,0,No,0.109,Low,Help set up auto-debit
+P508628,C106614,Health,Agent,Chennai,2027-02-01,40800,3.1,Approved,1,No,0.109,Low,Close the open service ticket before renewal; Help set up auto-debit
+P507296,C105602,Motor,Bancassurance,Ahmedabad,2026-12-14,8480,10.1,No Claim,0,Yes,0.108,Low,Standard renewal reminder
+P503234,C102474,Motor,Agent,Mumbai,2026-12-16,17750,6.6,No Claim,0,Yes,0.108,Low,Standard renewal reminder
+P510943,C108376,Health,Agent,Mumbai,2027-01-21,14760,1.2,No Claim,0,No,0.108,Low,Help set up auto-debit
+P500370,C100282,Term Life,Online,Delhi,2027-02-04,23940,-1.7,No Claim,0,No,0.108,Low,Help set up auto-debit
+P503367,C102574,Health,Online,Chennai,2027-01-05,21940,10.4,No Claim,0,Yes,0.108,Low,Standard renewal reminder
+P505572,C104282,Health,Bancassurance,Bhilwara,2027-01-10,26680,6.8,No Claim,0,Yes,0.108,Low,Standard renewal reminder
+P510941,C108374,Health,Agent,Pune,2027-01-20,11350,11.6,No Claim,0,Yes,0.107,Low,Standard renewal reminder
+P507395,C105677,Term Life,Bancassurance,Ahmedabad,2027-01-10,18500,0.2,No Claim,1,No,0.107,Low,Close the open service ticket before renewal; Help set up auto-debit
+P511858,C109062,Health,Broker,Bhopal,2027-02-28,25360,15.8,No Claim,0,Yes,0.107,Low,Offer a lower plan or loyalty discount
+P504998,C103835,Motor,Agent,Gwalior,2027-01-13,12410,15.8,Approved,0,No,0.107,Low,Offer a lower plan or loyalty discount; Help set up auto-debit
+P511395,C108706,Term Life,Broker,Kolkata,2026-12-20,14090,0.4,No Claim,0,No,0.107,Low,Help set up auto-debit
+P508211,C106306,Motor,Agent,Surat,2027-01-04,12020,8.8,No Claim,0,Yes,0.107,Low,Standard renewal reminder
+P508503,C106523,Term Life,Broker,Patna,2027-02-25,30230,0.2,No Claim,0,Yes,0.107,Low,Standard renewal reminder
+P508758,C106717,Health,Online,Chennai,2027-01-16,18580,7.9,No Claim,0,Yes,0.106,Low,Standard renewal reminder
+P511111,C108501,Motor,Bancassurance,Bengaluru,2027-02-25,19210,0.6,No Claim,0,No,0.106,Low,Help set up auto-debit
+P512556,C109566,Health,Bancassurance,Kolkata,2026-12-30,23500,4.5,No Claim,0,No,0.106,Low,Help set up auto-debit
+P511163,C108537,Motor,Online,Patna,2027-01-08,25310,-1.4,No Claim,0,Yes,0.106,Low,Standard renewal reminder
+P512758,C109719,Motor,Online,Kochi,2026-12-18,8250,-4.5,No Claim,0,Yes,0.106,Low,Standard renewal reminder
+P500327,C100247,Health,Bancassurance,Chennai,2027-02-17,19460,12.1,No Claim,0,Yes,0.105,Low,Standard renewal reminder
+P505216,C104011,Motor,Online,Indore,2027-01-30,7780,11.3,No Claim,0,Yes,0.105,Low,Standard renewal reminder
+P510778,C108257,Motor,Broker,Hyderabad,2027-01-11,11830,0.8,No Claim,0,Yes,0.105,Low,Standard renewal reminder
+P505760,C104421,Health,Agent,Indore,2027-01-22,21300,6.7,No Claim,0,Yes,0.104,Low,Standard renewal reminder
+P505323,C104092,Health,Agent,Delhi,2027-02-20,13910,15.3,No Claim,0,Yes,0.104,Low,Offer a lower plan or loyalty discount
+P503189,C102437,Motor,Agent,Kolkata,2027-01-25,9020,-1.7,No Claim,0,Yes,0.104,Low,Standard renewal reminder
+P509860,C107561,Health,Broker,Chandigarh,2026-12-24,9580,12.8,No Claim,0,No,0.104,Low,Help set up auto-debit
+P500722,C100553,Motor,Agent,Hyderabad,2026-12-11,16260,-0.8,Approved,0,No,0.104,Low,Help set up auto-debit
+P505413,C104158,Term Life,Online,Mumbai,2027-01-28,23710,1.8,No Claim,0,No,0.104,Low,Help set up auto-debit
+P502570,C101977,Term Life,Agent,Kochi,2026-12-11,25320,0.4,No Claim,0,No,0.104,Low,Help set up auto-debit
+P503959,C103027,Health,Online,Nagpur,2026-12-10,23470,3.3,No Claim,0,Yes,0.104,Low,Standard renewal reminder
+P503679,C102810,Health,Bancassurance,Bhopal,2026-12-12,14480,2.8,No Claim,0,Yes,0.103,Low,Standard renewal reminder
+P507625,C105859,Term Life,Agent,Chennai,2027-02-27,25060,2.8,No Claim,0,No,0.103,Low,Help set up auto-debit
+P502774,C102134,Motor,Bancassurance,Lucknow,2026-12-03,7760,-5.3,No Claim,0,Yes,0.103,Low,Standard renewal reminder
+P500905,C100684,Motor,Online,Bengaluru,2027-02-14,14610,2.0,No Claim,0,Yes,0.103,Low,Standard renewal reminder
+P512739,C109704,Health,Bancassurance,Patna,2026-12-14,21290,6.6,No Claim,0,No,0.103,Low,Help set up auto-debit
+P507301,C105605,Term Life,Bancassurance,Hyderabad,2027-01-21,9850,-0.7,No Claim,0,Yes,0.102,Low,Standard renewal reminder
+P509446,C107247,Motor,Online,Nagpur,2027-02-28,11650,11.3,No Claim,0,Yes,0.102,Low,Standard renewal reminder
+P506190,C104760,Term Life,Bancassurance,Delhi,2026-12-24,22510,0.4,No Claim,0,Yes,0.102,Low,Standard renewal reminder
+P507997,C106137,Health,Online,Mumbai,2027-01-19,13400,10.4,No Claim,0,Yes,0.102,Low,Standard renewal reminder
+P508274,C106360,Health,Agent,Pune,2027-02-26,35310,10.8,No Claim,0,No,0.101,Low,Help set up auto-debit
+P501846,C101417,Motor,Agent,Pune,2026-12-08,9420,4.9,No Claim,0,Yes,0.101,Low,Standard renewal reminder
+P500027,C100017,Motor,Broker,Rewa,2027-02-25,11090,6.1,No Claim,0,Yes,0.101,Low,Standard renewal reminder
+P507668,C105892,Health,Online,Ahmedabad,2027-01-20,22120,10.6,Approved,0,Yes,0.101,Low,Standard renewal reminder
+P511776,C109004,Motor,Bancassurance,Kolkata,2027-01-21,8290,-4.2,No Claim,0,Yes,0.1,Low,Standard renewal reminder
+P500207,C100152,Motor,Agent,Satara,2027-01-09,11490,10.1,No Claim,0,Yes,0.1,Low,Standard renewal reminder
+P503658,C102795,Motor,Online,Chennai,2027-02-28,15130,2.4,No Claim,0,Yes,0.1,Low,Standard renewal reminder
+P501423,C101089,Term Life,Agent,Bengaluru,2027-02-06,10680,-1.7,No Claim,0,No,0.1,Low,Help set up auto-debit
+P500864,C100654,Motor,Bancassurance,Hyderabad,2026-12-27,22660,-15.0,No Claim,0,No,0.099,Low,Help set up auto-debit
+P510085,C107732,Health,Agent,Bengaluru,2027-02-10,9800,12.9,No Claim,0,Yes,0.099,Low,Standard renewal reminder
+P502364,C101819,Term Life,Agent,Bengaluru,2027-02-12,21060,-0.2,No Claim,0,No,0.098,Low,Help set up auto-debit
+P512563,C109572,Health,Online,Bengaluru,2026-12-01,38910,14.6,Approved,0,Yes,0.098,Low,Standard renewal reminder
+P505107,C103927,Term Life,Agent,Chennai,2027-02-21,16340,-0.9,No Claim,0,No,0.098,Low,Help set up auto-debit
+P511820,C109031,Health,Online,Gwalior,2026-12-27,87370,10.1,No Claim,0,Yes,0.098,Low,Standard renewal reminder
+P511548,C108829,Term Life,Online,Delhi,2027-01-19,12750,0.6,No Claim,0,Yes,0.098,Low,Standard renewal reminder
+P503071,C102348,Term Life,Broker,Sagar,2026-12-15,28330,1.4,No Claim,0,No,0.098,Low,Help set up auto-debit
+P509391,C107203,Motor,Online,Kolkata,2026-12-03,8760,-3.7,Approved,0,Yes,0.098,Low,Standard renewal reminder
+P507409,C105689,Health,Broker,Satara,2026-12-15,28010,9.9,No Claim,0,No,0.098,Low,Help set up auto-debit
+P512127,C109263,Health,Bancassurance,Hyderabad,2026-12-10,12820,5.8,No Claim,0,Yes,0.097,Low,Standard renewal reminder
+P504286,C103276,Motor,Agent,Chandigarh,2027-01-28,6350,0.3,No Claim,1,Yes,0.097,Low,Close the open service ticket before renewal
+P509767,C107495,Health,Bancassurance,Mumbai,2027-01-28,33780,3.4,No Claim,1,Yes,0.097,Low,Close the open service ticket before renewal
+P508556,C106561,Term Life,Agent,Satara,2026-12-27,16890,2.9,No Claim,0,No,0.097,Low,Help set up auto-debit
+P504173,C103184,Term Life,Agent,Bengaluru,2027-02-06,16620,-1.0,No Claim,0,No,0.097,Low,Help set up auto-debit
+P505148,C103957,Motor,Agent,Bengaluru,2026-12-10,8090,-8.6,No Claim,0,No,0.097,Low,Help set up auto-debit
+P505164,C103969,Term Life,Agent,Mumbai,2027-02-06,9420,-0.6,No Claim,0,No,0.096,Low,Help set up auto-debit
+P504686,C103581,Health,Broker,Mumbai,2027-02-09,25960,5.4,No Claim,0,No,0.096,Low,Help set up auto-debit
+P503856,C102953,Term Life,Agent,Surat,2027-01-29,21110,-2.0,No Claim,0,No,0.096,Low,Help set up auto-debit
+P501895,C101455,Motor,Agent,Pune,2027-01-06,8480,-13.2,No Claim,0,Yes,0.096,Low,Standard renewal reminder
+P505630,C104321,Health,Online,Kochi,2027-01-28,30480,9.1,No Claim,0,Yes,0.095,Low,Standard renewal reminder
+P512465,C109504,Term Life,Broker,Kolkata,2027-01-10,17200,-0.1,No Claim,0,Yes,0.094,Low,Standard renewal reminder
+P505002,C103839,Health,Agent,Gwalior,2026-12-13,15900,10.0,No Claim,0,Yes,0.094,Low,Standard renewal reminder
+P501660,C101271,Motor,Agent,Delhi,2027-02-07,10080,8.3,No Claim,0,Yes,0.094,Low,Standard renewal reminder
+P510693,C108195,Term Life,Online,Bengaluru,2026-12-05,11290,1.4,No Claim,0,Yes,0.094,Low,Standard renewal reminder
+P501151,C100875,Term Life,Bancassurance,Chennai,2026-12-06,7430,0.1,No Claim,0,Yes,0.094,Low,Standard renewal reminder
+P501748,C101341,Health,Bancassurance,Chennai,2027-02-19,18030,-2.5,No Claim,1,Yes,0.094,Low,Close the open service ticket before renewal
+P505933,C104554,Health,Agent,Hyderabad,2027-02-10,55930,6.6,No Claim,0,No,0.093,Low,Help set up auto-debit
+P509853,C107554,Health,Agent,Kolkata,2027-02-06,46210,14.2,Approved,0,Yes,0.093,Low,Standard renewal reminder
+P500743,C100566,Term Life,Online,Mumbai,2027-01-23,11640,-0.2,No Claim,0,No,0.093,Low,Help set up auto-debit
+P504046,C103089,Motor,Bancassurance,Jaipur,2027-01-10,6310,2.8,No Claim,0,Yes,0.093,Low,Standard renewal reminder
+P508135,C106246,Health,Bancassurance,Pune,2026-12-21,16680,5.2,No Claim,0,Yes,0.093,Low,Standard renewal reminder
+P501659,C101270,Motor,Agent,Hyderabad,2026-12-26,11900,-13.8,No Claim,0,No,0.093,Low,Help set up auto-debit
+P508649,C106630,Health,Agent,Ahmedabad,2027-01-13,34380,16.0,No Claim,0,Yes,0.092,Low,Offer a lower plan or loyalty discount
+P502671,C102055,Health,Agent,Chandigarh,2027-02-24,25240,12.1,No Claim,0,Yes,0.092,Low,Standard renewal reminder
+P508482,C106505,Health,Online,Mumbai,2026-12-18,31200,18.2,No Claim,0,Yes,0.092,Low,Offer a lower plan or loyalty discount
+P502321,C101787,Term Life,Agent,Mumbai,2027-02-06,10270,-2.8,No Claim,0,No,0.092,Low,Help set up auto-debit
+P503498,C102679,Health,Online,Patna,2026-12-26,16820,-2.3,No Claim,0,Yes,0.092,Low,Standard renewal reminder
+P506983,C105363,Term Life,Agent,Chandigarh,2026-12-12,9300,2.1,No Claim,0,No,0.092,Low,Help set up auto-debit
+P505462,C104194,Health,Bancassurance,Rewa,2027-01-13,38120,7.8,Approved,0,Yes,0.091,Low,Standard renewal reminder
+P504634,C103541,Health,Agent,Mumbai,2027-01-23,17890,13.1,No Claim,0,Yes,0.091,Low,Standard renewal reminder
+P510620,C108137,Term Life,Online,Gwalior,2027-02-16,38110,0.7,No Claim,0,No,0.091,Low,Help set up auto-debit
+P510682,C108188,Health,Bancassurance,Delhi,2027-02-08,22040,14.4,No Claim,0,Yes,0.091,Low,Standard renewal reminder
+P505321,C104091,Motor,Online,Bhopal,2027-02-24,11100,3.6,No Claim,0,Yes,0.09,Low,Standard renewal reminder
+P500538,C100406,Health,Online,Kochi,2026-12-23,31100,8.9,No Claim,0,No,0.09,Low,Help set up auto-debit
+P507582,C105826,Health,Agent,Pune,2026-12-09,23990,1.7,No Claim,0,No,0.089,Low,Help set up auto-debit
+P506888,C105297,Term Life,Online,Mumbai,2027-01-04,16770,1.1,No Claim,0,Yes,0.089,Low,Standard renewal reminder
+P513073,C109970,Motor,Agent,Hyderabad,2027-02-22,19870,14.3,No Claim,0,Yes,0.089,Low,Standard renewal reminder
+P511086,C108483,Health,Online,Indore,2027-01-04,24460,10.5,No Claim,0,Yes,0.089,Low,Standard renewal reminder
+P503303,C102526,Health,Bancassurance,Gwalior,2027-02-04,25640,-8.3,Approved,0,Yes,0.089,Low,Standard renewal reminder
+P503264,C102497,Term Life,Online,Chandigarh,2027-02-05,12110,3.2,No Claim,0,Yes,0.088,Low,Standard renewal reminder
+P503301,C102525,Health,Agent,Kolkata,2027-02-06,37530,23.6,Approved,0,Yes,0.088,Low,Offer a lower plan or loyalty discount
+P510505,C108049,Health,Agent,Bengaluru,2026-12-30,30810,-2.7,No Claim,0,No,0.088,Low,Help set up auto-debit
+P500165,C100124,Health,Online,Chennai,2027-02-08,16860,11.2,No Claim,0,Yes,0.088,Low,Standard renewal reminder
+P506801,C105232,Health,Agent,Bhilwara,2026-12-05,15890,14.8,No Claim,0,Yes,0.088,Low,Standard renewal reminder
+P507259,C105576,Health,Bancassurance,Mumbai,2027-02-02,25290,16.9,Approved,0,Yes,0.087,Low,Offer a lower plan or loyalty discount
+P511568,C108846,Health,Agent,Lucknow,2027-01-19,10880,9.0,Approved,0,No,0.087,Low,Help set up auto-debit
+P510230,C107837,Motor,Online,Lucknow,2027-02-16,14600,1.4,No Claim,0,Yes,0.087,Low,Standard renewal reminder
+P507222,C105548,Health,Bancassurance,Mumbai,2026-12-15,17750,9.0,No Claim,0,Yes,0.087,Low,Standard renewal reminder
+P510679,C108186,Motor,Online,Chandigarh,2027-02-07,6940,-11.1,No Claim,0,Yes,0.087,Low,Standard renewal reminder
+P510425,C107987,Health,Agent,Bengaluru,2027-02-06,26790,14.0,No Claim,0,Yes,0.087,Low,Standard renewal reminder
+P506515,C105007,Term Life,Online,Lucknow,2026-12-03,14110,3.3,No Claim,0,Yes,0.087,Low,Standard renewal reminder
+P505553,C104267,Health,Bancassurance,Ahmedabad,2027-01-12,43600,10.2,No Claim,0,Yes,0.087,Low,Standard renewal reminder
+P511674,C108926,Term Life,Online,Kolkata,2027-01-02,11760,2.1,No Claim,0,No,0.086,Low,Help set up auto-debit
+P512750,C109714,Health,Bancassurance,Mumbai,2027-01-12,24390,8.0,No Claim,0,Yes,0.086,Low,Standard renewal reminder
+P512316,C109402,Term Life,Online,Kolkata,2027-01-22,9850,-0.7,No Claim,0,No,0.086,Low,Help set up auto-debit
+P501665,C101274,Health,Agent,Gwalior,2027-01-24,23660,17.9,No Claim,0,No,0.086,Low,Offer a lower plan or loyalty discount; Help set up auto-debit
+P510209,C107820,Health,Bancassurance,Nagpur,2026-12-07,43370,11.5,No Claim,0,No,0.085,Low,Help set up auto-debit
+P501959,C101507,Term Life,Online,Bhopal,2027-01-07,12600,2.8,No Claim,0,Yes,0.085,Low,Standard renewal reminder
+P502211,C101705,Motor,Online,Ahmedabad,2027-01-10,5090,-3.2,No Claim,0,No,0.085,Low,Help set up auto-debit
+P508363,C106417,Health,Broker,Chennai,2027-01-12,10490,10.4,No Claim,0,No,0.085,Low,Help set up auto-debit
+P512549,C109561,Health,Online,Bhilwara,2027-02-19,25280,9.5,No Claim,0,Yes,0.085,Low,Standard renewal reminder
+P511170,C108543,Motor,Online,Kolkata,2027-01-09,6180,7.1,No Claim,0,Yes,0.085,Low,Standard renewal reminder
+P502667,C102052,Motor,Agent,Gwalior,2026-12-22,8190,-11.1,No Claim,0,Yes,0.085,Low,Standard renewal reminder
+P507307,C105610,Term Life,Online,Chandigarh,2026-12-23,16020,0.1,No Claim,0,No,0.085,Low,Help set up auto-debit
+P500542,C100408,Term Life,Online,Lucknow,2027-01-30,11440,-1.3,No Claim,0,Yes,0.084,Low,Standard renewal reminder
+P500398,C100298,Term Life,Agent,Hyderabad,2027-01-08,8520,-0.9,No Claim,0,No,0.084,Low,Help set up auto-debit
+P507208,C105539,Term Life,Broker,Mumbai,2027-02-12,8720,-0.5,No Claim,0,No,0.084,Low,Help set up auto-debit
+P507754,C105955,Term Life,Broker,Patna,2027-01-04,21050,2.6,No Claim,0,Yes,0.084,Low,Standard renewal reminder
+P511629,C108892,Health,Bancassurance,Pune,2027-02-05,14080,-1.3,No Claim,0,Yes,0.084,Low,Standard renewal reminder
+P507449,C105719,Motor,Bancassurance,Chennai,2027-01-03,12620,7.1,No Claim,0,Yes,0.084,Low,Standard renewal reminder
+P509074,C106960,Motor,Bancassurance,Bengaluru,2027-02-15,14860,-13.0,No Claim,0,Yes,0.083,Low,Standard renewal reminder
+P510672,C108179,Health,Bancassurance,Jaipur,2027-01-30,36580,7.1,No Claim,0,Yes,0.082,Low,Standard renewal reminder
+P512303,C109390,Health,Online,Hyderabad,2027-01-31,16920,8.3,No Claim,0,Yes,0.082,Low,Standard renewal reminder
+P512225,C109338,Term Life,Online,Delhi,2027-01-25,12920,-2.1,No Claim,0,Yes,0.082,Low,Standard renewal reminder
+P502924,C102245,Health,Bancassurance,Pune,2026-12-19,14430,3.7,No Claim,0,Yes,0.082,Low,Standard renewal reminder
+P505485,C104212,Motor,Agent,Kochi,2026-12-13,18820,-0.7,No Claim,0,No,0.082,Low,Help set up auto-debit
+P507749,C105952,Motor,Agent,Lucknow,2026-12-29,19070,8.4,No Claim,0,Yes,0.081,Low,Standard renewal reminder
+P503210,C102455,Term Life,Bancassurance,Bhopal,2027-01-17,12460,2.0,No Claim,0,Yes,0.081,Low,Standard renewal reminder
+P501041,C100791,Health,Online,Kolkata,2027-02-07,11170,2.1,Approved,0,Yes,0.081,Low,Standard renewal reminder
+P506145,C104727,Term Life,Agent,Hyderabad,2026-12-10,24650,1.5,No Claim,0,No,0.081,Low,Help set up auto-debit
+P509184,C107047,Health,Bancassurance,Nagpur,2027-02-22,31580,9.8,Approved,0,Yes,0.08,Low,Standard renewal reminder
+P505650,C104334,Motor,Agent,Bengaluru,2026-12-10,17410,-5.3,No Claim,0,No,0.08,Low,Help set up auto-debit
+P504768,C103650,Health,Bancassurance,Surat,2026-12-02,17690,-3.2,No Claim,0,Yes,0.079,Low,Standard renewal reminder
+P503246,C102483,Health,Agent,Pune,2027-01-31,24230,2.2,No Claim,0,Yes,0.079,Low,Standard renewal reminder
+P504299,C103289,Motor,Agent,Ahmedabad,2027-02-15,9590,-6.1,No Claim,0,No,0.079,Low,Help set up auto-debit
+P503943,C103015,Motor,Online,Kochi,2026-12-08,12330,3.5,No Claim,0,Yes,0.079,Low,Standard renewal reminder
+P508419,C106459,Health,Bancassurance,Gwalior,2027-01-24,27680,13.3,No Claim,0,Yes,0.078,Low,Standard renewal reminder
+P510537,C108074,Health,Bancassurance,Mumbai,2027-01-14,43350,4.5,Approved,1,Yes,0.078,Low,Close the open service ticket before renewal
+P511610,C108877,Term Life,Online,Pune,2027-02-05,8150,-0.1,No Claim,0,Yes,0.077,Low,Standard renewal reminder
+P510017,C107682,Motor,Bancassurance,Chandigarh,2027-01-18,15380,-7.2,No Claim,0,Yes,0.077,Low,Standard renewal reminder
+P506158,C104736,Motor,Online,Pune,2027-02-19,9510,-8.7,No Claim,0,Yes,0.077,Low,Standard renewal reminder
+P512630,C109622,Health,Agent,Chandigarh,2026-12-31,31160,16.6,No Claim,0,No,0.077,Low,Offer a lower plan or loyalty discount; Help set up auto-debit
+P501699,C101303,Term Life,Bancassurance,Hyderabad,2027-02-17,16620,1.1,No Claim,0,Yes,0.077,Low,Standard renewal reminder
+P502760,C102126,Health,Bancassurance,Ahmedabad,2027-02-16,33640,4.4,No Claim,1,Yes,0.076,Low,Close the open service ticket before renewal
+P503184,C102432,Term Life,Bancassurance,Ahmedabad,2027-01-01,6350,0.8,No Claim,0,Yes,0.076,Low,Standard renewal reminder
+P510665,C108174,Motor,Online,Bhilwara,2027-02-24,11100,-5.5,No Claim,0,Yes,0.076,Low,Standard renewal reminder
+P504298,C103288,Health,Online,Bengaluru,2027-02-13,15140,6.1,Approved,0,Yes,0.076,Low,Standard renewal reminder
+P500254,C100192,Health,Bancassurance,Surat,2027-01-24,24450,6.9,Approved,0,No,0.076,Low,Help set up auto-debit
+P511470,C108766,Motor,Agent,Bhopal,2026-12-14,7770,-3.5,No Claim,0,Yes,0.075,Low,Standard renewal reminder
+P511454,C108753,Motor,Online,Delhi,2027-02-25,8490,-4.2,No Claim,0,No,0.075,Low,Help set up auto-debit
+P508550,C106559,Health,Bancassurance,Hyderabad,2026-12-04,12430,19.6,No Claim,0,Yes,0.075,Low,Offer a lower plan or loyalty discount
+P511025,C108437,Motor,Broker,Kolkata,2027-01-07,6080,-4.7,No Claim,0,Yes,0.075,Low,Standard renewal reminder
+P510624,C108140,Motor,Bancassurance,Pune,2026-12-31,15650,-8.9,No Claim,1,Yes,0.075,Low,Close the open service ticket before renewal
+P503726,C102844,Term Life,Agent,Pune,2027-02-26,12720,0.7,No Claim,0,Yes,0.075,Low,Standard renewal reminder
+P503037,C102321,Motor,Agent,Chennai,2026-12-03,13610,2.3,No Claim,0,No,0.075,Low,Help set up auto-debit
+P502694,C102075,Health,Agent,Indore,2027-02-12,20960,6.7,No Claim,0,Yes,0.075,Low,Standard renewal reminder
+P510971,C108397,Health,Broker,Lucknow,2026-12-03,28550,-6.1,No Claim,0,No,0.074,Low,Help set up auto-debit
+P510251,C107852,Health,Online,Chennai,2027-02-27,66990,17.3,Approved,0,Yes,0.074,Low,Offer a lower plan or loyalty discount
+P511731,C108970,Term Life,Bancassurance,Surat,2027-02-04,15090,0.9,No Claim,0,Yes,0.074,Low,Standard renewal reminder
+P508615,C106604,Health,Agent,Hyderabad,2027-01-28,14770,9.3,No Claim,0,Yes,0.074,Low,Standard renewal reminder
+P504015,C103069,Term Life,Bancassurance,Delhi,2027-01-21,7360,0.4,No Claim,0,No,0.073,Low,Help set up auto-debit
+P506933,C105329,Term Life,Broker,Hyderabad,2027-01-29,26860,0.1,No Claim,0,Yes,0.073,Low,Standard renewal reminder
+P505893,C104525,Motor,Bancassurance,Nagpur,2027-02-26,7750,8.5,No Claim,0,Yes,0.073,Low,Standard renewal reminder
+P500934,C100705,Motor,Agent,Bengaluru,2026-12-12,8870,2.2,No Claim,0,Yes,0.073,Low,Standard renewal reminder
+P505988,C104600,Term Life,Bancassurance,Delhi,2026-12-21,25830,-1.8,No Claim,1,Yes,0.073,Low,Close the open service ticket before renewal
+P512424,C109475,Term Life,Agent,Chandigarh,2027-02-14,14740,-0.1,No Claim,0,No,0.073,Low,Help set up auto-debit
+P510081,C107728,Health,Agent,Chennai,2027-01-11,17630,8.2,No Claim,0,No,0.073,Low,Help set up auto-debit
+P509399,C107211,Health,Agent,Patna,2026-12-17,12200,7.7,Approved,0,Yes,0.073,Low,Standard renewal reminder
+P503866,C102960,Term Life,Online,Chennai,2027-01-19,12730,2.7,No Claim,0,Yes,0.072,Low,Standard renewal reminder
+P501462,C101120,Motor,Agent,Mumbai,2026-12-02,18930,15.4,No Claim,0,Yes,0.072,Low,Offer a lower plan or loyalty discount
+P511064,C108468,Health,Online,Kolkata,2027-01-11,14540,9.7,No Claim,0,No,0.072,Low,Help set up auto-debit
+P511725,C108964,Term Life,Agent,Jaipur,2026-12-25,18120,0.6,No Claim,0,No,0.072,Low,Help set up auto-debit
+P508876,C106811,Term Life,Online,Kolkata,2027-02-01,9550,-2.0,No Claim,0,Yes,0.072,Low,Standard renewal reminder
+P500033,C100022,Term Life,Agent,Gwalior,2027-01-26,23370,-1.2,No Claim,0,No,0.072,Low,Help set up auto-debit
+P513000,C109908,Health,Online,Pune,2026-12-12,8170,1.0,No Claim,0,Yes,0.071,Low,Standard renewal reminder
+P503578,C102735,Health,Bancassurance,Pune,2027-02-16,31330,12.1,No Claim,0,Yes,0.071,Low,Standard renewal reminder
+P511720,C108961,Motor,Bancassurance,Chandigarh,2027-02-28,12980,3.0,No Claim,0,Yes,0.071,Low,Standard renewal reminder
+P501916,C101473,Term Life,Bancassurance,Chandigarh,2026-12-30,7930,-0.9,No Claim,0,Yes,0.071,Low,Standard renewal reminder
+P503725,C102843,Motor,Agent,Satara,2027-02-25,16860,8.1,Approved,0,No,0.071,Low,Help set up auto-debit
+P501270,C100969,Motor,Bancassurance,Ahmedabad,2027-01-07,22000,3.5,No Claim,0,Yes,0.071,Low,Standard renewal reminder
+P508299,C106376,Health,Bancassurance,Bengaluru,2027-01-11,20470,1.1,Approved,1,Yes,0.071,Low,Close the open service ticket before renewal
+P508245,C106334,Term Life,Agent,Chennai,2026-12-08,13470,0.9,No Claim,0,Yes,0.071,Low,Standard renewal reminder
+P500595,C100448,Health,Online,Ahmedabad,2027-02-07,16820,7.3,No Claim,0,Yes,0.071,Low,Standard renewal reminder
+P512378,C109446,Health,Agent,Delhi,2027-02-04,13260,3.6,No Claim,0,Yes,0.07,Low,Standard renewal reminder
+P512105,C109247,Health,Bancassurance,Muzaffarpur,2027-01-28,10860,18.3,No Claim,0,Yes,0.07,Low,Offer a lower plan or loyalty discount
+P511063,C108468,Motor,Bancassurance,Kolkata,2027-02-25,10810,-3.5,No Claim,0,Yes,0.07,Low,Standard renewal reminder
+P506907,C105312,Term Life,Agent,Kolkata,2027-02-11,12480,-0.6,No Claim,0,No,0.07,Low,Help set up auto-debit
+P509907,C107597,Health,Broker,Lucknow,2027-02-15,13230,13.0,No Claim,0,Yes,0.07,Low,Standard renewal reminder
+P507517,C105771,Motor,Bancassurance,Bengaluru,2027-01-12,8910,-4.4,Partially Approved,0,Yes,0.07,Low,Claims team call to explain the claim decision
+P503985,C103046,Motor,Agent,Ahmedabad,2027-02-24,7710,-12.1,No Claim,0,Yes,0.07,Low,Standard renewal reminder
+P501220,C100931,Health,Online,Kolkata,2027-01-18,14180,13.3,No Claim,0,Yes,0.069,Low,Standard renewal reminder
+P504352,C103329,Health,Online,Delhi,2026-12-09,13120,2.5,No Claim,0,Yes,0.069,Low,Standard renewal reminder
+P506486,C104988,Health,Bancassurance,Chennai,2027-02-13,12180,14.0,Approved,0,Yes,0.069,Low,Standard renewal reminder
+P512379,C109446,Motor,Bancassurance,Delhi,2027-02-03,14480,3.1,No Claim,0,Yes,0.069,Low,Standard renewal reminder
+P509135,C107004,Term Life,Bancassurance,Ahmedabad,2027-01-30,9230,-1.2,No Claim,0,Yes,0.069,Low,Standard renewal reminder
+P500315,C100237,Term Life,Online,Bhilwara,2026-12-10,13430,-0.6,No Claim,0,Yes,0.069,Low,Standard renewal reminder
+P509799,C107515,Health,Agent,Sagar,2027-02-28,14370,2.3,Partially Approved,0,No,0.068,Low,Claims team call to explain the claim decision; Help set up auto-debit
+P512099,C109244,Term Life,Bancassurance,Bengaluru,2027-01-31,13040,0.1,No Claim,0,Yes,0.068,Low,Standard renewal reminder
+P508236,C106325,Motor,Bancassurance,Bhopal,2026-12-13,13590,0.1,No Claim,0,Yes,0.068,Low,Standard renewal reminder
+P504822,C103694,Health,Bancassurance,Kochi,2027-02-19,34980,17.0,No Claim,0,Yes,0.068,Low,Offer a lower plan or loyalty discount
+P500439,C100332,Term Life,Agent,Jaipur,2027-01-29,13220,-2.4,No Claim,0,No,0.068,Low,Help set up auto-debit
+P507066,C105423,Health,Agent,Kolkata,2027-02-22,24840,11.7,No Claim,0,Yes,0.067,Low,Standard renewal reminder
+P510791,C108266,Health,Online,Delhi,2026-12-25,23800,1.4,No Claim,0,Yes,0.067,Low,Standard renewal reminder
+P511009,C108424,Motor,Bancassurance,Rewa,2027-01-08,8670,-0.3,No Claim,0,Yes,0.067,Low,Standard renewal reminder
+P502207,C101703,Term Life,Agent,Delhi,2026-12-25,8570,0.4,No Claim,0,No,0.067,Low,Help set up auto-debit
+P509359,C107180,Health,Agent,Sagar,2027-02-26,13210,0.1,No Claim,0,No,0.067,Low,Help set up auto-debit
+P507810,C105998,Term Life,Online,Ahmedabad,2027-02-24,17130,-0.1,No Claim,0,Yes,0.067,Low,Standard renewal reminder
+P500674,C100514,Term Life,Bancassurance,Nagpur,2026-12-12,26060,0.7,No Claim,0,No,0.067,Low,Help set up auto-debit
+P512987,C109898,Health,Agent,Chennai,2026-12-09,36970,4.6,No Claim,0,No,0.067,Low,Help set up auto-debit
+P507960,C106111,Health,Agent,Patna,2027-01-27,22890,4.8,No Claim,0,Yes,0.066,Low,Standard renewal reminder
+P508905,C106831,Term Life,Agent,Hyderabad,2027-01-28,10180,1.4,No Claim,0,No,0.066,Low,Help set up auto-debit
+P503632,C102776,Health,Agent,Bengaluru,2026-12-13,19040,11.4,Rejected,0,Yes,0.066,Low,Claims team call to explain the claim decision
+P510226,C107834,Health,Online,Indore,2027-01-25,40530,-1.5,Approved,0,Yes,0.066,Low,Standard renewal reminder
+P505481,C104209,Term Life,Online,Ahmedabad,2027-02-15,14890,-0.1,No Claim,0,Yes,0.066,Low,Standard renewal reminder
+P503807,C102909,Health,Bancassurance,Pune,2026-12-02,17450,4.3,No Claim,0,Yes,0.066,Low,Standard renewal reminder
+P504769,C103651,Health,Online,Pune,2027-02-05,20850,12.3,No Claim,0,Yes,0.066,Low,Standard renewal reminder
+P504784,C103661,Health,Agent,Ahmedabad,2026-12-13,40660,2.6,Approved,0,Yes,0.065,Low,Standard renewal reminder
+P512080,C109230,Term Life,Online,Ahmedabad,2027-02-09,27220,-1.5,No Claim,0,Yes,0.065,Low,Standard renewal reminder
+P507982,C106127,Health,Agent,Pune,2026-12-30,20100,6.7,Approved,0,Yes,0.065,Low,Standard renewal reminder
+P511203,C108563,Term Life,Agent,Chennai,2027-01-23,22660,2.7,No Claim,0,No,0.065,Low,Help set up auto-debit
+P510687,C108192,Motor,Agent,Lucknow,2027-02-13,6880,13.7,No Claim,0,Yes,0.064,Low,Standard renewal reminder
+P505817,C104466,Term Life,Online,Bengaluru,2026-12-03,9520,2.0,No Claim,0,Yes,0.064,Low,Standard renewal reminder
+P508579,C106577,Motor,Agent,Jaipur,2027-02-18,6000,-0.8,No Claim,0,Yes,0.064,Low,Standard renewal reminder
+P502491,C101915,Motor,Bancassurance,Bhopal,2027-02-04,6150,-2.8,Approved,0,Yes,0.063,Low,Standard renewal reminder
+P507367,C105656,Term Life,Bancassurance,Rewa,2026-12-01,10510,-0.8,No Claim,0,Yes,0.063,Low,Standard renewal reminder
+P502046,C101576,Health,Bancassurance,Surat,2026-12-27,18250,3.6,No Claim,0,Yes,0.063,Low,Standard renewal reminder
+P500186,C100140,Health,Agent,Nagpur,2027-01-03,18800,13.1,No Claim,0,Yes,0.063,Low,Standard renewal reminder
+P500483,C100365,Health,Agent,Ahmedabad,2027-01-09,64340,17.0,No Claim,0,Yes,0.063,Low,Offer a lower plan or loyalty discount
+P505470,C104200,Health,Bancassurance,Mumbai,2027-01-13,25020,-0.5,No Claim,0,Yes,0.063,Low,Standard renewal reminder
+P507043,C105407,Health,Agent,Lucknow,2026-12-05,23190,6.7,Approved,0,No,0.063,Low,Help set up auto-debit
+P509785,C107506,Term Life,Bancassurance,Kolkata,2026-12-26,23260,1.0,No Claim,0,Yes,0.062,Low,Standard renewal reminder
+P512676,C109659,Motor,Agent,Gwalior,2027-01-30,9750,8.2,Approved,0,No,0.062,Low,Help set up auto-debit
+P510618,C108135,Term Life,Agent,Delhi,2027-01-22,13710,3.3,No Claim,0,No,0.062,Low,Help set up auto-debit
+P512933,C109858,Motor,Agent,Delhi,2026-12-02,10130,1.5,Approved,0,Yes,0.062,Low,Standard renewal reminder
+P509780,C107503,Motor,Bancassurance,Kolkata,2027-02-05,12130,10.8,Approved,0,Yes,0.062,Low,Standard renewal reminder
+P505873,C104510,Health,Bancassurance,Bengaluru,2026-12-19,15910,10.2,No Claim,0,Yes,0.062,Low,Standard renewal reminder
+P502871,C102204,Health,Agent,Mumbai,2027-01-14,14310,12.3,No Claim,0,Yes,0.062,Low,Standard renewal reminder
+P506159,C104736,Health,Online,Pune,2027-02-21,8760,-5.5,No Claim,0,Yes,0.061,Low,Standard renewal reminder
+P501412,C101082,Motor,Online,Hyderabad,2027-01-02,9720,5.4,No Claim,0,Yes,0.061,Low,Standard renewal reminder
+P500601,C100453,Motor,Agent,Chennai,2026-12-07,13290,-1.6,No Claim,0,No,0.061,Low,Help set up auto-debit
+P512603,C109601,Term Life,Online,Kolkata,2027-01-02,21870,0.6,No Claim,0,Yes,0.061,Low,Standard renewal reminder
+P512714,C109686,Motor,Agent,Mumbai,2026-12-09,12940,-10.3,No Claim,0,Yes,0.061,Low,Standard renewal reminder
+P512711,C109684,Motor,Bancassurance,Ahmedabad,2026-12-17,13040,7.0,No Claim,0,Yes,0.061,Low,Standard renewal reminder
+P504522,C103463,Term Life,Broker,Gwalior,2027-01-05,7790,0.9,No Claim,0,No,0.061,Low,Help set up auto-debit
+P512052,C109208,Term Life,Online,Lucknow,2026-12-26,7230,1.3,No Claim,0,Yes,0.06,Low,Standard renewal reminder
+P507504,C105761,Health,Bancassurance,Mumbai,2027-02-13,36190,16.8,No Claim,0,Yes,0.06,Low,Offer a lower plan or loyalty discount
+P512468,C109506,Health,Bancassurance,Indore,2027-01-26,12810,7.7,No Claim,0,No,0.06,Low,Help set up auto-debit
+P507742,C105947,Motor,Agent,Delhi,2026-12-30,15460,2.6,No Claim,0,Yes,0.06,Low,Standard renewal reminder
+P511882,C109078,Term Life,Bancassurance,Hyderabad,2027-01-20,15030,0.3,No Claim,0,Yes,0.059,Low,Standard renewal reminder
+P506955,C105345,Term Life,Agent,Chandigarh,2026-12-18,7270,1.8,No Claim,0,Yes,0.059,Low,Standard renewal reminder
+P511591,C108864,Term Life,Agent,Satara,2027-01-03,35890,-1.4,No Claim,0,No,0.059,Low,Help set up auto-debit
+P508347,C106405,Health,Agent,Kolkata,2027-02-24,32820,8.0,No Claim,0,Yes,0.059,Low,Standard renewal reminder
+P500549,C100412,Term Life,Broker,Kochi,2027-02-01,9730,-2.6,No Claim,0,Yes,0.059,Low,Standard renewal reminder
+P504410,C103372,Term Life,Agent,Kolkata,2027-01-20,9240,-2.1,No Claim,0,No,0.058,Low,Help set up auto-debit
+P510448,C108005,Motor,Online,Lucknow,2026-12-19,9440,-8.7,No Claim,0,Yes,0.058,Low,Standard renewal reminder
+P505482,C104210,Health,Bancassurance,Bhopal,2027-01-01,28550,14.2,No Claim,0,Yes,0.058,Low,Standard renewal reminder
+P506948,C105340,Health,Agent,Hyderabad,2027-01-22,22730,0.5,No Claim,0,No,0.057,Low,Help set up auto-debit
+P510417,C107980,Term Life,Agent,Indore,2027-01-17,11850,2.3,No Claim,0,Yes,0.057,Low,Standard renewal reminder
+P504433,C103392,Motor,Online,Mumbai,2026-12-15,15690,-0.1,Approved,0,Yes,0.057,Low,Standard renewal reminder
+P511691,C108938,Term Life,Agent,Pune,2027-01-31,25950,-1.3,No Claim,0,Yes,0.057,Low,Standard renewal reminder
+P500176,C100133,Health,Online,Mumbai,2027-02-13,32640,5.3,No Claim,0,Yes,0.057,Low,Standard renewal reminder
+P502277,C101756,Health,Online,Mumbai,2027-02-06,28430,3.2,No Claim,0,Yes,0.057,Low,Standard renewal reminder
+P503180,C102430,Term Life,Agent,Mumbai,2026-12-14,16530,-1.1,No Claim,0,No,0.057,Low,Help set up auto-debit
+P507337,C105633,Motor,Online,Patna,2027-01-28,7760,-2.4,No Claim,0,Yes,0.056,Low,Standard renewal reminder
+P511382,C108697,Health,Agent,Patna,2026-12-04,19840,1.0,Approved,0,No,0.056,Low,Help set up auto-debit
+P500688,C100527,Term Life,Online,Patna,2027-02-25,23850,0.3,No Claim,0,Yes,0.056,Low,Standard renewal reminder
+P502219,C101712,Term Life,Online,Bhilwara,2027-02-02,11870,3.1,No Claim,0,Yes,0.056,Low,Standard renewal reminder
+P510016,C107681,Health,Agent,Gwalior,2027-01-07,18080,5.1,Approved,0,No,0.056,Low,Help set up auto-debit
+P500401,C100300,Health,Agent,Pune,2026-12-29,21890,9.7,Approved,0,No,0.055,Low,Help set up auto-debit
+P506584,C105065,Health,Agent,Pune,2027-01-13,21320,13.9,Approved,0,No,0.055,Low,Help set up auto-debit
+P508474,C106498,Term Life,Agent,Chennai,2027-02-26,9890,-0.9,No Claim,0,Yes,0.055,Low,Standard renewal reminder
+P503877,C102969,Term Life,Online,Ahmedabad,2026-12-26,14600,-1.6,No Claim,0,Yes,0.055,Low,Standard renewal reminder
+P501484,C101138,Health,Agent,Kochi,2027-01-12,13900,18.3,Approved,0,Yes,0.055,Low,Offer a lower plan or loyalty discount
+P504561,C103492,Term Life,Online,Lucknow,2027-01-21,18660,-0.6,No Claim,0,No,0.054,Low,Help set up auto-debit
+P502193,C101692,Term Life,Bancassurance,Hyderabad,2026-12-11,8010,-0.4,No Claim,0,No,0.054,Low,Help set up auto-debit
+P502683,C102067,Health,Online,Mumbai,2026-12-25,10600,14.2,Approved,0,Yes,0.054,Low,Standard renewal reminder
+P511531,C108814,Term Life,Broker,Kochi,2027-02-14,21850,0.4,No Claim,0,Yes,0.054,Low,Standard renewal reminder
+P502627,C102022,Term Life,Bancassurance,Lucknow,2026-12-03,9390,-0.1,No Claim,0,Yes,0.054,Low,Standard renewal reminder
+P500943,C100714,Motor,Broker,Delhi,2026-12-04,9230,-3.0,No Claim,0,Yes,0.053,Low,Standard renewal reminder
+P509370,C107187,Health,Broker,Pune,2027-01-12,20480,4.2,No Claim,0,No,0.053,Low,Help set up auto-debit
+P509772,C107499,Health,Agent,Chennai,2027-02-15,25130,7.8,No Claim,0,Yes,0.052,Low,Standard renewal reminder
+P502500,C101924,Term Life,Agent,Delhi,2027-02-01,7080,-1.3,No Claim,0,No,0.052,Low,Help set up auto-debit
+P508917,C106840,Health,Online,Patna,2026-12-24,49130,8.3,No Claim,0,Yes,0.052,Low,Standard renewal reminder
+P502725,C102100,Term Life,Bancassurance,Ahmedabad,2027-01-12,9700,-0.6,No Claim,0,Yes,0.052,Low,Standard renewal reminder
+P509149,C107018,Term Life,Agent,Ahmedabad,2027-02-02,10140,-1.1,No Claim,0,No,0.051,Low,Help set up auto-debit
+P505841,C104482,Motor,Bancassurance,Kochi,2027-01-02,21110,-2.5,No Claim,0,Yes,0.051,Low,Standard renewal reminder
+P510716,C108213,Term Life,Bancassurance,Chennai,2027-02-01,12580,-0.3,No Claim,0,Yes,0.051,Low,Standard renewal reminder
+P511901,C109094,Health,Broker,Chennai,2027-01-29,21060,3.5,No Claim,0,Yes,0.051,Low,Standard renewal reminder
+P506934,C105330,Motor,Agent,Kolkata,2026-12-19,8730,13.7,Approved,0,Yes,0.051,Low,Standard renewal reminder
+P512523,C109542,Health,Agent,Kochi,2027-02-26,25450,6.6,Approved,0,Yes,0.05,Low,Standard renewal reminder
+P505551,C104266,Health,Agent,Nagpur,2026-12-15,17820,17.2,No Claim,0,Yes,0.05,Low,Offer a lower plan or loyalty discount
+P507762,C105962,Term Life,Online,Satara,2026-12-13,25240,-0.2,No Claim,0,Yes,0.05,Low,Standard renewal reminder
+P510170,C107793,Term Life,Online,Delhi,2026-12-04,20450,1.3,No Claim,0,Yes,0.05,Low,Standard renewal reminder
+P508670,C106647,Term Life,Bancassurance,Bengaluru,2026-12-24,10780,0.5,No Claim,0,Yes,0.049,Low,Standard renewal reminder
+P503546,C102712,Health,Bancassurance,Kolkata,2026-12-11,15170,18.8,Approved,0,Yes,0.049,Low,Offer a lower plan or loyalty discount
+P503369,C102575,Motor,Agent,Pune,2027-01-30,9260,-3.0,No Claim,0,No,0.049,Low,Help set up auto-debit
+P505558,C104271,Term Life,Online,Patna,2027-01-23,6980,1.3,No Claim,0,Yes,0.049,Low,Standard renewal reminder
+P507411,C105690,Health,Agent,Kolkata,2027-01-01,24970,16.5,No Claim,0,Yes,0.049,Low,Offer a lower plan or loyalty discount
+P508859,C106797,Term Life,Bancassurance,Pune,2026-12-22,14750,0.7,No Claim,0,Yes,0.048,Low,Standard renewal reminder
+P512967,C109882,Term Life,Agent,Bengaluru,2027-01-31,13140,1.9,No Claim,0,Yes,0.048,Low,Standard renewal reminder
+P508541,C106553,Motor,Bancassurance,Kolkata,2026-12-16,10820,0.7,Approved,0,Yes,0.048,Low,Standard renewal reminder
+P512862,C109796,Term Life,Online,Patna,2027-01-30,22900,-1.4,No Claim,0,Yes,0.048,Low,Standard renewal reminder
+P511294,C108626,Term Life,Agent,Bengaluru,2026-12-13,9850,2.8,No Claim,0,Yes,0.048,Low,Standard renewal reminder
+P500474,C100357,Health,Agent,Hyderabad,2027-02-15,15440,7.7,No Claim,0,Yes,0.048,Low,Standard renewal reminder
+P500367,C100279,Health,Agent,Chennai,2026-12-16,16430,13.2,No Claim,0,Yes,0.047,Low,Standard renewal reminder
+P501548,C101190,Motor,Bancassurance,Chennai,2026-12-31,11080,4.3,Approved,0,Yes,0.047,Low,Standard renewal reminder
+P501125,C100857,Term Life,Agent,Bhilwara,2027-01-26,14730,-0.1,No Claim,0,Yes,0.047,Low,Standard renewal reminder
+P504524,C103465,Term Life,Agent,Hyderabad,2026-12-25,24180,0.1,No Claim,0,No,0.047,Low,Help set up auto-debit
+P507823,C106009,Term Life,Online,Nagpur,2026-12-12,15590,1.6,No Claim,0,No,0.047,Low,Help set up auto-debit
+P501593,C101222,Term Life,Bancassurance,Bhopal,2027-02-01,28570,-3.6,No Claim,0,Yes,0.047,Low,Standard renewal reminder
+P508939,C106855,Motor,Agent,Jaipur,2027-02-10,18430,16.6,No Claim,0,Yes,0.046,Low,Offer a lower plan or loyalty discount
+P507964,C106114,Term Life,Bancassurance,Bengaluru,2027-02-26,18100,0.2,No Claim,0,Yes,0.046,Low,Standard renewal reminder
+P511750,C108982,Health,Bancassurance,Chandigarh,2027-02-11,15960,5.2,No Claim,0,Yes,0.046,Low,Standard renewal reminder
+P502536,C101951,Term Life,Online,Mumbai,2027-01-03,12630,-1.2,No Claim,0,No,0.046,Low,Help set up auto-debit
+P505036,C103868,Term Life,Agent,Ahmedabad,2027-01-13,12840,-1.1,No Claim,0,Yes,0.046,Low,Standard renewal reminder
+P502839,C102183,Health,Bancassurance,Delhi,2026-12-13,10890,13.7,No Claim,0,Yes,0.046,Low,Standard renewal reminder
+P501696,C101301,Health,Online,Hyderabad,2026-12-15,19180,10.5,Approved,0,Yes,0.045,Low,Standard renewal reminder
+P512417,C109470,Term Life,Agent,Nagpur,2027-02-27,21670,0.7,No Claim,0,Yes,0.045,Low,Standard renewal reminder
+P510199,C107813,Health,Bancassurance,Mumbai,2027-02-23,16900,3.4,No Claim,0,Yes,0.044,Low,Standard renewal reminder
+P509960,C107636,Term Life,Agent,Mumbai,2026-12-22,54480,0.6,No Claim,0,No,0.044,Low,Help set up auto-debit
+P507874,C106044,Health,Agent,Gwalior,2026-12-28,21920,5.9,No Claim,0,Yes,0.044,Low,Standard renewal reminder
+P502107,C101625,Term Life,Agent,Satara,2027-02-15,14070,-3.4,No Claim,0,No,0.044,Low,Help set up auto-debit
+P505112,C103930,Term Life,Agent,Lucknow,2027-01-06,13970,1.0,No Claim,0,No,0.044,Low,Help set up auto-debit
+P509420,C107226,Term Life,Agent,Lucknow,2026-12-05,18060,-1.0,No Claim,0,Yes,0.043,Low,Standard renewal reminder
+P502913,C102238,Motor,Agent,Kolkata,2027-02-15,11030,-13.6,No Claim,0,Yes,0.043,Low,Standard renewal reminder
+P509677,C107424,Term Life,Online,Chandigarh,2027-01-02,12690,-1.2,No Claim,0,No,0.043,Low,Help set up auto-debit
+P501607,C101233,Term Life,Bancassurance,Chandigarh,2026-12-31,18830,-0.2,No Claim,0,Yes,0.043,Low,Standard renewal reminder
+P506385,C104908,Term Life,Agent,Surat,2026-12-23,14570,-1.9,No Claim,0,Yes,0.043,Low,Standard renewal reminder
+P510994,C108415,Term Life,Online,Bengaluru,2026-12-02,9010,-0.3,No Claim,0,Yes,0.043,Low,Standard renewal reminder
+P502705,C102084,Health,Agent,Chennai,2027-01-11,26230,0.8,No Claim,0,No,0.043,Low,Help set up auto-debit
+P505705,C104381,Term Life,Agent,Pune,2026-12-02,15700,1.8,No Claim,0,Yes,0.042,Low,Standard renewal reminder
+P507209,C105539,Motor,Agent,Mumbai,2027-02-20,19780,-4.8,No Claim,0,Yes,0.042,Low,Standard renewal reminder
+P505290,C104067,Term Life,Agent,Mumbai,2027-02-22,11850,-3.3,No Claim,0,Yes,0.042,Low,Standard renewal reminder
+P501896,C101456,Health,Agent,Delhi,2027-02-13,20750,-0.3,No Claim,1,Yes,0.042,Low,Close the open service ticket before renewal
+P503855,C102952,Health,Bancassurance,Delhi,2026-12-20,15180,-9.3,No Claim,0,Yes,0.041,Low,Standard renewal reminder
+P504751,C103634,Motor,Agent,Chennai,2027-01-07,11150,2.5,No Claim,0,Yes,0.041,Low,Standard renewal reminder
+P512832,C109771,Health,Agent,Kolkata,2026-12-09,28050,3.5,Approved,0,Yes,0.041,Low,Standard renewal reminder
+P507783,C105976,Health,Agent,Nagpur,2027-01-25,25540,9.3,No Claim,0,Yes,0.041,Low,Standard renewal reminder
+P500671,C100513,Health,Agent,Bengaluru,2026-12-31,32070,-2.1,No Claim,0,Yes,0.041,Low,Standard renewal reminder
+P508586,C106582,Term Life,Bancassurance,Kolkata,2026-12-18,13110,-0.3,No Claim,0,Yes,0.04,Low,Standard renewal reminder
+P501739,C101334,Term Life,Agent,Indore,2026-12-05,20020,-1.8,No Claim,0,No,0.04,Low,Help set up auto-debit
+P501805,C101386,Health,Agent,Surat,2027-02-04,30430,15.1,No Claim,0,Yes,0.039,Low,Offer a lower plan or loyalty discount
+P509198,C107055,Term Life,Agent,Mumbai,2026-12-21,9640,-0.6,No Claim,0,Yes,0.039,Low,Standard renewal reminder
+P501545,C101188,Term Life,Bancassurance,Bengaluru,2027-01-07,19350,0.5,No Claim,0,Yes,0.039,Low,Standard renewal reminder
+P502804,C102160,Health,Agent,Gwalior,2027-01-24,22670,16.7,No Claim,0,Yes,0.039,Low,Offer a lower plan or loyalty discount
+P507609,C105844,Motor,Agent,Kolkata,2027-01-12,11540,1.6,Approved,0,Yes,0.039,Low,Standard renewal reminder
+P511360,C108679,Health,Bancassurance,Delhi,2027-02-13,23560,8.0,No Claim,0,Yes,0.039,Low,Standard renewal reminder
+P512673,C109657,Motor,Bancassurance,Satara,2027-02-27,9980,-5.0,No Claim,0,Yes,0.038,Low,Standard renewal reminder
+P503700,C102827,Term Life,Bancassurance,Jaipur,2026-12-19,32580,0.7,No Claim,0,Yes,0.038,Low,Standard renewal reminder
+P505830,C104475,Term Life,Bancassurance,Mumbai,2026-12-27,12620,-0.7,No Claim,0,Yes,0.038,Low,Standard renewal reminder
+P508799,C106752,Term Life,Agent,Mumbai,2027-02-17,10990,-0.6,No Claim,0,Yes,0.037,Low,Standard renewal reminder
+P511083,C108480,Term Life,Agent,Surat,2027-01-10,12660,-0.9,No Claim,0,Yes,0.037,Low,Standard renewal reminder
+P511098,C108491,Term Life,Broker,Jaipur,2026-12-21,31730,-0.3,No Claim,0,No,0.037,Low,Help set up auto-debit
+P502333,C101796,Health,Bancassurance,Surat,2027-01-22,13660,5.3,No Claim,0,Yes,0.036,Low,Standard renewal reminder
+P506793,C105225,Term Life,Agent,Muzaffarpur,2026-12-03,11600,-2.4,No Claim,0,Yes,0.036,Low,Standard renewal reminder
+P508868,C106804,Term Life,Online,Bengaluru,2027-01-11,12230,1.2,No Claim,0,Yes,0.036,Low,Standard renewal reminder
+P507293,C105600,Motor,Agent,Nagpur,2026-12-11,8650,-2.1,No Claim,0,Yes,0.036,Low,Standard renewal reminder
+P510993,C108415,Health,Online,Bengaluru,2026-12-19,28120,16.4,No Claim,0,Yes,0.036,Low,Offer a lower plan or loyalty discount
+P502350,C101809,Health,Agent,Mumbai,2027-02-19,21880,3.9,No Claim,0,Yes,0.036,Low,Standard renewal reminder
+P508065,C106189,Term Life,Bancassurance,Bengaluru,2027-01-31,13060,-3.1,No Claim,0,Yes,0.036,Low,Standard renewal reminder
+P500076,C100058,Term Life,Online,Hyderabad,2027-02-28,12580,4.2,No Claim,0,Yes,0.035,Low,Standard renewal reminder
+P512869,C109802,Term Life,Bancassurance,Mumbai,2027-01-09,27450,0.9,No Claim,0,Yes,0.035,Low,Standard renewal reminder
+P505000,C103837,Health,Bancassurance,Kolkata,2026-12-10,18570,6.5,No Claim,0,Yes,0.034,Low,Standard renewal reminder
+P502618,C102014,Term Life,Agent,Sagar,2026-12-29,22170,-0.1,No Claim,0,No,0.034,Low,Help set up auto-debit
+P504393,C103361,Term Life,Agent,Bengaluru,2027-01-19,6730,-0.1,No Claim,0,No,0.033,Low,Help set up auto-debit
+P510464,C108018,Health,Online,Delhi,2027-01-02,27250,4.7,No Claim,0,Yes,0.033,Low,Standard renewal reminder
+P502455,C101888,Term Life,Online,Chandigarh,2027-02-24,20490,-2.6,No Claim,0,Yes,0.033,Low,Standard renewal reminder
+P510306,C107892,Term Life,Agent,Gwalior,2026-12-19,15910,0.0,No Claim,0,Yes,0.033,Low,Standard renewal reminder
+P508813,C106762,Health,Online,Indore,2026-12-24,15060,11.0,No Claim,0,Yes,0.033,Low,Standard renewal reminder
+P511597,C108867,Term Life,Online,Delhi,2027-01-08,21140,0.0,No Claim,0,No,0.032,Low,Help set up auto-debit
+P503169,C102421,Term Life,Broker,Gwalior,2027-02-18,18590,-0.6,No Claim,0,Yes,0.031,Low,Standard renewal reminder
+P501153,C100876,Motor,Agent,Mumbai,2027-01-23,10000,-3.6,No Claim,0,Yes,0.031,Low,Standard renewal reminder
+P500736,C100562,Health,Broker,Bhopal,2027-02-12,40560,9.0,No Claim,0,Yes,0.03,Low,Standard renewal reminder
+P500790,C100595,Health,Agent,Rewa,2027-02-08,27730,1.9,No Claim,0,Yes,0.03,Low,Standard renewal reminder
+P502975,C102277,Term Life,Online,Satara,2027-02-10,25360,2.9,No Claim,0,Yes,0.029,Low,Standard renewal reminder
+P507965,C106114,Health,Online,Bengaluru,2026-12-08,37800,7.1,Approved,0,Yes,0.029,Low,Standard renewal reminder
+P504251,C103246,Health,Bancassurance,Delhi,2027-01-08,25800,-1.9,No Claim,0,Yes,0.028,Low,Standard renewal reminder
+P507539,C105791,Term Life,Bancassurance,Jaipur,2026-12-03,17880,-0.4,No Claim,0,Yes,0.028,Low,Standard renewal reminder
+P510662,C108171,Health,Agent,Chennai,2027-02-05,21070,5.1,No Claim,0,Yes,0.027,Low,Standard renewal reminder
+P500648,C100492,Term Life,Online,Kolkata,2026-12-19,15170,-1.0,No Claim,0,Yes,0.027,Low,Standard renewal reminder
+P505235,C104027,Term Life,Online,Kochi,2027-02-16,31350,1.2,No Claim,0,Yes,0.027,Low,Standard renewal reminder
+P511184,C108548,Motor,Online,Nagpur,2027-01-22,7820,-14.9,No Claim,0,Yes,0.027,Low,Standard renewal reminder
+P503507,C102684,Motor,Agent,Delhi,2026-12-23,12110,-3.0,No Claim,0,Yes,0.026,Low,Standard renewal reminder
+P505207,C104005,Term Life,Bancassurance,Bengaluru,2027-02-13,24940,1.7,No Claim,0,Yes,0.026,Low,Standard renewal reminder
+P510190,C107806,Term Life,Bancassurance,Delhi,2026-12-13,11380,-1.1,No Claim,0,Yes,0.026,Low,Standard renewal reminder
+P512641,C109631,Health,Agent,Bhopal,2026-12-05,41190,4.8,Approved,0,Yes,0.026,Low,Standard renewal reminder
+P501015,C100772,Term Life,Bancassurance,Chennai,2027-02-12,11740,-3.5,No Claim,0,Yes,0.025,Low,Standard renewal reminder
+P504705,C103596,Term Life,Agent,Delhi,2027-01-17,24250,0.0,No Claim,0,Yes,0.024,Low,Standard renewal reminder
+P504210,C103210,Health,Bancassurance,Delhi,2026-12-28,12900,5.7,Approved,0,Yes,0.024,Low,Standard renewal reminder
+P512007,C109173,Term Life,Broker,Ahmedabad,2027-01-16,18370,0.5,No Claim,0,Yes,0.024,Low,Standard renewal reminder
+P509926,C107612,Term Life,Agent,Indore,2027-01-22,32950,-2.9,No Claim,0,No,0.023,Low,Help set up auto-debit
+P512661,C109647,Term Life,Agent,Mumbai,2027-02-19,26970,-0.2,No Claim,0,Yes,0.023,Low,Standard renewal reminder
+P508627,C106614,Term Life,Bancassurance,Chennai,2027-01-12,20960,-1.4,No Claim,0,Yes,0.023,Low,Standard renewal reminder
+P502873,C102206,Health,Bancassurance,Mumbai,2026-12-22,26850,6.3,Approved,0,Yes,0.023,Low,Standard renewal reminder
+P511129,C108514,Term Life,Agent,Kochi,2027-02-10,16070,1.4,No Claim,0,Yes,0.022,Low,Standard renewal reminder
+P509007,C106908,Term Life,Bancassurance,Surat,2027-01-08,18640,3.6,No Claim,0,Yes,0.022,Low,Standard renewal reminder
+P500102,C100077,Motor,Bancassurance,Bengaluru,2027-02-18,12470,-3.9,No Claim,0,Yes,0.021,Low,Standard renewal reminder
+P507264,C105580,Term Life,Bancassurance,Pune,2027-01-11,13550,0.4,No Claim,0,Yes,0.021,Low,Standard renewal reminder
+P507041,C105406,Motor,Agent,Ahmedabad,2026-12-13,7910,-3.9,No Claim,0,Yes,0.021,Low,Standard renewal reminder
+P511274,C108612,Term Life,Online,Kolkata,2027-02-04,11350,0.4,No Claim,0,Yes,0.02,Low,Standard renewal reminder
+P501144,C100870,Motor,Bancassurance,Bhopal,2026-12-16,9120,-12.7,No Claim,0,Yes,0.02,Low,Standard renewal reminder
+P510282,C107876,Term Life,Agent,Bengaluru,2027-01-25,17000,-2.1,No Claim,0,Yes,0.02,Low,Standard renewal reminder
+P506721,C105170,Term Life,Agent,Lucknow,2027-01-02,41820,-0.6,No Claim,0,Yes,0.019,Low,Standard renewal reminder
+P504695,C103587,Term Life,Bancassurance,Pune,2026-12-16,13010,1.2,No Claim,0,Yes,0.018,Low,Standard renewal reminder
+P503061,C102339,Term Life,Online,Hyderabad,2027-02-23,18640,0.2,No Claim,0,Yes,0.017,Low,Standard renewal reminder
+P510910,C108350,Term Life,Bancassurance,Bhopal,2026-12-05,16180,1.6,No Claim,0,Yes,0.017,Low,Standard renewal reminder
+P500701,C100537,Motor,Agent,Bengaluru,2027-01-15,13900,-4.3,No Claim,0,Yes,0.016,Low,Standard renewal reminder
+P505371,C104126,Health,Agent,Indore,2026-12-05,52430,2.7,Approved,0,Yes,0.015,Low,Standard renewal reminder
+P506631,C105101,Term Life,Broker,Surat,2027-01-17,15970,-3.3,No Claim,0,Yes,0.012,Low,Standard renewal reminder
